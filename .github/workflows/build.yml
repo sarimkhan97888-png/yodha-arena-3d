@@ -1,68 +1,97 @@
-name: Build Godot Android APK
+name: Build Android APK
 
 on:
   push:
-    branches: [ main ]
+    branches: [main, master]
+  pull_request:
   workflow_dispatch:
 
+env:
+  GODOT_VERSION: "4.2.2"
+  ANDROID_CMDLINE_TOOLS: "11076708"
+
 jobs:
-  export-android:
+  build-android:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repo
+      - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Setup Java 17
+      - name: Set up Java 17
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: "17"
 
-      - name: Setup Godot and Export Templates
+      - name: Install Android SDK components
         run: |
-          set -e
-          GODOT_VER="4.2.2-stable"
-          wget -q "https://github.com/godotengine/godot/releases/download/${GODOT_VER}/Godot_v${GODOT_VER}_linux.x86_64.zip"
-          unzip -q "Godot_v${GODOT_VER}_linux.x86_64.zip"
-          mv "Godot_v${GODOT_VER}_linux.x86_64" /usr/local/bin/godot
-          chmod +x /usr/local/bin/godot
+          set -euo pipefail
+          export ANDROID_SDK_ROOT="$HOME/android-sdk"
+          mkdir -p "$ANDROID_SDK_ROOT/cmdline-tools"
+          curl -fsSL -o cmdline-tools.zip "https://dl.google.com/android/repository/commandlinetools-linux-${ANDROID_CMDLINE_TOOLS}_latest.zip"
+          unzip -q cmdline-tools.zip -d "$ANDROID_SDK_ROOT/cmdline-tools"
+          mv "$ANDROID_SDK_ROOT/cmdline-tools/cmdline-tools" "$ANDROID_SDK_ROOT/cmdline-tools/latest"
+          SDKMANAGER="$ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKMANAGER" --sdk_root="$ANDROID_SDK_ROOT" --licenses > /dev/null || true
+          "$SDKMANAGER" --sdk_root="$ANDROID_SDK_ROOT" "platform-tools" "build-tools;33.0.2" "platforms;android-33"
+          echo "ANDROID_SDK_ROOT=$ANDROID_SDK_ROOT" >> "$GITHUB_ENV"
+          echo "ANDROID_HOME=$ANDROID_SDK_ROOT" >> "$GITHUB_ENV"
 
-          mkdir -p "${HOME}/.local/share/godot/export_templates/4.2.2.stable"
-          wget -q "https://github.com/godotengine/godot/releases/download/${GODOT_VER}/Godot_v${GODOT_VER}_export_templates.tpz"
-          unzip -q "Godot_v${GODOT_VER}_export_templates.tpz"
-          mv templates/* "${HOME}/.local/share/godot/export_templates/4.2.2.stable/"
-
-      - name: Setup Keystore and Godot Editor Settings
+      - name: Download Godot and export templates
         run: |
-          set -e
-          mkdir -p "${HOME}/.android" "${HOME}/.config/godot"
-          keytool -genkeypair -noprompt \
-            -keystore "${HOME}/.android/debug.keystore" \
+          set -euo pipefail
+          BASE="https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-stable"
+          curl -fsSL -o godot.zip "$BASE/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"
+          unzip -q godot.zip
+          sudo mv "Godot_v${GODOT_VERSION}-stable_linux.x86_64" /usr/local/bin/godot
+          sudo chmod +x /usr/local/bin/godot
+          curl -fsSL -o templates.tpz "$BASE/Godot_v${GODOT_VERSION}-stable_export_templates.tpz"
+          unzip -q templates.tpz -d templates_tmp
+          TEMPLATE_DIR="$HOME/.local/share/godot/export_templates/${GODOT_VERSION}.stable"
+          mkdir -p "$TEMPLATE_DIR"
+          mv templates_tmp/templates/* "$TEMPLATE_DIR/"
+          godot --version
+
+      - name: Generate debug keystore
+        run: |
+          set -euo pipefail
+          keytool -genkey -v \
+            -keystore "$HOME/debug.keystore" \
+            -storepass android \
+            -keypass android \
             -alias androiddebugkey \
             -keyalg RSA -keysize 2048 -validity 10000 \
-            -storepass android -keypass android \
             -dname "CN=Android Debug,O=Android,C=US"
 
-          SDK_DIR="${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}"
-          printf '%s\n' \
-            '[gd_resource type="EditorSettings" format=3]' \
-            '' \
-            '[resource]' \
-            "export/android/android_sdk_path = \"${SDK_DIR}\"" \
-            'export/android/debug_keystore = "/home/runner/.android/debug.keystore"' \
-            'export/android/debug_keystore_user = "androiddebugkey"' \
-            'export/android/debug_keystore_pass = "android"' \
-            > "${HOME}/.config/godot/editor_settings-4.tres"
-
-      - name: Export Android APK
+      - name: Write Godot editor settings
         run: |
-          set -e
-          mkdir -p build
-          godot --headless --export-debug "Android" build/YodhaArena3D.apk
-          ls -lh build/YodhaArena3D.apk
+          set -euo pipefail
+          mkdir -p "$HOME/.config/godot"
+          cat > "$HOME/.config/godot/editor_settings-4.tres" <<SETTINGS
+          [gd_resource type="EditorSettings" format=3]
 
-      - name: Upload APK Artifact
+          [resource]
+          export/android/android_sdk_path = "${ANDROID_SDK_ROOT}"
+          export/android/java_sdk_path = "${JAVA_HOME}"
+          export/android/debug_keystore = "${HOME}/debug.keystore"
+          export/android/debug_keystore_user = "androiddebugkey"
+          export/android/debug_keystore_pass = "android"
+          SETTINGS
+          sed -i 's/^[[:space:]]*//' "$HOME/.config/godot/editor_settings-4.tres"
+          cat "$HOME/.config/godot/editor_settings-4.tres"
+
+      - name: Import project resources
+        run: godot --headless --path . --import || true
+
+      - name: Export debug APK
+        run: |
+          mkdir -p build
+          godot --headless --path . --export-debug "Android"
+          ls -la build
+
+      - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: YodhaArena3D-apk
           path: build/YodhaArena3D.apk
+          if-no-files-found: error

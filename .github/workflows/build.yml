@@ -29,24 +29,24 @@ jobs:
           unzip -q "Godot_v${GODOT_VER}_export_templates.tpz"
           mv templates/* ~/.local/share/godot/export_templates/4.2.2.stable/
 
-      - name: Configure Debug Keystore
+      - name: Configure Android SDK & Debug Keystore
         run: |
-          mkdir -p ~/.android
-          keytool -keyalg RSA -genkeypair -alias androiddebugkey -keypass android -keystore ~/.android/debug.keystore -storepass android -dname "CN=Android Debug,O=Android,C=US" -validity 9999
-          mkdir -p ~/.config/godot
+          mkdir -p ~/.android ~/.config/godot
+          keytool -genkeypair -v -keystore ~/.android/debug.keystore -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 -storepass android -keypass android -dname "CN=Android Debug,O=Android,C=US"
           cat << 'EOC' > ~/.config/godot/editor_settings-4.tres
-          [gd_resource type="EditorSettings" format=3]
-          [resource]
-          export/android/android_sdk_path = "/usr/local/lib/android/sdk"
-          export/android/debug_keystore = "/home/runner/.android/debug.keystore"
-          export/android/debug_keystore_user = "androiddebugkey"
-          export/android/debug_keystore_pass = "android"
-          EOC
+[gd_resource type="EditorSettings" format=3]
+
+[resource]
+export/android/android_sdk_path = "/usr/local/lib/android/sdk"
+export/android/debug_keystore = "/home/runner/.android/debug.keystore"
+export/android/debug_keystore_user = "androiddebugkey"
+export/android/debug_keystore_pass = "android"
+EOC
 
       - name: Export Debug APK
         run: |
           mkdir -p build
-          godot --headless --export-debug "Android" build/YodhaArena3D.apk
+          godot --headless --verbose --export-debug "Android" build/YodhaArena3D.apk
           ls -lh build/YodhaArena3D.apk
 
       - name: Upload APK

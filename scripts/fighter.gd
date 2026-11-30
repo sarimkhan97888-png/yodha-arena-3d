@@ -291,7 +291,7 @@ func _deal_damage():
 			if dist < 2.4 and sign(body.global_position.x - global_position.x) == facing:
 				body.take_damage(atk_damage, self)
 
-func move_input(dir: float, delta: float, speed_mult: float = 1.0):
+func move_input(dir: float, dt: float, speed_mult: float = 1.0):
 	if state in ["attack", "skill", "hit", "dead"]:
 		return
 	blocking = false
@@ -299,21 +299,21 @@ func move_input(dir: float, delta: float, speed_mult: float = 1.0):
 		state = "walk"
 		facing = 1 if dir > 0 else -1
 		velocity.x = dir * cfg.get("spd", 7.0) * speed_mult
-		_animate_walk(delta)
+		_animate_walk(dt)
 	else:
 		if state == "walk":
 			state = "idle"
-		velocity.x = move_toward(velocity.x, 0, 40 * delta)
-		_animate_idle(delta)
+		velocity.x = move_toward(velocity.x, 0, 40 * dt)
+		_animate_idle(dt)
 
 func block():
 	if state in ["attack", "skill", "hit", "dead"]:
 		return
 	state = "block"
 	blocking = true
-	velocity.x = move_toward(velocity.x, 0, 40 * delta)
+	velocity.x = move_toward(velocity.x, 0, 40 * get_physics_process_delta_time())
 
-func _animate_walk(delta):
+func _animate_walk(dt: float):
 	var t = Time.get_ticks_msec() / 1000.0
 	var w = sin(t * 12)
 	anim_parts["legL"].rotation.x = w * 0.7
@@ -323,10 +323,10 @@ func _animate_walk(delta):
 		anim_parts["armR"].rotation.x = w * 0.3 - 0.2
 	anim_parts["cape"].rotation.x = 0.35 + sin(t * 3) * 0.1
 
-func _animate_idle(delta):
+func _animate_idle(dt: float):
 	var t = Time.get_ticks_msec() / 1000.0
-	anim_parts["legL"].rotation.x = lerp(anim_parts["legL"].rotation.x, 0.0, delta * 8)
-	anim_parts["legR"].rotation.x = lerp(anim_parts["legR"].rotation.x, 0.0, delta * 8)
+	anim_parts["legL"].rotation.x = lerp(anim_parts["legL"].rotation.x, 0.0, dt * 8)
+	anim_parts["legR"].rotation.x = lerp(anim_parts["legR"].rotation.x, 0.0, dt * 8)
 	anim_parts["armL"].rotation.x = sin(t * 2) * 0.06
 	anim_parts["armR"].rotation.x = sin(t * 2) * 0.06 - 0.15
 	anim_parts["cape"].rotation.x = 0.15 + sin(t * 2.5) * 0.08

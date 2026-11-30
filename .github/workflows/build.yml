@@ -18,6 +18,7 @@ jobs:
 
       - name: Setup Godot & Android Export Templates
         run: |
+          set -e
           GODOT_VER="4.2.2-stable"
           wget -q "https://github.com/godotengine/godot/releases/download/${GODOT_VER}/Godot_v${GODOT_VER}_linux.x86_64.zip"
           unzip -q "Godot_v${GODOT_VER}_linux.x86_64.zip"
@@ -31,8 +32,9 @@ jobs:
 
       - name: Configure Android SDK & Debug Keystore
         run: |
+          set -e
           mkdir -p ~/.android ~/.config/godot
-          keytool -genkeypair -v -keystore ~/.android/debug.keystore -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 -storepass android -keypass android -dname "CN=Android Debug,O=Android,C=US"
+          keytool -genkeypair -noprompt -keystore ~/.android/debug.keystore -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 -storepass android -keypass android -dname "CN=Android Debug,O=Android,C=US"
           cat << 'EOC' > ~/.config/godot/editor_settings-4.tres
 [gd_resource type="EditorSettings" format=3]
 
@@ -45,8 +47,9 @@ EOC
 
       - name: Export Debug APK
         run: |
+          set -e
           mkdir -p build
-          godot --headless --verbose --export-debug "Android" build/YodhaArena3D.apk
+          godot --headless --export-debug "Android" build/YodhaArena3D.apk
           ls -lh build/YodhaArena3D.apk
 
       - name: Upload APK

@@ -23,7 +23,6 @@ jobs:
           set -e
           sudo apt-get update -qq
           sudo apt-get install -y -qq android-tools-adb
-          adb start-server || true
 
       - name: Setup Godot and Export Templates
         run: |
@@ -51,11 +50,13 @@ jobs:
             -dname "CN=Android Debug,O=Android,C=US"
 
           SDK_DIR="${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}"
+          ADB_BIN="$(command -v adb || echo /usr/bin/adb)"
           printf '%s\n' \
             '[gd_resource type="EditorSettings" format=3]' \
             '' \
             '[resource]' \
             "export/android/android_sdk_path = \"${SDK_DIR}\"" \
+            "export/android/adb = \"${ADB_BIN}\"" \
             'export/android/debug_keystore = "/home/runner/.android/debug.keystore"' \
             'export/android/debug_keystore_user = "androiddebugkey"' \
             'export/android/debug_keystore_pass = "android"' \
@@ -64,7 +65,10 @@ jobs:
       - name: Export Android APK
         run: |
           set -e
-          adb start-server || true
+          ADB_BIN="$(command -v adb || echo /usr/bin/adb)"
+          "$ADB_BIN" kill-server || true
+          "$ADB_BIN" -a -P 5037 start-server
+          "$ADB_BIN" devices
           mkdir -p build
           godot --headless --export-debug "Android" build/YodhaArena3D.apk
           ls -lh build/YodhaArena3D.apk

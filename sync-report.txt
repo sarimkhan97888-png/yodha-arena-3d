@@ -1,0 +1,17 @@
+Whisper (small, lang hi)...
+Whisper (small, lang hi, with caption hint)...
+Captions words : 101
+Whisper words  : 100
+Matched        : 96 (95%)  (time taken from Whisper)
+Filled         : 5 (5%)  (time estimated from the gaps)
+
+Filled stretches (check these by ear):
+  words 73-73   30.90s to  30.95s  [silence]  "raat"
+  words 75-75   31.14s to  31.46s  [silence]  "charge"
+  words 81-81   33.84s to  34.20s  [silence]  "charge"
+  words 84-84   34.90s to  36.42s  [silence]  "Charging"
+  words 95-95   39.42s to  40.82s  [silence]  "Comment"
+
+
+captions.words.json: 101 words, speech ends at 43.02s. mouth.json: 1319 frames.
+Check any 'Filled stretches' above by ear. If under 70% matched, captions.txt probably does not match what was spoken.

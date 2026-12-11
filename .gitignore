@@ -1,4 +1,6 @@
-.godot/
-build/*.apk
-*.keystore
-*.idsig
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/

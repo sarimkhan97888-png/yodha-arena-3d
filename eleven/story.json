@@ -1,11 +1,11 @@
 {
- "title": "Mona Lisa Theft 1911",
- "tag": "MONA LISA THEFT",
- "year": "1911",
+ "title": "Great Gold Robbery 1855",
+ "tag": "GREAT GOLD ROBBERY",
+ "year": "1855",
  "sources": [
-  "Wikipedia: Vincenzo Peruggia",
-  "Wikipedia: Mona Lisa",
-  "History.com: The Heist that Made the Mona Lisa Famous"
+  "Wikipedia: Great Gold Robbery",
+  "Wikipedia: Edward Agar",
+  "Old Bailey Online (1857 trial)"
  ],
  "lines": [
   {
@@ -16,18 +16,18 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "louvre_out",
-    "label": "Paris, 21 Aug 1911"
+    "kind": "station",
+    "label": "London, 15 May 1855"
    },
    "ph": [
     [
-     "इक्कीस अगस्त, उन्नीस सौ ग्यारह। पेरिस। सोमवार की सुबह।",
-     "21 August 1911, Paris. Somvar ki subah.",
+     "पंद्रह मई, अठारह सौ पचपन। लंदन की एक रात।",
+     "15 May 1855. London ki ek raat.",
      0.5
     ],
     [
-     "लूव्र म्यूज़ियम बंद था, और अंदर सन्नाटा था।",
-     "Louvre museum band tha, aur andar sannata tha.",
+     "लंदन ब्रिज स्टेशन से एक ट्रेन पेरिस की तरफ़ चली। उसमें तीन संदूकों में सोना लदा था।",
+     "London Bridge station se ek train Paris ki taraf chali. Usme teen sandooqon me sona lada tha.",
      0.25
     ]
    ]
@@ -40,19 +40,15 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "smock",
-    "label": "Vincenzo Peruggia"
+    "kind": "boxes",
+    "label": "Teen sandook"
    },
    "ph": [
     [
-     "एक आदमी सफ़ेद कोट पहने, चुपचाप अंदर घुसा। बिल्कुल कर्मचारी जैसा।",
-     "Ek aadmi safed coat pehne, chupchaap andar ghusa. Bilkul karmchari jaisa.",
-     0.4
-    ],
-    [
-     "उसका नाम था, विनचेंज़ो पेरुजिया।",
-     "Uska naam tha, Vincenzo Peruggia.",
-     0.25
+     "कुल क़रीब एक सौ दो किलो सोना, उस ज़माने में बारह हज़ार पाउंड का।",
+     "Kul qareeb 102 kilo sona, us zamane me 12 hazaar pound ka.",
+     0.3,
+     "thud"
     ]
    ]
   },
@@ -64,63 +60,66 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "hall",
-    "label": "Salon Carre"
+    "kind": "gang",
+    "label": "4 aadmi"
    },
    "ph": [
     [
-     "सैलों कारे नाम के कमरे में कोई नहीं था। दीवार पर, चार लोहे की कीलों पर, एक छोटी सी पेंटिंग टँगी थी।",
-     "Salon Carre naam ke kamre me koi nahi tha. Deewar par, chaar lohe ki keelon par, ek chhoti si painting tangi thi.",
-     0.5
+     "चार आदमियों ने इसे लूटने की योजना बनाई। एडवर्ड एगर, एक पुराना चोर, जो तिजोरियाँ खोलना जानता था। विलियम पियर्स, रेलवे से निकाला गया कर्मचारी।",
+     "4 aadmiyon ne ise lootne ki yojana banayi. Edward Agar, ek purana chor, jo tijoriyan kholna jaanta tha. William Pierce, railway se nikala gaya karmchari.",
+     0.4
     ],
     [
-     "मोना लिसा।",
-     "Mona Lisa.",
-     0.2,
-     "thud"
+     "और रेलवे के दो अंदर के आदमी, जेम्स बर्गेस और विलियम टेस्टर।",
+     "Aur railway ke do andar ke aadmi, James Burgess aur William Tester.",
+     0.2
     ]
    ]
   },
   {
    "id": "l04",
+   "mood": "tense",
+   "speed": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.35,
+   "scene": {
+    "kind": "keys",
+    "label": "Do chaabiyan"
+   },
+   "ph": [
+    [
+     "हर तिजोरी में दो ताले थे, और दो चाबियाँ चाहिए थीं।",
+     "Har tijori me do taale the, aur do chaabiyan chahiye thi.",
+     0.4
+    ],
+    [
+     "उन्होंने चाबियों की मोम की छाप ली, और कई बार रेती से घिसकर नक़ली चाबियाँ बनाईं।",
+     "Unhone chaabiyon ki mom ki chhaap li, aur kai baar reti se ghis kar nakli chaabiyan banayi.",
+     0.2
+    ]
+   ]
+  },
+  {
+   "id": "l05",
    "mood": "shock",
    "speed": 1,
    "gain": -2,
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "stairs",
-    "label": "Seedhiyan"
+    "kind": "swap",
+    "label": "Sona gayab"
    },
    "ph": [
     [
-     "उसने पेंटिंग दीवार से उतारी। भारी फ़्रेम सीढ़ियों पर ही छोड़ दिया।",
-     "Usne painting deewar se utaari. Bhaari frame seedhiyon par hi chhod diya.",
-     0.4,
-     "flash"
-    ]
-   ]
-  },
-  {
-   "id": "l05",
-   "mood": "tense",
-   "speed": 1,
-   "gain": -3,
-   "echo": 1,
-   "end": 0.3,
-   "scene": {
-    "kind": "door",
-    "label": "Service door"
-   },
-   "ph": [
-    [
-     "सर्विस दरवाज़ा बंद था। तभी एक प्लंबर आया, उसे कर्मचारी समझा, और ताला खोल दिया।",
-     "Service darwaza band tha. Tabhi ek plumber aaya, use karmchari samjha, aur tala khol diya.",
-     0.5
+     "फिर एगर ने संदूकों की पट्टियों से कीलें निकालीं, सोने की सलाखें निकालीं, और उतने ही वज़न की सीसे की गोलियाँ भर दीं।",
+     "Phir Agar ne sandooqon ki pattiyon se keelein nikali, sone ki salaakhein nikali, aur utne hi wazan ki seese ki goliyan bhar di.",
+     0.4
     ],
     [
-     "और दुनिया की सबसे मशहूर पेंटिंग, चुपचाप बाहर निकल गई।",
-     "Aur duniya ki sabse mashhoor painting, chupchaap bahar nikal gayi.",
+     "और संदूकों को अपनी मुहर से दोबारा सील कर दिया।",
+     "Aur sandooqon ko apni muhar se dobara seal kar diya.",
      0.2,
      "flash"
     ]
@@ -128,89 +127,90 @@
   },
   {
    "id": "l06",
-   "mood": "calm",
-   "speed": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.35,
-   "scene": {
-    "kind": "hall",
-    "label": "22 August",
-    "gone": true
-   },
-   "ph": [
-    [
-     "किसी को पता ही नहीं चला। पूरा एक दिन बीत गया।",
-     "Kisi ko pata hi nahi chala. Poora ek din beet gaya.",
-     0.5
-    ],
-    [
-     "अगले दिन एक चित्रकार, कॉपी बनाने आया, और दीवार पर सिर्फ़ चार कीलें मिलीं।",
-     "Agle din ek chitrakaar, copy banane aaya, aur deewar par sirf chaar keelein mili.",
-     0.2,
-     "flash"
-    ]
-   ]
-  },
-  {
-   "id": "l07",
    "mood": "tense",
    "speed": 1,
    "gain": -3,
-   "echo": 0,
+   "echo": 1,
    "end": 0.35,
    "scene": {
-    "kind": "news",
-    "label": "Paris"
+    "kind": "boat",
+    "label": "Folkestone, Boulogne"
    },
    "ph": [
     [
-     "अख़बारों में हंगामा मच गया। म्यूज़ियम हफ़्ते भर बंद रहा।",
-     "Akhbaaron me hungama mach gaya. Museum hafte bhar band raha.",
+     "ट्रेन फ़ोकस्टोन पहुँची, फिर जहाज़ से बूलोन। किसी को कुछ पता नहीं चला।",
+     "Train Folkestone pahunchi, phir jahaaz se Boulogne. Kisi ko kuch pata nahi chala.",
      0.3
     ]
    ]
   },
   {
-   "id": "l08",
-   "mood": "tense",
+   "id": "l07",
+   "mood": "shock",
    "speed": 1,
-   "gain": -3,
+   "gain": -2,
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "suspects",
-    "label": "Poochtaach"
+    "kind": "weigh",
+    "label": "Paris"
    },
    "ph": [
     [
-     "पुलिस ने दो मशहूर लोगों से पूछताछ की, पाब्लो पिकासो और गियोम अपोलिनेयर।",
-     "Police ne do mashhoor logon se poochtaach ki, Pablo Picasso aur Guillaume Apollinaire.",
+     "पर पेरिस में जब संदूक खुले, तो सोने की जगह सीसे की गोलियाँ निकलीं।",
+     "Par Paris me jab sandook khule, toh sone ki jagah seese ki goliyan nikli.",
+     0.3,
+     "flash"
+    ]
+   ]
+  },
+  {
+   "id": "l08",
+   "mood": "reflect",
+   "speed": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.4,
+   "scene": {
+    "kind": "jail",
+    "label": "Newgate jail"
+   },
+   "ph": [
+    [
+     "लगभग डेढ़ साल तक कोई पकड़ा नहीं गया।",
+     "Lagbhag der saal tak koi pakda nahi gaya.",
      0.4
     ],
     [
-     "पुलिस दो बार असली चोर के घर भी गई, पर पेंटिंग नहीं ढूँढ पाई।",
-     "Police do baar asli chor ke ghar bhi gayi, par painting nahi dhoondh paayi.",
+     "फिर एगर एक दूसरे जुर्म, जालसाज़ी, में जेल पहुँच गया।",
+     "Phir Agar ek doosre jurm, jaalsaazi, me jail pahunch gaya.",
      0.2
     ]
    ]
   },
   {
    "id": "l09",
-   "mood": "reflect",
+   "mood": "tense",
    "speed": 1,
    "gain": -3,
-   "echo": 1,
-   "end": 0.4,
+   "echo": 0,
+   "end": 0.35,
    "scene": {
-    "kind": "trunk",
-    "label": "Do saal"
+    "kind": "jail",
+    "label": "Newgate jail",
+    "fanny": true
    },
    "ph": [
     [
-     "पेंटिंग एक संदूक में, उसके छोटे से कमरे में, पूरे दो साल पड़ी रही।",
-     "Painting ek sandook me, uske chhote se kamre me, poore do saal padi rahi.",
-     0.3
+     "उसने अपनी साथी फ़ैनी केय और बच्चे के लिए पियर्स से मदद माँगी। पियर्स ने मना कर दिया।",
+     "Usne apni saathi Fanny Kay aur bachche ke liye Pierce se madad maangi. Pierce ne mana kar diya.",
+     0.4
+    ],
+    [
+     "तब फ़ैनी ने जेल के गवर्नर को सब बता दिया।",
+     "Tab Fanny ne jail ke governor ko sab bata diya.",
+     0.2,
+     "flash"
     ]
    ]
   },
@@ -222,95 +222,70 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "florence",
-    "label": "Florence, 1913"
+    "kind": "police",
+    "label": "Nov 1856",
+    "sub": "Giraftaari"
    },
    "ph": [
     [
-     "उन्नीस सौ तेरह में उसने इटली के एक गैलरी मालिक को चिट्ठी लिखी, और अपना नाम बताया, लियोनार्डो।",
-     "1913 me usne Italy ke ek gallery maalik ko chitthi likhi, aur apna naam bataya, Leonardo.",
-     0.4
+     "एगर ने रेलवे के वकील को पूरी योजना बता दी।",
+     "Agar ne railway ke vakeel ko poori yojana bata di.",
+     0.3
     ],
     [
-     "वो फ़्लोरेंस आया, और पेंटिंग बेचने की बात की।",
-     "Wo Florence aaya, aur painting bechne ki baat ki.",
+     "नवंबर अठारह सौ छप्पन में पियर्स और बर्गेस पकड़े गए, और टेस्टर दिसंबर में ख़ुद लौट आया।",
+     "Nov 1856 me Pierce aur Burgess pakde gaye, aur Tester December me khud laut aaya.",
      0.2
     ]
    ]
   },
   {
    "id": "l11",
-   "mood": "shock",
+   "mood": "calm",
    "speed": 1,
-   "gain": -2,
+   "gain": -3,
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "police",
-    "label": "Uffizi",
-    "sub": "Uffizi ke visheshagya"
+    "kind": "court",
+    "label": "Old Bailey, 1857"
    },
    "ph": [
     [
-     "गैलरी के मालिक ने उफ़ीज़ी म्यूज़ियम के विशेषज्ञ को बुलाया। पेंटिंग असली निकली।",
-     "Gallery ke maalik ne Uffizi museum ke visheshagya ko bulaya. Painting asli nikli.",
+     "जनवरी अठारह सौ सत्तावन, ओल्ड बेली अदालत। जूरी ने सिर्फ़ दस मिनट लिए।",
+     "January 1857, Old Bailey adalat. Jury ne sirf das minute liye.",
      0.4
     ],
     [
-     "पेरुजिया को उसके होटल से गिरफ़्तार कर लिया गया।",
-     "Peruggia ko uske hotel se giraftaar kar liya gaya.",
-     0.2,
-     "flash"
+     "बर्गेस और टेस्टर को चौदह साल के निर्वासन की सज़ा मिली। पियर्स को दो साल की कड़ी मेहनत।",
+     "Burgess aur Tester ko 14 saal ke nirvaasan ki saza mili. Pierce ko do saal ki kadi mehnat.",
+     0.3,
+     "stamp:14 YEARS"
     ]
    ]
   },
   {
    "id": "l12",
-   "mood": "calm",
-   "speed": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.4,
-   "scene": {
-    "kind": "court",
-    "label": "Trial"
-   },
-   "ph": [
-    [
-     "उसने कहा, मैंने इटली की चीज़ इटली को लौटाने के लिए चुराई थी। पर कई जानकार इस बात पर यक़ीन नहीं करते।",
-     "Usne kaha, maine Italy ki cheez Italy ko lautane ke liye churayi thi. Par kai jaankaar is baat par yaqeen nahi karte.",
-     0.4
-    ],
-    [
-     "सज़ा मिली एक साल, पर जेल में सिर्फ़ सात महीने रहा।",
-     "Saza mili ek saal, par jail me sirf saat mahine raha.",
-     0.3,
-     "stamp:7 MONTHS"
-    ]
-   ]
-  },
-  {
-   "id": "l13",
-   "mood": "love",
+   "mood": "reflect",
    "speed": 1,
    "gain": -3,
    "echo": 1,
    "end": 0.45,
    "scene": {
-    "kind": "hall",
-    "label": "Louvre, wapas",
-    "back": true
+    "kind": "boxes",
+    "label": "Sone ka kya hua",
+    "melt": true
    },
    "ph": [
     [
-     "पेंटिंग वापस लूव्र पहुँची, और लोगों की भीड़ उसे देखने उमड़ पड़ी।",
-     "Painting wapas Louvre pahunchi, aur logon ki bheed use dekhne umad padi.",
+     "सोने की सलाखें पिघलाकर छोटी कर दी गई थीं। क़रीब ढाई हज़ार पाउंड का सोना एक ख़रीदार को बेचा गया।",
+     "Sone ki salaakhein pighla kar chhoti kar di gayi thi. Qareeb dhaai hazaar pound ka sona ek kharidaar ko becha gaya.",
      0.3
     ]
    ]
   },
   {
-   "id": "l14",
+   "id": "l13",
    "mood": "calm",
    "speed": 1,
    "gain": -3,
@@ -318,14 +293,14 @@
    "end": 0.5,
    "scene": {
     "kind": "narr",
-    "q": "HERO YA CHOR?",
+    "q": "SABSE BADI CHOOK KISKI?",
     "stamp": "?",
-    "sub": "Aapka faisla?"
+    "sub": "Aapka jawab?"
    },
    "ph": [
     [
-     "उस चोरी ने ही उसे पूरी दुनिया में मशहूर कर दिया। तो वो हीरो था, या चोर? बताइए।",
-     "Us chori ne hi use poori duniya me mashhoor kar diya. Toh wo hero tha, ya chor? Bataiye.",
+     "एक चाबी की नक़ल, और डेढ़ साल की चुप्पी। तो इस चोरी में सबसे बड़ी चूक किसकी थी? बताइए।",
+     "Ek chaabi ki nakal, aur der saal ki chuppi. Toh is chori me sabse badi chook kiski thi? Bataiye.",
      0.2,
      "ask"
     ]

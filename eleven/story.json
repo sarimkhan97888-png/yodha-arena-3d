@@ -1,11 +1,11 @@
 {
- "title": "Great Gold Robbery 1855",
- "tag": "GREAT GOLD ROBBERY",
- "year": "1855",
+ "title": "Gardner Museum Heist 1990",
+ "tag": "GARDNER MUSEUM HEIST",
+ "year": "1990",
  "sources": [
-  "Wikipedia: Great Gold Robbery",
-  "Wikipedia: Edward Agar",
-  "Old Bailey Online (1857 trial)"
+  "Wikipedia: Isabella Stewart Gardner Museum theft",
+  "FBI.gov: Isabella Stewart Gardner Museum Theft",
+  "Gardner Museum: The Theft"
  ],
  "lines": [
   {
@@ -16,18 +16,20 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "station",
-    "label": "London, 15 May 1855"
+    "kind": "louvre_out",
+    "label": "Boston, 18 March 1990",
+    "night": true,
+    "sign": "CLOSED"
    },
    "ph": [
     [
-     "पंद्रह मई, अठारह सौ पचपन। लंदन की एक रात।",
-     "15 May 1855. London ki ek raat.",
+     "अठारह मार्च, उन्नीस सौ नब्बे। अमेरिका का बोस्टन। रात के क़रीब डेढ़ बजे।",
+     "18 March 1990. Boston, America. Raat ke qareeb der baje.",
      0.5
     ],
     [
-     "लंदन ब्रिज स्टेशन से एक ट्रेन पेरिस की तरफ़ चली। उसमें तीन संदूकों में सोना लदा था।",
-     "London Bridge station se ek train Paris ki taraf chali. Usme teen sandooqon me sona lada tha.",
+     "इसाबेला स्टुअर्ट गार्डनर म्यूज़ियम के दरवाज़े की घंटी बजी।",
+     "Isabella Stewart Gardner Museum ke darwaze ki ghanti baji.",
      0.25
     ]
    ]
@@ -40,39 +42,34 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "boxes",
-    "label": "Teen sandook"
+    "kind": "buzzer",
+    "label": "Do aadmi"
    },
    "ph": [
     [
-     "कुल क़रीब एक सौ दो किलो सोना, उस ज़माने में बारह हज़ार पाउंड का।",
-     "Kul qareeb 102 kilo sona, us zamane me 12 hazaar pound ka.",
-     0.3,
-     "thud"
+     "पुलिस की वर्दी पहने दो आदमी दरवाज़े पर खड़े थे। गार्ड ने उन्हें अंदर आने दिया।",
+     "Police ki vardi pehne do aadmi darwaze par khade the. Guard ne unhe andar aane diya.",
+     0.3
     ]
    ]
   },
   {
    "id": "l03",
-   "mood": "tense",
+   "mood": "shock",
    "speed": 1,
-   "gain": -3,
+   "gain": -2,
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "gang",
-    "label": "4 aadmi"
+    "kind": "basement",
+    "label": "Tehkhana"
    },
    "ph": [
     [
-     "चार आदमियों ने इसे लूटने की योजना बनाई। एडवर्ड एगर, एक पुराना चोर, जो तिजोरियाँ खोलना जानता था। विलियम पियर्स, रेलवे से निकाला गया कर्मचारी।",
-     "4 aadmiyon ne ise lootne ki yojana banayi. Edward Agar, ek purana chor, jo tijoriyan kholna jaanta tha. William Pierce, railway se nikala gaya karmchari.",
-     0.4
-    ],
-    [
-     "और रेलवे के दो अंदर के आदमी, जेम्स बर्गेस और विलियम टेस्टर।",
-     "Aur railway ke do andar ke aadmi, James Burgess aur William Tester.",
-     0.2
+     "पंद्रह मिनट से भी कम में उन्होंने दोनों गार्डों को हथकड़ी लगाई, आँखों पर टेप चिपकाया, और तहख़ाने में बाँध दिया।",
+     "Pandrah minute se bhi kam me unhone dono guardon ko hathkadi lagayi, aankhon par tape chipkaya, aur tehkhane me baandh diya.",
+     0.3,
+     "flash"
     ]
    ]
   },
@@ -84,19 +81,14 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "keys",
-    "label": "Do chaabiyan"
+    "kind": "clock",
+    "label": "81 minute"
    },
    "ph": [
     [
-     "हर तिजोरी में दो ताले थे, और दो चाबियाँ चाहिए थीं।",
-     "Har tijori me do taale the, aur do chaabiyan chahiye thi.",
-     0.4
-    ],
-    [
-     "उन्होंने चाबियों की मोम की छाप ली, और कई बार रेती से घिसकर नक़ली चाबियाँ बनाईं।",
-     "Unhone chaabiyon ki mom ki chhaap li, aur kai baar reti se ghis kar nakli chaabiyan banayi.",
-     0.2
+     "इसके बाद वो पूरे इक्यासी मिनट तक म्यूज़ियम में घूमते रहे।",
+     "Iske baad wo poore ikyaasi minute tak museum me ghoomte rahe.",
+     0.3
     ]
    ]
   },
@@ -108,19 +100,15 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "swap",
-    "label": "Sona gayab"
+    "kind": "hall",
+    "label": "13 kalakritiyan",
+    "gone": true
    },
    "ph": [
     [
-     "फिर एगर ने संदूकों की पट्टियों से कीलें निकालीं, सोने की सलाखें निकालीं, और उतने ही वज़न की सीसे की गोलियाँ भर दीं।",
-     "Phir Agar ne sandooqon ki pattiyon se keelein nikali, sone ki salaakhein nikali, aur utne hi wazan ki seese ki goliyan bhar di.",
-     0.4
-    ],
-    [
-     "और संदूकों को अपनी मुहर से दोबारा सील कर दिया।",
-     "Aur sandooqon ko apni muhar se dobara seal kar diya.",
-     0.2,
+     "तेरह कलाकृतियाँ ग़ायब हो गईं। उनमें वर्मीर की द कॉन्सर्ट, और रेम्ब्रांट की स्टॉर्म ऑन द सी ऑफ़ गैलिली भी थीं।",
+     "13 kalakritiyan gayab ho gayi. Unme Vermeer ki The Concert, aur Rembrandt ki Storm on the Sea of Galilee bhi thi.",
+     0.3,
      "flash"
     ]
    ]
@@ -130,37 +118,38 @@
    "mood": "tense",
    "speed": 1,
    "gain": -3,
-   "echo": 1,
+   "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "boat",
-    "label": "Folkestone, Boulogne"
+    "kind": "news",
+    "label": "Boston",
+    "sub": "$200 million"
    },
    "ph": [
     [
-     "ट्रेन फ़ोकस्टोन पहुँची, फिर जहाज़ से बूलोन। किसी को कुछ पता नहीं चला।",
-     "Train Folkestone pahunchi, phir jahaaz se Boulogne. Kisi ko kuch pata nahi chala.",
+     "एफ़बीआई ने उस वक़्त इनकी क़ीमत दो सौ मिलियन डॉलर आँकी थी।",
+     "FBI ne us waqt inki qeemat 200 million dollar aanki thi.",
      0.3
     ]
    ]
   },
   {
    "id": "l07",
-   "mood": "shock",
+   "mood": "tense",
    "speed": 1,
-   "gain": -2,
+   "gain": -3,
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "weigh",
-    "label": "Paris"
+    "kind": "files",
+    "label": "Suraksha",
+    "big": "TAPES GAYAB"
    },
    "ph": [
     [
-     "पर पेरिस में जब संदूक खुले, तो सोने की जगह सीसे की गोलियाँ निकलीं।",
-     "Par Paris me jab sandook khule, toh sone ki jagah seese ki goliyan nikli.",
-     0.3,
-     "flash"
+     "चोर सुरक्षा कैमरे की टेपें और मोशन डेटा की प्रिंटआउट भी साथ ले गए।",
+     "Chor suraksha camera ki tapein aur motion data ki printout bhi saath le gaye.",
+     0.3
     ]
    ]
   },
@@ -169,22 +158,17 @@
    "mood": "reflect",
    "speed": 1,
    "gain": -3,
-   "echo": 0,
+   "echo": 1,
    "end": 0.4,
    "scene": {
-    "kind": "jail",
-    "label": "Newgate jail"
+    "kind": "emptyframes",
+    "label": "Aaj bhi"
    },
    "ph": [
     [
-     "लगभग डेढ़ साल तक कोई पकड़ा नहीं गया।",
-     "Lagbhag der saal tak koi pakda nahi gaya.",
-     0.4
-    ],
-    [
-     "फिर एगर एक दूसरे जुर्म, जालसाज़ी, में जेल पहुँच गया।",
-     "Phir Agar ek doosre jurm, jaalsaazi, me jail pahunch gaya.",
-     0.2
+     "म्यूज़ियम की संस्थापक की वसीयत के कारण यहाँ कुछ भी हिलाया नहीं जा सकता। इसलिए ख़ाली फ़्रेम आज भी दीवारों पर टँगे हैं।",
+     "Museum ki sansthaapak ki vasiyat ke kaaran yahan kuch bhi hilaya nahi ja sakta. Isliye khaali frame aaj bhi deewaron par tange hain.",
+     0.3
     ]
    ]
   },
@@ -196,46 +180,37 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "jail",
-    "label": "Newgate jail",
-    "fanny": true
+    "kind": "files",
+    "label": "FBI",
+    "big": "2013 - 2015"
    },
    "ph": [
     [
-     "उसने अपनी साथी फ़ैनी केय और बच्चे के लिए पियर्स से मदद माँगी। पियर्स ने मना कर दिया।",
-     "Usne apni saathi Fanny Kay aur bachche ke liye Pierce se madad maangi. Pierce ne mana kar diya.",
-     0.4
-    ],
-    [
-     "तब फ़ैनी ने जेल के गवर्नर को सब बता दिया।",
-     "Tab Fanny ne jail ke governor ko sab bata diya.",
-     0.2,
-     "flash"
+     "एफ़बीआई ने दो हज़ार तेरह में कहा कि उसने चोरों की पहचान कर ली है। और दो हज़ार पंद्रह में कहा कि दोनों अब ज़िंदा नहीं हैं।",
+     "FBI ne 2013 me kaha ki usne choron ki pehchaan kar li hai. Aur 2015 me kaha ki dono ab zinda nahi hain.",
+     0.3
     ]
    ]
   },
   {
    "id": "l10",
-   "mood": "tense",
+   "mood": "reflect",
    "speed": 1,
    "gain": -3,
    "echo": 0,
-   "end": 0.35,
+   "end": 0.45,
    "scene": {
-    "kind": "police",
-    "label": "Nov 1856",
-    "sub": "Giraftaari"
+    "kind": "files",
+    "label": "2026",
+    "big": "INAAM $10 MILLION",
+    "stamp": true
    },
    "ph": [
     [
-     "एगर ने रेलवे के वकील को पूरी योजना बता दी।",
-     "Agar ne railway ke vakeel ko poori yojana bata di.",
-     0.3
-    ],
-    [
-     "नवंबर अठारह सौ छप्पन में पियर्स और बर्गेस पकड़े गए, और टेस्टर दिसंबर में ख़ुद लौट आया।",
-     "Nov 1856 me Pierce aur Burgess pakde gaye, aur Tester December me khud laut aaya.",
-     0.2
+     "पर कोई गिरफ़्तार नहीं हुआ, और कलाकृतियाँ आज तक नहीं मिलीं। इनाम, एक करोड़ डॉलर।",
+     "Par koi giraftaar nahi hua, aur kalakritiyan aaj tak nahi mili. Inaam, ek crore dollar.",
+     0.3,
+     "stamp:UNSOLVED"
     ]
    ]
   },
@@ -245,62 +220,17 @@
    "speed": 1,
    "gain": -3,
    "echo": 0,
-   "end": 0.35,
-   "scene": {
-    "kind": "court",
-    "label": "Old Bailey, 1857"
-   },
-   "ph": [
-    [
-     "जनवरी अठारह सौ सत्तावन, ओल्ड बेली अदालत। जूरी ने सिर्फ़ दस मिनट लिए।",
-     "January 1857, Old Bailey adalat. Jury ne sirf das minute liye.",
-     0.4
-    ],
-    [
-     "बर्गेस और टेस्टर को चौदह साल के निर्वासन की सज़ा मिली। पियर्स को दो साल की कड़ी मेहनत।",
-     "Burgess aur Tester ko 14 saal ke nirvaasan ki saza mili. Pierce ko do saal ki kadi mehnat.",
-     0.3,
-     "stamp:14 YEARS"
-    ]
-   ]
-  },
-  {
-   "id": "l12",
-   "mood": "reflect",
-   "speed": 1,
-   "gain": -3,
-   "echo": 1,
-   "end": 0.45,
-   "scene": {
-    "kind": "boxes",
-    "label": "Sone ka kya hua",
-    "melt": true
-   },
-   "ph": [
-    [
-     "सोने की सलाखें पिघलाकर छोटी कर दी गई थीं। क़रीब ढाई हज़ार पाउंड का सोना एक ख़रीदार को बेचा गया।",
-     "Sone ki salaakhein pighla kar chhoti kar di gayi thi. Qareeb dhaai hazaar pound ka sona ek kharidaar ko becha gaya.",
-     0.3
-    ]
-   ]
-  },
-  {
-   "id": "l13",
-   "mood": "calm",
-   "speed": 1,
-   "gain": -3,
-   "echo": 0,
    "end": 0.5,
    "scene": {
     "kind": "narr",
-    "q": "SABSE BADI CHOOK KISKI?",
+    "q": "WO PAINTINGS AB KAHAN HAIN?",
     "stamp": "?",
-    "sub": "Aapka jawab?"
+    "sub": "Aapka andaza?"
    },
    "ph": [
     [
-     "एक चाबी की नक़ल, और डेढ़ साल की चुप्पी। तो इस चोरी में सबसे बड़ी चूक किसकी थी? बताइए।",
-     "Ek chaabi ki nakal, aur der saal ki chuppi. Toh is chori me sabse badi chook kiski thi? Bataiye.",
+     "तो वो पेंटिंग्स आज कहाँ होंगी? आपका क्या अंदाज़ा है? बताइए।",
+     "Toh wo paintings aaj kahan hongi? Aapka kya andaza hai? Bataiye.",
      0.2,
      "ask"
     ]

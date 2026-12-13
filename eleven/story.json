@@ -1,11 +1,11 @@
 {
- "title": "Gardner Museum Heist 1990",
- "tag": "GARDNER MUSEUM HEIST",
- "year": "1990",
+ "title": "Great Brinks Robbery 1950",
+ "tag": "BRINK'S ROBBERY",
+ "year": "1950",
  "sources": [
-  "Wikipedia: Isabella Stewart Gardner Museum theft",
-  "FBI.gov: Isabella Stewart Gardner Museum Theft",
-  "Gardner Museum: The Theft"
+  "Wikipedia: Great Brink's Robbery",
+  "FBI.gov: Brink's Robbery",
+  "Boston Public Library archives"
  ],
  "lines": [
   {
@@ -17,19 +17,19 @@
    "end": 0.35,
    "scene": {
     "kind": "louvre_out",
-    "label": "Boston, 18 March 1990",
+    "label": "Boston, 17 Jan 1950",
     "night": true,
-    "sign": "CLOSED"
+    "sign": "BRINK'S"
    },
    "ph": [
     [
-     "अठारह मार्च, उन्नीस सौ नब्बे। अमेरिका का बोस्टन। रात के क़रीब डेढ़ बजे।",
-     "18 March 1990. Boston, America. Raat ke qareeb der baje.",
+     "सत्रह जनवरी, उन्नीस सौ पचास। बोस्टन। शाम के क़रीब सात बजे।",
+     "17 January 1950. Boston. Shaam ke qareeb saat baje.",
      0.5
     ],
     [
-     "इसाबेला स्टुअर्ट गार्डनर म्यूज़ियम के दरवाज़े की घंटी बजी।",
-     "Isabella Stewart Gardner Museum ke darwaze ki ghanti baji.",
+     "ब्रिंक्स की इमारत में पैसों से भरी तिजोरी थी।",
+     "Brink's ki imaarat me paison se bhari tijori thi.",
      0.25
     ]
    ]
@@ -42,19 +42,47 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "buzzer",
-    "label": "Do aadmi"
+    "kind": "keys",
+    "label": "Kai mahine",
+    "k1": "lock nikaala",
+    "k2": "chaabi banwayi",
+    "k3": "lock wapas laga diya"
    },
    "ph": [
     [
-     "पुलिस की वर्दी पहने दो आदमी दरवाज़े पर खड़े थे। गार्ड ने उन्हें अंदर आने दिया।",
-     "Police ki vardi pehne do aadmi darwaze par khade the. Guard ne unhe andar aane diya.",
+     "कई महीनों तक उन्होंने हर ताला निकालकर उसकी चाबी बनवाई, और ताला वापस लगा दिया।",
+     "Kai mahino tak unhone har taala nikaal kar uski chaabi banwayi, aur taala wapas laga diya.",
      0.3
     ]
    ]
   },
   {
    "id": "l03",
+   "mood": "tense",
+   "speed": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.35,
+   "scene": {
+    "kind": "crew",
+    "label": "7 andar, 2 car me"
+   },
+   "ph": [
+    [
+     "सात आदमी अंदर गए, और दो बाहर गाड़ी में इंतज़ार करते रहे।",
+     "Saat aadmi andar gaye, aur do bahar gaadi me intezaar karte rahe.",
+     0.3
+    ],
+    [
+     "चौफ़र की टोपी, रबर के हैलोवीन मास्क, और रबर के तले वाले जूते।",
+     "Chauffeur ki topi, rubber ke Halloween mask, aur rubber ke tale wale joote.",
+     0.2,
+     "thud"
+    ]
+   ]
+  },
+  {
+   "id": "l04",
    "mood": "shock",
    "speed": 1,
    "gain": -2,
@@ -62,19 +90,20 @@
    "end": 0.35,
    "scene": {
     "kind": "basement",
-    "label": "Tehkhana"
+    "label": "Vault",
+    "big": "5 karmchari baandhe"
    },
    "ph": [
     [
-     "पंद्रह मिनट से भी कम में उन्होंने दोनों गार्डों को हथकड़ी लगाई, आँखों पर टेप चिपकाया, और तहख़ाने में बाँध दिया।",
-     "Pandrah minute se bhi kam me unhone dono guardon ko hathkadi lagayi, aankhon par tape chipkaya, aur tehkhane me baandh diya.",
+     "वॉल्ट के पाँच कर्मचारियों को बाँध दिया गया, और उनके मुँह पर टेप चिपका दिया गया।",
+     "Vault ke paanch karmchariyon ko baandh diya gaya, aur unke munh par tape chipka diya gaya.",
      0.3,
      "flash"
     ]
    ]
   },
   {
-   "id": "l04",
+   "id": "l05",
    "mood": "tense",
    "speed": 1,
    "gain": -3,
@@ -82,93 +111,81 @@
    "end": 0.35,
    "scene": {
     "kind": "clock",
-    "label": "81 minute"
+    "label": "Sirf 20 minute",
+    "max": 20
    },
    "ph": [
     [
-     "इसके बाद वो पूरे इक्यासी मिनट तक म्यूज़ियम में घूमते रहे।",
-     "Iske baad wo poore ikyaasi minute tak museum me ghoomte rahe.",
+     "और बस क़रीब बीस मिनट में काम ख़त्म।",
+     "Aur bas qareeb bees minute me kaam khatam.",
      0.3
     ]
    ]
   },
   {
-   "id": "l05",
+   "id": "l06",
    "mood": "shock",
    "speed": 1,
    "gain": -2,
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "hall",
-    "label": "13 kalakritiyan",
-    "gone": true
+    "kind": "news",
+    "label": "Boston",
+    "sub": "$2.7 million"
    },
    "ph": [
     [
-     "तेरह कलाकृतियाँ ग़ायब हो गईं। उनमें वर्मीर की द कॉन्सर्ट, और रेम्ब्रांट की स्टॉर्म ऑन द सी ऑफ़ गैलिली भी थीं।",
-     "13 kalakritiyan gayab ho gayi. Unme Vermeer ki The Concert, aur Rembrandt ki Storm on the Sea of Galilee bhi thi.",
+     "वो क़रीब सत्ताईस लाख डॉलर ले गए, नक़द और चेक मिलाकर।",
+     "Wo qareeb sattaais lakh dollar le gaye, naqad aur check milakar.",
      0.3,
      "flash"
     ]
    ]
   },
   {
-   "id": "l06",
-   "mood": "tense",
-   "speed": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.35,
-   "scene": {
-    "kind": "news",
-    "label": "Boston",
-    "sub": "$200 million"
-   },
-   "ph": [
-    [
-     "एफ़बीआई ने उस वक़्त इनकी क़ीमत दो सौ मिलियन डॉलर आँकी थी।",
-     "FBI ne us waqt inki qeemat 200 million dollar aanki thi.",
-     0.3
-    ]
-   ]
-  },
-  {
    "id": "l07",
-   "mood": "tense",
-   "speed": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.35,
-   "scene": {
-    "kind": "files",
-    "label": "Suraksha",
-    "big": "TAPES GAYAB"
-   },
-   "ph": [
-    [
-     "चोर सुरक्षा कैमरे की टेपें और मोशन डेटा की प्रिंटआउट भी साथ ले गए।",
-     "Chor suraksha camera ki tapein aur motion data ki printout bhi saath le gaye.",
-     0.3
-    ]
-   ]
-  },
-  {
-   "id": "l08",
    "mood": "reflect",
    "speed": 1,
    "gain": -3,
    "echo": 1,
    "end": 0.4,
    "scene": {
-    "kind": "emptyframes",
-    "label": "Aaj bhi"
+    "kind": "files",
+    "label": "Sadi ka crime",
+    "big": "PERFECT CRIME?"
    },
    "ph": [
     [
-     "म्यूज़ियम की संस्थापक की वसीयत के कारण यहाँ कुछ भी हिलाया नहीं जा सकता। इसलिए ख़ाली फ़्रेम आज भी दीवारों पर टँगे हैं।",
-     "Museum ki sansthaapak ki vasiyat ke kaaran yahan kuch bhi hilaya nahi ja sakta. Isliye khaali frame aaj bhi deewaron par tange hain.",
+     "इसे सदी का सबसे सही अपराध कहा गया।",
+     "Ise sadi ka sabse sahi apraadh kaha gaya.",
      0.3
+    ]
+   ]
+  },
+  {
+   "id": "l08",
+   "mood": "tense",
+   "speed": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.35,
+   "scene": {
+    "kind": "cells",
+    "label": "1956",
+    "c1": "Jan 1956",
+    "c2": "O'Keefe bola"
+   },
+   "ph": [
+    [
+     "फिर उन्नीस सौ छप्पन में, गिरोह के एक सदस्य ओ'कीफ़ पर गोली चली।",
+     "Phir 1956 me, giroh ke ek sadasya O'Keefe par goli chali.",
+     0.3
+    ],
+    [
+     "अस्पताल में उसने एफ़बीआई से बात करने का फ़ैसला किया।",
+     "Aspataal me usne FBI se baat karne ka faisla kiya.",
+     0.2
     ]
    ]
   },
@@ -182,40 +199,60 @@
    "scene": {
     "kind": "files",
     "label": "FBI",
-    "big": "2013 - 2015"
+    "big": "5 DIN BAAKI"
    },
    "ph": [
     [
-     "एफ़बीआई ने दो हज़ार तेरह में कहा कि उसने चोरों की पहचान कर ली है। और दो हज़ार पंद्रह में कहा कि दोनों अब ज़िंदा नहीं हैं।",
-     "FBI ne 2013 me kaha ki usne choron ki pehchaan kar li hai. Aur 2015 me kaha ki dono ab zinda nahi hain.",
-     0.3
+     "एफ़बीआई ने छह आदमी गिरफ़्तार किए, मियाद ख़त्म होने से सिर्फ़ पाँच दिन पहले।",
+     "FBI ne chhe aadmi giraftaar kiye, miyaad khatam hone se sirf paanch din pehle.",
+     0.3,
+     "flash"
     ]
    ]
   },
   {
    "id": "l10",
-   "mood": "reflect",
+   "mood": "calm",
    "speed": 1,
    "gain": -3,
    "echo": 0,
-   "end": 0.45,
+   "end": 0.35,
    "scene": {
-    "kind": "files",
-    "label": "2026",
-    "big": "INAAM $10 MILLION",
-    "stamp": true
+    "kind": "court",
+    "label": "Trial, 1956",
+    "jurors": 12
    },
    "ph": [
     [
-     "पर कोई गिरफ़्तार नहीं हुआ, और कलाकृतियाँ आज तक नहीं मिलीं। इनाम, एक करोड़ डॉलर।",
-     "Par koi giraftaar nahi hua, aur kalakritiyan aaj tak nahi mili. Inaam, ek crore dollar.",
+     "मुक़दमे के बाद आठ आदमियों को उम्रक़ैद की सज़ा मिली। ओ'कीफ़ को चार साल।",
+     "Mukadme ke baad aath aadmiyon ko umrqaid ki saza mili. O'Keefe ko chaar saal.",
      0.3,
-     "stamp:UNSOLVED"
+     "stamp:LIFE"
     ]
    ]
   },
   {
    "id": "l11",
+   "mood": "reflect",
+   "speed": 1,
+   "gain": -3,
+   "echo": 1,
+   "end": 0.45,
+   "scene": {
+    "kind": "files",
+    "label": "Baad me",
+    "big": "SIRF $58,000"
+   },
+   "ph": [
+    [
+     "लूट के सत्ताईस लाख में से सिर्फ़ अट्ठावन हज़ार डॉलर वापस मिले।",
+     "Loot ke sattaais lakh me se sirf athaawan hazaar dollar wapas mile.",
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "l12",
    "mood": "calm",
    "speed": 1,
    "gain": -3,
@@ -223,14 +260,14 @@
    "end": 0.5,
    "scene": {
     "kind": "narr",
-    "q": "WO PAINTINGS AB KAHAN HAIN?",
+    "q": "PERFECT CHORI?",
     "stamp": "?",
-    "sub": "Aapka andaza?"
+    "sub": "Aapka jawab?"
    },
    "ph": [
     [
-     "तो वो पेंटिंग्स आज कहाँ होंगी? आपका क्या अंदाज़ा है? बताइए।",
-     "Toh wo paintings aaj kahan hongi? Aapka kya andaza hai? Bataiye.",
+     "तो क्या ये सचमुच सदी की सबसे परफ़ेक्ट चोरी थी? बताइए।",
+     "Toh kya ye sachmuch sadi ki sabse perfect chori thi? Bataiye.",
      0.2,
      "ask"
     ]

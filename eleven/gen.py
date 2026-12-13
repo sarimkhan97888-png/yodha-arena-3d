@@ -1,0 +1,39 @@
+import json, os, sys, urllib.request, urllib.error, pathlib
+VOICE = os.environ.get("EL_VOICE", "pNInz6obpgDQGcFmaJgB")  # premade "Adam"
+keys = [os.environ.get(f"ELEVENLABS_API_KEY_{i}") for i in (1, 2, 3)]
+keys = [k for k in keys if k]
+S = json.load(open("eleven/story.json"))
+ST = {"fear": (.35, .45), "tense": (.40, .40), "shock": (.30, .55), "climax": (.25, .65),
+      "calm": (.55, .25), "reflect": (.50, .35), "love": (.50, .35)}
+out = pathlib.Path("eleven/out"); out.mkdir(exist_ok=True)
+flat = [(l["id"], i, p[0], l["mood"]) for l in S["lines"] for i, p in enumerate(l["ph"])]
+start = sum(ord(c) for c in S["title"]) % len(keys)
+def call(key, text, mood, prev, nxt):
+    stab, sty = ST.get(mood, (.45, .35))
+    body = {"text": text, "model_id": "eleven_multilingual_v2",
+            "voice_settings": {"stability": stab, "similarity_boost": .8, "style": sty, "use_speaker_boost": True}}
+    if prev: body["previous_text"] = prev
+    if nxt: body["next_text"] = nxt
+    r = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}?output_format=mp3_44100_128",
+        data=json.dumps(body).encode(), headers={"xi-api-key": key, "Content-Type": "application/json"})
+    return urllib.request.urlopen(r, timeout=90).read()
+ok = True
+for n, (lid, i, text, mood) in enumerate(flat):
+    prev = flat[n-1][2] if n else None; nxt = flat[n+1][2] if n+1 < len(flat) else None
+    done = False
+    for off in range(len(keys)):
+        k = keys[(start + off) % len(keys)]
+        try:
+            (out / f"{lid}_{i}.mp3").write_bytes(call(k, text, mood, prev, nxt)); done = True; break
+        except urllib.error.HTTPError as e:
+            print(lid, i, "key", (start + off) % len(keys) + 1, "HTTP", e.code, e.read()[:120]); continue
+        except Exception as e:
+            print(lid, i, "err", e); continue
+    if not done: ok = False
+    print(lid, i, "ok" if done else "FAILED")
+for j, k in enumerate(keys, 1):
+    try:
+        r = urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": k})
+        d = json.load(urllib.request.urlopen(r, timeout=20)); print("key", j, "used", d["character_count"], "of", d["character_limit"])
+    except Exception as e: print("key", j, "usage err", e)
+sys.exit(0 if ok else 1)

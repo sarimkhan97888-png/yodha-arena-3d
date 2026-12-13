@@ -1,0 +1,256 @@
+{
+ "title": "D.B. Cooper 1971",
+ "tag": "D.B. COOPER",
+ "year": "1971",
+ "sources": [
+  "Wikipedia: D. B. Cooper",
+  "FBI.gov: D.B. Cooper case",
+  "National Archives"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "mood": "fear",
+   "speed": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.4,
+   "scene": {
+    "kind": "plane",
+    "label": "USA, 24 Nov 1971"
+   },
+   "ph": [
+    [
+     "चौबीस नवंबर, उन्नीस सौ इकहत्तर। अमेरिका। थैंक्सगिविंग से एक रात पहले।",
+     "24 November 1971, America. Thanksgiving se ek raat pehle.",
+     0.6
+    ],
+    [
+     "एक बोइंग सात सौ सत्ताईस, पोर्टलैंड से सिएटल की तरफ़ उड़ रहा था।",
+     "Ek Boeing 727, Portland se Seattle ki taraf ud raha tha.",
+     0.2
+    ]
+   ]
+  },
+  {
+   "id": "l02",
+   "mood": "tense",
+   "speed": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.4,
+   "scene": {
+    "kind": "cabin",
+    "label": "Flight 305"
+   },
+   "ph": [
+    [
+     "पीछे की सीट पर एक आदमी बैठा था। काला सूट, काला चश्मा, हाथ में ब्रीफ़केस।",
+     "Peeche ek aadmi baitha tha. Kala suit, kala chashma, haath me briefcase.",
+     0.5
+    ],
+    [
+     "टिकट पर नाम था, डैन कूपर।",
+     "Ticket par naam tha, Dan Cooper.",
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "mood": "shock",
+   "speed": 0.98,
+   "gain": -2,
+   "echo": 0,
+   "end": 0.4,
+   "scene": {
+    "kind": "cabin",
+    "label": "Flight 305",
+    "note": true
+   },
+   "ph": [
+    [
+     "उसने एयर होस्टेस को एक पर्ची थमाई।",
+     "Usne air hostess ko ek parchi thamai.",
+     0.5
+    ],
+    [
+     "उस पर लिखा था: मेरे ब्रीफ़केस में बम है। मेरे पास आकर बैठो।",
+     "Us par likha tha: Mere briefcase me bomb hai. Mere paas aakar baitho.",
+     0.3,
+     "flash"
+    ],
+    [
+     "अंदर बैटरी और लाल नलियाँ थीं, जो डायनामाइट जैसी लग रही थीं।",
+     "Andar battery aur laal naliyan thi, jo dynamite jaisi lag rahi thi.",
+     0.2
+    ]
+   ]
+  },
+  {
+   "id": "l04",
+   "mood": "tense",
+   "speed": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.4,
+   "scene": {
+    "kind": "cash",
+    "label": "Uski maang"
+   },
+   "ph": [
+    [
+     "माँग सीधी थी। दो लाख डॉलर, चार पैराशूट, और सिएटल में ईंधन का टैंकर।",
+     "Maang seedhi thi. 2 lakh dollar, 4 parachute, aur Seattle me fuel tanker.",
+     0.3,
+     "thud"
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "mood": "calm",
+   "speed": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.4,
+   "scene": {
+    "kind": "plane",
+    "label": "Seattle"
+   },
+   "ph": [
+    [
+     "सिएटल में पैसे और पैराशूट पहुँचे। यात्रियों को उतरने दिया गया।",
+     "Seattle me paise aur parachute pahunche. Yatriyon ko utarne diya gaya.",
+     0.4
+    ],
+    [
+     "फिर वो जहाज़ दोबारा उड़ा।",
+     "Phir wo jahaaz dobara ud gaya.",
+     0.2
+    ]
+   ]
+  },
+  {
+   "id": "l06",
+   "mood": "climax",
+   "speed": 0.95,
+   "gain": -1,
+   "echo": 1,
+   "end": 0.5,
+   "scene": {
+    "kind": "jump",
+    "label": "Raat ke 8 baje"
+   },
+   "ph": [
+    [
+     "रात क़रीब आठ बजे, पीछे का सीढ़ीनुमा दरवाज़ा खुला।",
+     "Raat qareeb 8 baje, peeche ka seedhinuma darwaza khula.",
+     0.5
+    ],
+    [
+     "और वो आदमी, अँधेरी रात में, हवा में कूद गया।",
+     "Aur wo aadmi, andheri raat me, hawa me kood gaya.",
+     0.2,
+     "flash"
+    ]
+   ]
+  },
+  {
+   "id": "l07",
+   "mood": "shock",
+   "speed": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.4,
+   "scene": {
+    "kind": "files",
+    "label": "FBI"
+   },
+   "ph": [
+    [
+     "वो ज़िंदा बचा या नहीं, कोई नहीं जानता।",
+     "Wo zinda bacha ya nahi, koi nahi jaanta.",
+     0.4
+    ],
+    [
+     "एफ़बीआई ने पैंतालीस साल तक जाँच की।",
+     "FBI ne 45 saal tak jaanch ki.",
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "l08",
+   "mood": "reflect",
+   "speed": 0.95,
+   "gain": -3,
+   "echo": 1,
+   "end": 0.5,
+   "scene": {
+    "kind": "river",
+    "label": "1980"
+   },
+   "ph": [
+    [
+     "उन्नीस सौ अस्सी में, एक आठ साल के बच्चे को नदी किनारे क़रीब छह हज़ार डॉलर मिले।",
+     "1980 me, ek 8 saal ke bachche ko nadi kinare qareeb 6 hazaar dollar mile.",
+     0.4
+    ],
+    [
+     "वही फिरौती के नोट थे।",
+     "Wahi fidya ke note the.",
+     0.3,
+     "flash"
+    ]
+   ]
+  },
+  {
+   "id": "l09",
+   "mood": "reflect",
+   "speed": 0.95,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.5,
+   "scene": {
+    "kind": "files",
+    "label": "2016",
+    "stamp": true
+   },
+   "ph": [
+    [
+     "दो हज़ार सोलह में एफ़बीआई ने सक्रिय जाँच बंद कर दी।",
+     "2016 me FBI ne active jaanch band kar di.",
+     0.3
+    ],
+    [
+     "कूपर कौन था? आज भी पता नहीं।",
+     "Cooper kaun tha? Aaj bhi pata nahi.",
+     0.3,
+     "stamp:UNSOLVED"
+    ]
+   ]
+  },
+  {
+   "id": "l10",
+   "mood": "calm",
+   "speed": 0.95,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.5,
+   "scene": {
+    "kind": "narr",
+    "q": "BACH GAYA ya JUNGLE ME KHO GAYA?",
+    "stamp": "?"
+   },
+   "ph": [
+    [
+     "तो क्या वो बच गया, या जंगल में ही खो गया? आपको क्या लगता है?",
+     "Toh kya wo bach gaya, ya jungle me hi kho gaya? Aapko kya lagta hai?",
+     0.2,
+     "ask"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,11 +1,11 @@
 {
- "title": "D.B. Cooper 1971",
- "tag": "D.B. COOPER",
- "year": "1971",
+ "title": "Mona Lisa Theft 1911",
+ "tag": "MONA LISA THEFT",
+ "year": "1911",
  "sources": [
-  "Wikipedia: D. B. Cooper",
-  "FBI.gov: D.B. Cooper case",
-  "National Archives"
+  "Wikipedia: Vincenzo Peruggia",
+  "Wikipedia: Mona Lisa",
+  "History.com: The Heist that Made the Mona Lisa Famous"
  ],
  "lines": [
   {
@@ -14,21 +14,21 @@
    "speed": 1,
    "gain": -3,
    "echo": 0,
-   "end": 0.4,
+   "end": 0.35,
    "scene": {
-    "kind": "plane",
-    "label": "USA, 24 Nov 1971"
+    "kind": "louvre_out",
+    "label": "Paris, 21 Aug 1911"
    },
    "ph": [
     [
-     "चौबीस नवंबर, उन्नीस सौ इकहत्तर। अमेरिका। थैंक्सगिविंग से एक रात पहले।",
-     "24 November 1971, America. Thanksgiving se ek raat pehle.",
-     0.6
+     "इक्कीस अगस्त, उन्नीस सौ ग्यारह। पेरिस। सोमवार की सुबह।",
+     "21 August 1911, Paris. Somvar ki subah.",
+     0.5
     ],
     [
-     "एक बोइंग सात सौ सत्ताईस, पोर्टलैंड से सिएटल की तरफ़ उड़ रहा था।",
-     "Ek Boeing 727, Portland se Seattle ki taraf ud raha tha.",
-     0.2
+     "लूव्र म्यूज़ियम बंद था, और अंदर सन्नाटा था।",
+     "Louvre museum band tha, aur andar sannata tha.",
+     0.25
     ]
    ]
   },
@@ -38,119 +38,115 @@
    "speed": 1,
    "gain": -3,
    "echo": 0,
-   "end": 0.4,
+   "end": 0.35,
    "scene": {
-    "kind": "cabin",
-    "label": "Flight 305"
+    "kind": "smock",
+    "label": "Vincenzo Peruggia"
    },
    "ph": [
     [
-     "पीछे की सीट पर एक आदमी बैठा था। काला सूट, काला चश्मा, हाथ में ब्रीफ़केस।",
-     "Peeche ek aadmi baitha tha. Kala suit, kala chashma, haath me briefcase.",
-     0.5
+     "एक आदमी सफ़ेद कोट पहने, चुपचाप अंदर घुसा। बिल्कुल कर्मचारी जैसा।",
+     "Ek aadmi safed coat pehne, chupchaap andar ghusa. Bilkul karmchari jaisa.",
+     0.4
     ],
     [
-     "टिकट पर नाम था, डैन कूपर।",
-     "Ticket par naam tha, Dan Cooper.",
-     0.3
+     "उसका नाम था, विनचेंज़ो पेरुजिया।",
+     "Uska naam tha, Vincenzo Peruggia.",
+     0.25
     ]
    ]
   },
   {
    "id": "l03",
-   "mood": "shock",
-   "speed": 0.98,
-   "gain": -2,
-   "echo": 0,
-   "end": 0.4,
-   "scene": {
-    "kind": "cabin",
-    "label": "Flight 305",
-    "note": true
-   },
-   "ph": [
-    [
-     "उसने एयर होस्टेस को एक पर्ची थमाई।",
-     "Usne air hostess ko ek parchi thamai.",
-     0.5
-    ],
-    [
-     "उस पर लिखा था: मेरे ब्रीफ़केस में बम है। मेरे पास आकर बैठो।",
-     "Us par likha tha: Mere briefcase me bomb hai. Mere paas aakar baitho.",
-     0.3,
-     "flash"
-    ],
-    [
-     "अंदर बैटरी और लाल नलियाँ थीं, जो डायनामाइट जैसी लग रही थीं।",
-     "Andar battery aur laal naliyan thi, jo dynamite jaisi lag rahi thi.",
-     0.2
-    ]
-   ]
-  },
-  {
-   "id": "l04",
    "mood": "tense",
    "speed": 1,
    "gain": -3,
    "echo": 0,
-   "end": 0.4,
+   "end": 0.35,
    "scene": {
-    "kind": "cash",
-    "label": "Uski maang"
+    "kind": "hall",
+    "label": "Salon Carre"
    },
    "ph": [
     [
-     "माँग सीधी थी। दो लाख डॉलर, चार पैराशूट, और सिएटल में ईंधन का टैंकर।",
-     "Maang seedhi thi. 2 lakh dollar, 4 parachute, aur Seattle me fuel tanker.",
-     0.3,
+     "सैलों कारे नाम के कमरे में कोई नहीं था। दीवार पर, चार लोहे की कीलों पर, एक छोटी सी पेंटिंग टँगी थी।",
+     "Salon Carre naam ke kamre me koi nahi tha. Deewar par, chaar lohe ki keelon par, ek chhoti si painting tangi thi.",
+     0.5
+    ],
+    [
+     "मोना लिसा।",
+     "Mona Lisa.",
+     0.2,
      "thud"
     ]
    ]
   },
   {
-   "id": "l05",
-   "mood": "calm",
+   "id": "l04",
+   "mood": "shock",
    "speed": 1,
-   "gain": -3,
+   "gain": -2,
    "echo": 0,
-   "end": 0.4,
+   "end": 0.35,
    "scene": {
-    "kind": "plane",
-    "label": "Seattle"
+    "kind": "stairs",
+    "label": "Seedhiyan"
    },
    "ph": [
     [
-     "सिएटल में पैसे और पैराशूट पहुँचे। यात्रियों को उतरने दिया गया।",
-     "Seattle me paise aur parachute pahunche. Yatriyon ko utarne diya gaya.",
-     0.4
+     "उसने पेंटिंग दीवार से उतारी। भारी फ़्रेम सीढ़ियों पर ही छोड़ दिया।",
+     "Usne painting deewar se utaari. Bhaari frame seedhiyon par hi chhod diya.",
+     0.4,
+     "flash"
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "mood": "tense",
+   "speed": 1,
+   "gain": -3,
+   "echo": 1,
+   "end": 0.3,
+   "scene": {
+    "kind": "door",
+    "label": "Service door"
+   },
+   "ph": [
+    [
+     "सर्विस दरवाज़ा बंद था। तभी एक प्लंबर आया, उसे कर्मचारी समझा, और ताला खोल दिया।",
+     "Service darwaza band tha. Tabhi ek plumber aaya, use karmchari samjha, aur tala khol diya.",
+     0.5
     ],
     [
-     "फिर वो जहाज़ दोबारा उड़ा।",
-     "Phir wo jahaaz dobara ud gaya.",
-     0.2
+     "और दुनिया की सबसे मशहूर पेंटिंग, चुपचाप बाहर निकल गई।",
+     "Aur duniya ki sabse mashhoor painting, chupchaap bahar nikal gayi.",
+     0.2,
+     "flash"
     ]
    ]
   },
   {
    "id": "l06",
-   "mood": "climax",
-   "speed": 0.95,
-   "gain": -1,
-   "echo": 1,
-   "end": 0.5,
+   "mood": "calm",
+   "speed": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.35,
    "scene": {
-    "kind": "jump",
-    "label": "Raat ke 8 baje"
+    "kind": "hall",
+    "label": "22 August",
+    "gone": true
    },
    "ph": [
     [
-     "रात क़रीब आठ बजे, पीछे का सीढ़ीनुमा दरवाज़ा खुला।",
-     "Raat qareeb 8 baje, peeche ka seedhinuma darwaza khula.",
+     "किसी को पता ही नहीं चला। पूरा एक दिन बीत गया।",
+     "Kisi ko pata hi nahi chala. Poora ek din beet gaya.",
      0.5
     ],
     [
-     "और वो आदमी, अँधेरी रात में, हवा में कूद गया।",
-     "Aur wo aadmi, andheri raat me, hawa me kood gaya.",
+     "अगले दिन एक चित्रकार, कॉपी बनाने आया, और दीवार पर सिर्फ़ चार कीलें मिलीं।",
+     "Agle din ek chitrakaar, copy banane aaya, aur deewar par sirf chaar keelein mili.",
      0.2,
      "flash"
     ]
@@ -158,95 +154,178 @@
   },
   {
    "id": "l07",
-   "mood": "shock",
+   "mood": "tense",
    "speed": 1,
    "gain": -3,
    "echo": 0,
-   "end": 0.4,
+   "end": 0.35,
    "scene": {
-    "kind": "files",
-    "label": "FBI"
+    "kind": "news",
+    "label": "Paris"
    },
    "ph": [
     [
-     "वो ज़िंदा बचा या नहीं, कोई नहीं जानता।",
-     "Wo zinda bacha ya nahi, koi nahi jaanta.",
-     0.4
-    ],
-    [
-     "एफ़बीआई ने पैंतालीस साल तक जाँच की।",
-     "FBI ne 45 saal tak jaanch ki.",
+     "अख़बारों में हंगामा मच गया। म्यूज़ियम हफ़्ते भर बंद रहा।",
+     "Akhbaaron me hungama mach gaya. Museum hafte bhar band raha.",
      0.3
     ]
    ]
   },
   {
    "id": "l08",
-   "mood": "reflect",
-   "speed": 0.95,
+   "mood": "tense",
+   "speed": 1,
    "gain": -3,
-   "echo": 1,
-   "end": 0.5,
+   "echo": 0,
+   "end": 0.35,
    "scene": {
-    "kind": "river",
-    "label": "1980"
+    "kind": "suspects",
+    "label": "Poochtaach"
    },
    "ph": [
     [
-     "उन्नीस सौ अस्सी में, एक आठ साल के बच्चे को नदी किनारे क़रीब छह हज़ार डॉलर मिले।",
-     "1980 me, ek 8 saal ke bachche ko nadi kinare qareeb 6 hazaar dollar mile.",
+     "पुलिस ने दो मशहूर लोगों से पूछताछ की, पाब्लो पिकासो और गियोम अपोलिनेयर।",
+     "Police ne do mashhoor logon se poochtaach ki, Pablo Picasso aur Guillaume Apollinaire.",
      0.4
     ],
     [
-     "वही फिरौती के नोट थे।",
-     "Wahi fidya ke note the.",
-     0.3,
-     "flash"
+     "पुलिस दो बार असली चोर के घर भी गई, पर पेंटिंग नहीं ढूँढ पाई।",
+     "Police do baar asli chor ke ghar bhi gayi, par painting nahi dhoondh paayi.",
+     0.2
     ]
    ]
   },
   {
    "id": "l09",
    "mood": "reflect",
-   "speed": 0.95,
+   "speed": 1,
    "gain": -3,
-   "echo": 0,
-   "end": 0.5,
+   "echo": 1,
+   "end": 0.4,
    "scene": {
-    "kind": "files",
-    "label": "2016",
-    "stamp": true
+    "kind": "trunk",
+    "label": "Do saal"
    },
    "ph": [
     [
-     "दो हज़ार सोलह में एफ़बीआई ने सक्रिय जाँच बंद कर दी।",
-     "2016 me FBI ne active jaanch band kar di.",
+     "पेंटिंग एक संदूक में, उसके छोटे से कमरे में, पूरे दो साल पड़ी रही।",
+     "Painting ek sandook me, uske chhote se kamre me, poore do saal padi rahi.",
      0.3
-    ],
-    [
-     "कूपर कौन था? आज भी पता नहीं।",
-     "Cooper kaun tha? Aaj bhi pata nahi.",
-     0.3,
-     "stamp:UNSOLVED"
     ]
    ]
   },
   {
    "id": "l10",
+   "mood": "tense",
+   "speed": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.35,
+   "scene": {
+    "kind": "florence",
+    "label": "Florence, 1913"
+   },
+   "ph": [
+    [
+     "उन्नीस सौ तेरह में उसने इटली के एक गैलरी मालिक को चिट्ठी लिखी, और अपना नाम बताया, लियोनार्डो।",
+     "1913 me usne Italy ke ek gallery maalik ko chitthi likhi, aur apna naam bataya, Leonardo.",
+     0.4
+    ],
+    [
+     "वो फ़्लोरेंस आया, और पेंटिंग बेचने की बात की।",
+     "Wo Florence aaya, aur painting bechne ki baat ki.",
+     0.2
+    ]
+   ]
+  },
+  {
+   "id": "l11",
+   "mood": "shock",
+   "speed": 1,
+   "gain": -2,
+   "echo": 0,
+   "end": 0.35,
+   "scene": {
+    "kind": "police",
+    "label": "Uffizi",
+    "sub": "Uffizi ke visheshagya"
+   },
+   "ph": [
+    [
+     "गैलरी के मालिक ने उफ़ीज़ी म्यूज़ियम के विशेषज्ञ को बुलाया। पेंटिंग असली निकली।",
+     "Gallery ke maalik ne Uffizi museum ke visheshagya ko bulaya. Painting asli nikli.",
+     0.4
+    ],
+    [
+     "पेरुजिया को उसके होटल से गिरफ़्तार कर लिया गया।",
+     "Peruggia ko uske hotel se giraftaar kar liya gaya.",
+     0.2,
+     "flash"
+    ]
+   ]
+  },
+  {
+   "id": "l12",
    "mood": "calm",
-   "speed": 0.95,
+   "speed": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.4,
+   "scene": {
+    "kind": "court",
+    "label": "Trial"
+   },
+   "ph": [
+    [
+     "उसने कहा, मैंने इटली की चीज़ इटली को लौटाने के लिए चुराई थी। पर कई जानकार इस बात पर यक़ीन नहीं करते।",
+     "Usne kaha, maine Italy ki cheez Italy ko lautane ke liye churayi thi. Par kai jaankaar is baat par yaqeen nahi karte.",
+     0.4
+    ],
+    [
+     "सज़ा मिली एक साल, पर जेल में सिर्फ़ सात महीने रहा।",
+     "Saza mili ek saal, par jail me sirf saat mahine raha.",
+     0.3,
+     "stamp:7 MONTHS"
+    ]
+   ]
+  },
+  {
+   "id": "l13",
+   "mood": "love",
+   "speed": 1,
+   "gain": -3,
+   "echo": 1,
+   "end": 0.45,
+   "scene": {
+    "kind": "hall",
+    "label": "Louvre, wapas",
+    "back": true
+   },
+   "ph": [
+    [
+     "पेंटिंग वापस लूव्र पहुँची, और लोगों की भीड़ उसे देखने उमड़ पड़ी।",
+     "Painting wapas Louvre pahunchi, aur logon ki bheed use dekhne umad padi.",
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "l14",
+   "mood": "calm",
+   "speed": 1,
    "gain": -3,
    "echo": 0,
    "end": 0.5,
    "scene": {
     "kind": "narr",
-    "q": "BACH GAYA ya JUNGLE ME KHO GAYA?",
-    "stamp": "?"
+    "q": "HERO YA CHOR?",
+    "stamp": "?",
+    "sub": "Aapka faisla?"
    },
    "ph": [
     [
-     "तो क्या वो बच गया, या जंगल में ही खो गया? आपको क्या लगता है?",
-     "Toh kya wo bach gaya, ya jungle me hi kho gaya? Aapko kya lagta hai?",
+     "उस चोरी ने ही उसे पूरी दुनिया में मशहूर कर दिया। तो वो हीरो था, या चोर? बताइए।",
+     "Us chori ne hi use poori duniya me mashhoor kar diya. Toh wo hero tha, ya chor? Bataiye.",
      0.2,
      "ask"
     ]

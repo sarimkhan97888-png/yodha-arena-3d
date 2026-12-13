@@ -11,7 +11,7 @@ start = sum(ord(c) for c in S["title"]) % len(keys)
 def call(key, text, mood, prev, nxt):
     stab, sty = ST.get(mood, (.45, .35))
     body = {"text": text, "model_id": "eleven_multilingual_v2",
-            "voice_settings": {"stability": stab, "similarity_boost": .8, "style": sty, "use_speaker_boost": True}}
+            "voice_settings": {"stability": stab, "similarity_boost": .8, "style": sty, "use_speaker_boost": True, "speed": float(os.environ.get("EL_SPEED", "1.12"))}}
     if prev: body["previous_text"] = prev
     if nxt: body["next_text"] = nxt
     r = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}?output_format=mp3_44100_128",

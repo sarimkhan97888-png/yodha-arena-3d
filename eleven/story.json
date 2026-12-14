@@ -1,9 +1,9 @@
 {
- "title": "Roanoke Lost Colony",
- "tag": "ROANOKE LOST COLONY",
- "year": "1587",
+ "title": "Lead Masks Case",
+ "tag": "LEAD MASKS CASE",
+ "year": "1966",
  "sources": [
-  "Wikipedia: Roanoke Colony"
+  "Wikipedia: Lead Masks Case"
  ],
  "lines": [
   {
@@ -14,69 +14,58 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "roanoke",
-    "label": "1587",
-    "sub": "Roanoke Island",
-    "stage": "land"
+    "kind": "hill",
+    "label": "17 Aug 1966",
+    "sub": "Brazil",
+    "stage": "walk"
    },
    "ph": [
     [
-     "अठारह सौ सत्तासी में, क़रीब एक सौ पंद्रह अंग्रेज़ बसने वाले, जॉन व्हाइट की अगुवाई में, रोआनोक द्वीप पहुँचे। उनमें औरतें और बच्चे भी थे।",
-     "1587 me, qareeb 115 Angrez basne wale, John White ki aguwai me, Roanoke dweep pahunche. Unme auratein aur bachche bhi the.",
-     0.3
-    ],
-    [
-     "अठारह अगस्त को व्हाइट की पोती वर्जीनिया डेयर का जन्म हुआ।",
-     "18 August ko White ki poti Virginia Dare ka janm hua.",
+     "ब्राज़ील, अगस्त उन्नीस सौ छियासठ। मैनुएल पेरेरा दा क्रूज़ और मिगेल जोसे वियाना, दो इलेक्ट्रॉनिक्स तकनीशियन, सत्रह अगस्त को आख़िरी बार ज़िंदा देखे गए।",
+     "Brazil, August 1966. Manoel Pereira da Cruz aur Miguel Jose Viana, do electronics technician, 17 August ko aakhiri baar zinda dekhe gaye.",
      0.3
     ]
    ]
   },
   {
    "id": "l02",
-   "mood": "tense",
-   "speed": 1,
-   "gain": -3,
-   "echo": 1,
-   "end": 0.35,
-   "scene": {
-    "kind": "roanoke",
-    "label": "Wapsi",
-    "sub": "England",
-    "stage": "sail"
-   },
-   "ph": [
-    [
-     "व्हाइट सामान लाने इंग्लैंड लौटा। पर स्पेन के हमले के डर से रानी ने जहाज़ों को रोक दिया, और वह तीन साल तक वापस नहीं आ सका।",
-     "White saamaan laane England lauta. Par Spain ke hamle ke dar se rani ne jahaazon ko rok diya, aur wo teen saal tak wapas nahi aa saka.",
-     0.3
-    ]
-   ]
-  },
-  {
-   "id": "l03",
    "mood": "fear",
    "speed": 1,
    "gain": -2,
    "echo": 1,
    "end": 0.4,
    "scene": {
-    "kind": "roanoke",
-    "label": "18 Aug 1590",
-    "sub": "CRO",
-    "stage": "post"
+    "kind": "hill",
+    "label": "20 Aug 1966",
+    "sub": "Vintem Hill",
+    "stage": "found"
    },
    "ph": [
     [
-     "अठारह अगस्त पंद्रह सौ नब्बे को वह लौटा। उस दिन उसकी पोती का तीसरा जन्मदिन था।",
-     "18 August 1590 ko wo lauta. Us din uski poti ka teesra janmdin tha.",
-     0.3
-    ],
-    [
-     "एक पेड़ पर सिर्फ़ तीन अक्षर खुदे थे, सी आर ओ। और बाड़े के खंभे पर, क्रोएटोअन।",
-     "Ek ped par sirf teen akshar khude the, C R O. Aur baade ke khambhe par, CROATOAN.",
+     "बीस अगस्त को, निटेरोई की विंतेम पहाड़ी पर, दोनों की लाशें मिलीं। दोनों औपचारिक सूट, बरसाती कोट, और आँखों पर सीसे के मास्क पहने थे।",
+     "20 August ko, Niteroi ki Vintem pahadi par, dono ki laashein milin. Dono aupcharik suit, barsaati coat, aur aankhon par seese ke mask pehne the.",
      0.3,
      "flash"
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "mood": "tense",
+   "speed": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.35,
+   "scene": {
+    "kind": "files",
+    "label": "Saamaan",
+    "big": "EK NOTEBOOK"
+   },
+   "ph": [
+    [
+     "पास में एक ख़ाली पानी की बोतल, और दो गीले तौलिए थे। और एक नोटबुक मिली।",
+     "Paas me ek khaali paani ki bottle, aur do geele tauliye the. Aur ek notebook mili.",
+     0.3
     ]
    ]
   },
@@ -84,19 +73,18 @@
    "id": "l04",
    "mood": "shock",
    "speed": 1,
-   "gain": -2,
-   "echo": 0,
+   "gain": -3,
+   "echo": 1,
    "end": 0.4,
    "scene": {
-    "kind": "roanoke",
-    "label": "Andar",
-    "sub": "Koi nahi",
-    "stage": "empty"
+    "kind": "files",
+    "label": "Note",
+    "big": "KAPSOOL AUR SANKET"
    },
    "ph": [
     [
-     "अंदर घर खोले जा चुके थे, और ले जाने लायक़ हर चीज़ हटाई गई थी। व्हाइट के तीन संदूक़ खोदकर लूटे गए थे। कोई नाव नहीं मिली।",
-     "Andar ghar khole ja chuke the, aur le jaane laayak har cheez hataayi gayi thi. White ke teen sandooq khodkar loote gaye the. Koi naav nahi mili.",
+     "उसमें लिखा था, साढ़े चार बजे तय जगह पहुँचना। साढ़े छह बजे कैप्सूल निगलना। असर के बाद धातुओं को बचाना, संकेत का इंतज़ार, और मास्क।",
+     "Usme likha tha, saade chaar baje tay jagah pahunchna. Saade chhe baje capsule nigalna. Asar ke baad dhaatuon ko bachana, sanket ka intezaar, aur mask.",
      0.3,
      "thud"
     ]
@@ -111,13 +99,13 @@
    "end": 0.35,
    "scene": {
     "kind": "files",
-    "label": "Samjhauta",
-    "big": "EK GUPT SANKET"
+    "label": "Postmortem",
+    "big": "MAUT KA KAARAN?"
    },
    "ph": [
     [
-     "जाने से पहले तय हुआ था, कि बसने वाले अपनी नई जगह का गुप्त संकेत छोड़ेंगे। व्हाइट ने क्रोएटोअन को, पास के द्वीप का नाम समझा।",
-     "Jaane se pehle tay hua tha, ki basne wale apni nayi jagah ka gupt sanket chhodenge. White ne CROATOAN ko, paas ke dweep ka naam samjha.",
+     "शरीर पर कोई चोट नहीं थी, और संघर्ष का कोई निशान नहीं। अंग इतने ख़राब हो चुके थे, कि ज़हर की जाँच भरोसेमंद नहीं हो सकी। मौत का कारण कभी तय नहीं हुआ।",
+     "Sharir par koi chot nahi thi, aur sangharsh ka koi nishaan nahi. Ang itne kharab ho chuke the, ki zahar ki jaanch bharosemand nahi ho saki. Maut ka kaaran kabhi tay nahi hua.",
      0.3
     ]
    ]
@@ -132,38 +120,18 @@
    "scene": {
     "kind": "files",
     "label": "Anumaan",
-    "big": "KAI ANUMAAN"
+    "big": "KAI THEORY"
    },
    "ph": [
     [
-     "कुछ का मानना है, कि वे स्थानीय क्रोएटन लोगों में घुल-मिल गए। कुछ कहते हैं, चेसापीक की तरफ़ चले गए। कुछ ने हमले की बात की।",
-     "Kuch ka maanna hai, ki ve sthaniya Croatan logon me ghul-mil gaye. Kuch kehte hain, Chesapeake ki taraf chale gaye. Kuch ne hamle ki baat ki.",
+     "सबसे ज़्यादा मानी गई बात यह है, कि वे किसी वैज्ञानिक-आध्यात्मिक समूह से जुड़े थे, और दोनों ने एक साथ ज़्यादा मात्रा में दवा ली। पर यह अब भी बस एक अनुमान है। उड़नतश्तरी वाली कहानियाँ भी चलीं।",
+     "Sabse zyaada maani gayi baat yeh hai, ki ve kisi vaigyanik-aadhyatmik samuh se jude the, aur dono ne ek saath zyaada maatra me dawa li. Par yeh ab bhi bas ek anumaan hai. Udantashtari wali kahaniyan bhi chalin.",
      0.3
     ]
    ]
   },
   {
    "id": "l07",
-   "mood": "reflect",
-   "speed": 1,
-   "gain": -3,
-   "echo": 1,
-   "end": 0.45,
-   "scene": {
-    "kind": "files",
-    "label": "Aaj",
-    "big": "KISMAT ANJAAN"
-   },
-   "ph": [
-    [
-     "खुदाई में कुछ निशान मिले हैं, पर उनका आख़िरी अंजाम आज भी अनजान है।",
-     "Khudai me kuch nishaan mile hain, par unka aakhiri anjaam aaj bhi anjaan hai.",
-     0.3
-    ]
-   ]
-  },
-  {
-   "id": "l08",
    "mood": "calm",
    "speed": 1,
    "gain": -3,
@@ -171,14 +139,14 @@
    "end": 0.5,
    "scene": {
     "kind": "narr",
-    "q": "GAAYAB COLONY?",
+    "q": "SEESE KE MASK?",
     "stamp": "?",
     "sub": "Aapka jawab?"
    },
    "ph": [
     [
-     "आपको क्या लगता है, उन एक सौ पंद्रह लोगों का क्या हुआ? बताइए।",
-     "Aapko kya lagta hai, un 115 logon ka kya hua? Bataiye.",
+     "आपको क्या लगता है, उन दोनों के साथ क्या हुआ था? बताइए।",
+     "Aapko kya lagta hai, un dono ke saath kya hua tha? Bataiye.",
      0.2,
      "ask"
     ]

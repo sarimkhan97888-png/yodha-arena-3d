@@ -1,9 +1,9 @@
 {
- "title": "Mary Celeste",
- "tag": "MARY CELESTE",
- "year": "1872",
+ "title": "Flannan Isles Lighthouse",
+ "tag": "FLANNAN ISLES 1900",
+ "year": "1900",
  "sources": [
-  "Wikipedia: Mary Celeste"
+  "Wikipedia: Flannan Isles Lighthouse"
  ],
  "lines": [
   {
@@ -14,19 +14,19 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "ship",
-    "label": "7 Nov 1872",
-    "sub": "New York se Genoa"
+    "kind": "lighthouse",
+    "label": "1899",
+    "sub": "Eilean Mor, Scotland"
    },
    "ph": [
     [
-     "सात नवंबर अठारह सौ बहत्तर। जहाज़ मैरी सेलेस्ट, न्यूयॉर्क से इटली के जिनोआ के लिए निकला।",
-     "Saat November 1872. Jahaaz Mary Celeste, New York se Italy ke Genoa ke liye nikla.",
+     "स्कॉटलैंड के पश्चिम में, लुइस द्वीप से क़रीब बत्तीस किलोमीटर दूर, एक सुनसान द्वीप पर लाइटहाउस बना।",
+     "Scotland ke pashchim me, Lewis dweep se qareeb 32 kilometre door, ek sunsaan dweep par lighthouse bana.",
      0.3
     ],
     [
-     "कप्तान ब्रिग्स, उनकी पत्नी, छोटी बेटी, और सात नाविक। माल में, सत्रह सौ एक बैरल शराब।",
-     "Captain Briggs, unki patni, chhoti beti, aur saat naavik. Maal me, 1,701 barrel sharaab.",
+     "सात दिसंबर अठारह सौ निन्यानवे को पहली बार उसकी बत्ती जली। तीन रखवाले, डकैट, मार्शल, और मैकआर्थर।",
+     "7 December 1899 ko pehli baar uski batti jali. Teen rakhwaale, Ducat, Marshall, aur McArthur.",
      0.3
     ]
    ]
@@ -36,18 +36,18 @@
    "mood": "tense",
    "speed": 1,
    "gain": -3,
-   "echo": 0,
+   "echo": 1,
    "end": 0.35,
    "scene": {
-    "kind": "ship",
-    "label": "25 Nov",
-    "sub": "Aakhiri entry",
-    "entry": 1
+    "kind": "lighthouse",
+    "label": "15 Dec 1900",
+    "sub": "Batti band",
+    "off": 1
    },
    "ph": [
     [
-     "पच्चीस नवंबर, सुबह आठ बजे, जहाज़ की लॉगबुक में आख़िरी एंट्री लिखी गई। जगह, अज़ोरेस के पास।",
-     "25 November, subah 8 baje, jahaaz ki logbook me aakhiri entry likhi gayi. Jagah, Azores ke paas.",
+     "पंद्रह दिसंबर उन्नीस सौ को, एक गुज़रते जहाज़ ने दर्ज किया, कि लाइटहाउस की बत्ती नहीं जल रही।",
+     "15 December 1900 ko, ek guzarte jahaaz ne darj kiya, ki lighthouse ki batti nahi jal rahi.",
      0.3
     ]
    ]
@@ -60,22 +60,18 @@
    "echo": 1,
    "end": 0.4,
    "scene": {
-    "kind": "ship",
-    "label": "4 Dec",
-    "sub": "Dei Gratia",
-    "find": 1
+    "kind": "lighthouse",
+    "label": "26 Dec",
+    "sub": "Hesperus",
+    "off": 1,
+    "boat": 1
    },
    "ph": [
     [
-     "चार दिसंबर को, अज़ोरेस और पुर्तगाल के बीच, दे ग्रात्सिया नाम के जहाज़ ने उसे बहते हुए देखा।",
-     "4 December ko, Azores aur Portugal ke beech, Dei Gratia naam ke jahaaz ne use bahte hue dekha.",
+     "ख़राब मौसम की वजह से राहत जहाज़ हेस्परस छब्बीस दिसंबर को दोपहर पहुँचा। झंडे का खंभा ख़ाली था, और कोई स्वागत करने नहीं आया।",
+     "Kharab mausam ki wajah se raahat jahaaz Hesperus 26 December ko dopahar pahuncha. Jhande ka khambha khaali tha, aur koi swagat karne nahi aaya.",
      0.3,
      "flash"
-    ],
-    [
-     "वह आख़िरी एंट्री की जगह से, क़रीब चार सौ समुद्री मील दूर था।",
-     "Wo aakhiri entry ki jagah se, qareeb chaar sau samudri meel door tha.",
-     0.3
     ]
    ]
   },
@@ -87,22 +83,16 @@
    "echo": 0,
    "end": 0.4,
    "scene": {
-    "kind": "ship",
-    "label": "Deck",
-    "sub": "Koi nahi mila",
-    "empty": 1
+    "kind": "files",
+    "label": "Andar",
+    "big": "ANDAR KHAALI"
    },
    "ph": [
     [
-     "डेक पर कोई नहीं था। जीवन-नौका ग़ायब थी, और हैच खुले थे। होल्ड में क़रीब साढ़े तीन फ़ुट पानी था।",
-     "Deck par koi nahi tha. Jeevan-nauka gaayab thi, aur hatch khule the. Hold me qareeb saade teen foot paani tha.",
+     "जोसेफ़ मूर अकेले अंदर गया। दरवाज़े बंद थे, बिस्तर बिखरे थे, घड़ी रुकी थी, पर लैंप साफ़ और भरे हुए थे। तीनों नहीं मिले।",
+     "Joseph Moore akela andar gaya. Darwaze band the, bistar bikhre the, ghadi ruki thi, par lamp saaf aur bhare hue the. Teenon nahi mile.",
      0.3,
      "thud"
-    ],
-    [
-     "माल सलामत था, और सबका सामान अपनी जगह था।",
-     "Maal salaamat tha, aur sabka saamaan apni jagah tha.",
-     0.3
     ]
    ]
   },
@@ -115,13 +105,13 @@
    "end": 0.35,
    "scene": {
     "kind": "files",
-    "label": "Gibraltar",
-    "big": "KHOON NAHI MILA"
+    "label": "Jaanch",
+    "big": "BADI LEHAR"
    },
    "ph": [
     [
-     "जिब्राल्टर में सुनवाई हुई। सरकारी वकील को क़त्ल का शक था। पर जाँच में, दाग़ ख़ून के नहीं निकले।",
-     "Gibraltar me sunwai hui. Sarkari vakeel ko qatl ka shak tha. Par jaanch me, daagh khoon ke nahi nikle.",
+     "जाँच अधिकारी रॉबर्ट मुइरहेड ने निष्कर्ष निकाला, कि तीनों पंद्रह दिसंबर को पश्चिमी घाट पर एक डिब्बा सँभालने गए, और एक बड़ी लहर उन्हें बहा ले गई।",
+     "Jaanch adhikari Robert Muirhead ne nishkarsh nikala, ki teenon 15 December ko pashchimi ghaat par ek dibba sambhaalne gaye, aur ek badi lehar unhe baha le gayi.",
      0.3
     ]
    ]
@@ -135,13 +125,13 @@
    "end": 0.4,
    "scene": {
     "kind": "files",
-    "label": "Anumaan",
-    "big": "KOI SABOOT NAHI"
+    "label": "Logbook",
+    "big": "KAHANIYAN"
    },
    "ph": [
     [
-     "शराब की भाप, जलस्तंभ, समुद्री डाकू, बग़ावत, कई अनुमान लगे। लुटेरों वाली बात कमज़ोर है, क्योंकि क़ीमती सामान वहीं पड़ा था।",
-     "Sharaab ki bhaap, jalstambh, samudri daaku, bagaawat, kai anumaan lage. Luteron wali baat kamzor hai, kyunki keemti saamaan wahin pada tha.",
+     "तूफ़ान और भगवान के नाम वाली जो लॉगबुक की पंक्तियाँ मशहूर हुईं, शोध के मुताबिक़ वे बाद में गढ़ी गई कहानियाँ थीं।",
+     "Toofaan aur bhagwaan ke naam wali logbook ki panktiyan mashhoor huin, shodh ke mutabik ve baad me gadhi gayi kahaniyan thi.",
      0.3
     ]
    ]
@@ -151,20 +141,18 @@
    "mood": "tense",
    "speed": 1,
    "gain": -3,
-   "echo": 0,
+   "echo": 1,
    "end": 0.4,
    "scene": {
-    "kind": "ship",
-    "label": "1885",
-    "sub": "Haiti ki chattan",
-    "wreck": 1
+    "kind": "files",
+    "label": "Anumaan",
+    "big": "LEHAR YA JHAGDA"
    },
    "ph": [
     [
-     "जहाज़ बाद में चलता रहा। फिर अठारह सौ पिचासी में, उसके कप्तान ने जानबूझकर उसे हैती की चट्टान पर चढ़ा दिया, बीमा ठगने के लिए।",
-     "Jahaaz baad me chalta raha. Phir 1885 me, uske captain ne jaanbujh kar use Haiti ki chattan par chadha diya, beema thagne ke liye.",
-     0.3,
-     "flash"
+     "कुछ ने गुफा से उठी लहर कही, कुछ ने चट्टान के पास झगड़ा। समुद्री साँप और जासूसी वाली कहानियाँ भी बनीं।",
+     "Kuch ne gufa se uthi lehar kahi, kuch ne chattan ke paas jhagda. Samudri saanp aur jaasoosi wali kahaniyan bhi baneen.",
+     0.3
     ]
    ]
   },
@@ -176,14 +164,15 @@
    "echo": 1,
    "end": 0.45,
    "scene": {
-    "kind": "files",
-    "label": "Sach",
-    "big": "EK ADHOORA RAAZ"
+    "kind": "lighthouse",
+    "label": "1971",
+    "sub": "Automatic",
+    "off": 0
    },
    "ph": [
     [
-     "आज तक कोई पक्का जवाब नहीं मिला कि उन दस लोगों के साथ क्या हुआ। भूतों वाली कहानियाँ बाद में जुड़ीं।",
-     "Aaj tak koi pakka jawab nahi mila ki un das logon ke saath kya hua. Bhooton wali kahaniyan baad me judi.",
+     "अट्ठाईस सितंबर उन्नीस सौ इकहत्तर को यह लाइटहाउस स्वचालित हो गया। अब वहाँ कोई रखवाला नहीं रहता।",
+     "28 September 1971 ko yeh lighthouse swachalit ho gaya. Ab wahan koi rakhwaala nahi rehta.",
      0.3
     ]
    ]
@@ -197,14 +186,14 @@
    "end": 0.5,
    "scene": {
     "kind": "narr",
-    "q": "KYA HUA THA?",
+    "q": "TEEN RAKHWAALE?",
     "stamp": "?",
     "sub": "Aapka jawab?"
    },
    "ph": [
     [
-     "आपको क्या लगता है, उस जहाज़ पर क्या हुआ था? बताइए।",
-     "Aapko kya lagta hai, us jahaaz par kya hua tha? Bataiye.",
+     "आपको क्या लगता है, उन तीनों के साथ क्या हुआ था? बताइए।",
+     "Aapko kya lagta hai, un teenon ke saath kya hua tha? Bataiye.",
      0.2,
      "ask"
     ]

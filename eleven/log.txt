@@ -1,0 +1,17 @@
+l01 0 ok
+l01 1 ok
+l02 0 ok
+l02 1 ok
+l03 0 ok
+l04 0 ok
+l04 1 ok
+l05 0 ok
+l06 0 ok
+l07 0 ok
+l07 1 ok
+l08 0 ok
+l08 1 ok
+l09 0 ok
+key 1 used 751 of 10000
+key 2 used 0 of 10000
+key 3 used 1854 of 10000

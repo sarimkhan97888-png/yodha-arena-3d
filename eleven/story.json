@@ -1,33 +1,32 @@
 {
- "title": "Dyatlov Pass Part 2",
- "tag": "DYATLOV PASS - PART 2",
- "year": "1959",
+ "title": "Mary Celeste",
+ "tag": "MARY CELESTE",
+ "year": "1872",
  "sources": [
-  "Wikipedia: Dyatlov Pass incident",
-  "Dyatlov Foundation (Yekaterinburg)",
-  "Russian Prosecutor General's Office, 2020 statement"
+  "Wikipedia: Mary Celeste"
  ],
  "lines": [
   {
    "id": "l01",
-   "mood": "fear",
+   "mood": "calm",
    "speed": 1,
    "gain": -3,
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "tree",
-    "label": "Part 2"
+    "kind": "ship",
+    "label": "7 Nov 1872",
+    "sub": "New York se Genoa"
    },
    "ph": [
     [
-     "पिछले भाग में तंबू ख़ाली मिला था। अब आगे की खोज।",
-     "Pichhle bhaag me tambu khaali mila tha. Ab aage ki khoj.",
-     0.4
+     "सात नवंबर अठारह सौ बहत्तर। जहाज़ मैरी सेलेस्ट, न्यूयॉर्क से इटली के जिनोआ के लिए निकला।",
+     "Saat November 1872. Jahaaz Mary Celeste, New York se Italy ke Genoa ke liye nikla.",
+     0.3
     ],
     [
-     "सबसे पहले दो लोग एक सिबेरियन देवदार के पेड़ के पास मिले, जहाँ एक छोटी सी आग जली थी।",
-     "Sabse pehle do log ek Siberian devdaar ke ped ke paas mile, jahan ek chhoti si aag jali thi.",
+     "कप्तान ब्रिग्स, उनकी पत्नी, छोटी बेटी, और सात नाविक। माल में, सत्रह सौ एक बैरल शराब।",
+     "Captain Briggs, unki patni, chhoti beti, aur saat naavik. Maal me, 1,701 barrel sharaab.",
      0.3
     ]
    ]
@@ -40,13 +39,15 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "prints",
-    "label": "Dhalaan"
+    "kind": "ship",
+    "label": "25 Nov",
+    "sub": "Aakhiri entry",
+    "entry": 1
    },
    "ph": [
     [
-     "तीन और लोग, पेड़ और तंबू के बीच ढलान पर मिले।",
-     "Teen aur log, ped aur tambu ke beech dhalaan par mile.",
+     "पच्चीस नवंबर, सुबह आठ बजे, जहाज़ की लॉगबुक में आख़िरी एंट्री लिखी गई। जगह, अज़ोरेस के पास।",
+     "25 November, subah 8 baje, jahaaz ki logbook me aakhiri entry likhi gayi. Jagah, Azores ke paas.",
      0.3
     ]
    ]
@@ -55,19 +56,26 @@
    "id": "l03",
    "mood": "fear",
    "speed": 1,
-   "gain": -3,
+   "gain": -2,
    "echo": 1,
    "end": 0.4,
    "scene": {
-    "kind": "ravine",
-    "label": "4 May"
+    "kind": "ship",
+    "label": "4 Dec",
+    "sub": "Dei Gratia",
+    "find": 1
    },
    "ph": [
     [
-     "आख़िरी चार, चार मई को, एक खाई में, क़रीब चार मीटर बर्फ़ के नीचे मिले।",
-     "Aakhiri chaar, 4 May ko, ek khaai me, qareeb chaar meter barf ke neeche mile.",
+     "चार दिसंबर को, अज़ोरेस और पुर्तगाल के बीच, दे ग्रात्सिया नाम के जहाज़ ने उसे बहते हुए देखा।",
+     "4 December ko, Azores aur Portugal ke beech, Dei Gratia naam ke jahaaz ne use bahte hue dekha.",
      0.3,
-     "thud"
+     "flash"
+    ],
+    [
+     "वह आख़िरी एंट्री की जगह से, क़रीब चार सौ समुद्री मील दूर था।",
+     "Wo aakhiri entry ki jagah se, qareeb chaar sau samudri meel door tha.",
+     0.3
     ]
    ]
   },
@@ -77,18 +85,24 @@
    "speed": 1,
    "gain": -2,
    "echo": 0,
-   "end": 0.35,
+   "end": 0.4,
    "scene": {
-    "kind": "files",
-    "label": "Jaanch",
-    "big": "6 KI MAUT: THAND"
+    "kind": "ship",
+    "label": "Deck",
+    "sub": "Koi nahi mila",
+    "empty": 1
    },
    "ph": [
     [
-     "छह की मौत ठंड से हुई थी। तीन को गंभीर चोटें थीं, एक की खोपड़ी में, और दो की छाती में।",
-     "Chhe ki maut thand se hui thi. Teen ko gambhir chotein thi, ek ki khopdi me, aur do ki chhaati me.",
+     "डेक पर कोई नहीं था। जीवन-नौका ग़ायब थी, और हैच खुले थे। होल्ड में क़रीब साढ़े तीन फ़ुट पानी था।",
+     "Deck par koi nahi tha. Jeevan-nauka gaayab thi, aur hatch khule the. Hold me qareeb saade teen foot paani tha.",
      0.3,
-     "flash"
+     "thud"
+    ],
+    [
+     "माल सलामत था, और सबका सामान अपनी जगह था।",
+     "Maal salaamat tha, aur sabka saamaan apni jagah tha.",
+     0.3
     ]
    ]
   },
@@ -101,13 +115,13 @@
    "end": 0.35,
    "scene": {
     "kind": "files",
-    "label": "1959",
-    "big": "APARIHARYA SHAKTI"
+    "label": "Gibraltar",
+    "big": "KHOON NAHI MILA"
    },
    "ph": [
     [
-     "उन्नीस सौ उनसठ की जाँच ने कहा, एक अपरिहार्य प्राकृतिक शक्ति। और मामला बिना किसी को दोषी ठहराए बंद हो गया।",
-     "1959 ki jaanch ne kaha, ek apariharya prakritik shakti. Aur maamla bina kisi ko doshi thehraye band ho gaya.",
+     "जिब्राल्टर में सुनवाई हुई। सरकारी वकील को क़त्ल का शक था। पर जाँच में, दाग़ ख़ून के नहीं निकले।",
+     "Gibraltar me sunwai hui. Sarkari vakeel ko qatl ka shak tha. Par jaanch me, daagh khoon ke nahi nikle.",
      0.3
     ]
    ]
@@ -121,13 +135,13 @@
    "end": 0.4,
    "scene": {
     "kind": "files",
-    "label": "Theories",
-    "big": "KAI ANUMAAN"
+    "label": "Anumaan",
+    "big": "KOI SABOOT NAHI"
    },
    "ph": [
     [
-     "तब से कई अनुमान लगे। तेज़ हवा, इन्फ़्रासाउंड, और भी बहुत कुछ। ज़्यादातर साबित नहीं हुए।",
-     "Tab se kai anumaan lage. Tez hawa, infrasound, aur bhi bahut kuch. Zyaadatar saabit nahi hue.",
+     "शराब की भाप, जलस्तंभ, समुद्री डाकू, बग़ावत, कई अनुमान लगे। लुटेरों वाली बात कमज़ोर है, क्योंकि क़ीमती सामान वहीं पड़ा था।",
+     "Sharaab ki bhaap, jalstambh, samudri daaku, bagaawat, kai anumaan lage. Luteron wali baat kamzor hai, kyunki keemti saamaan wahin pada tha.",
      0.3
     ]
    ]
@@ -138,15 +152,17 @@
    "speed": 1,
    "gain": -3,
    "echo": 0,
-   "end": 0.35,
+   "end": 0.4,
    "scene": {
-    "kind": "avalanche",
-    "label": "2019-2020"
+    "kind": "ship",
+    "label": "1885",
+    "sub": "Haiti ki chattan",
+    "wreck": 1
    },
    "ph": [
     [
-     "दो हज़ार उन्नीस में रूस ने जाँच दोबारा खोली। जुलाई दो हज़ार बीस में अभियोजक ने कहा, कारण हिमस्खलन था।",
-     "2019 me Russia ne jaanch dobara kholi. July 2020 me abhiyojak ne kaha, kaaran himaskhalan tha.",
+     "जहाज़ बाद में चलता रहा। फिर अठारह सौ पिचासी में, उसके कप्तान ने जानबूझकर उसे हैती की चट्टान पर चढ़ा दिया, बीमा ठगने के लिए।",
+     "Jahaaz baad me chalta raha. Phir 1885 me, uske captain ne jaanbujh kar use Haiti ki chattan par chadha diya, beema thagne ke liye.",
      0.3,
      "flash"
     ]
@@ -161,13 +177,13 @@
    "end": 0.45,
    "scene": {
     "kind": "files",
-    "label": "Yaad",
-    "big": "EK HEROIC SANGHARSH"
+    "label": "Sach",
+    "big": "EK ADHOORA RAAZ"
    },
    "ph": [
     [
-     "उसने इसे, एक वीरतापूर्ण संघर्ष कहा। और येकातेरिनबर्ग का दयातलोव फ़ाउंडेशन आज भी इन नौ लोगों की याद ज़िंदा रखे हुए है।",
-     "Usne ise, ek veerta-poorn sangharsh kaha. Aur Yekaterinburg ka Dyatlov Foundation aaj bhi in nau logon ki yaad zinda rakhe hue hai.",
+     "आज तक कोई पक्का जवाब नहीं मिला कि उन दस लोगों के साथ क्या हुआ। भूतों वाली कहानियाँ बाद में जुड़ीं।",
+     "Aaj tak koi pakka jawab nahi mila ki un das logon ke saath kya hua. Bhooton wali kahaniyan baad me judi.",
      0.3
     ]
    ]
@@ -181,14 +197,14 @@
    "end": 0.5,
    "scene": {
     "kind": "narr",
-    "q": "HIMASKHALAN SACH?",
+    "q": "KYA HUA THA?",
     "stamp": "?",
     "sub": "Aapka jawab?"
    },
    "ph": [
     [
-     "क्या आप हिमस्खलन वाली बात मानते हैं? बताइए।",
-     "Kya aap himaskhalan wali baat maante hain? Bataiye.",
+     "आपको क्या लगता है, उस जहाज़ पर क्या हुआ था? बताइए।",
+     "Aapko kya lagta hai, us jahaaz par kya hua tha? Bataiye.",
      0.2,
      "ask"
     ]

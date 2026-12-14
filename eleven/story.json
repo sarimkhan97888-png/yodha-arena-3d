@@ -1,6 +1,6 @@
 {
- "title": "Dyatlov Pass Part 1",
- "tag": "DYATLOV PASS - PART 1",
+ "title": "Dyatlov Pass Part 2",
+ "tag": "DYATLOV PASS - PART 2",
  "year": "1959",
  "sources": [
   "Wikipedia: Dyatlov Pass incident",
@@ -10,25 +10,25 @@
  "lines": [
   {
    "id": "l01",
-   "mood": "calm",
+   "mood": "fear",
    "speed": 1,
    "gain": -3,
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "mount",
-    "label": "Ural, Russia 1959"
+    "kind": "tree",
+    "label": "Part 2"
    },
    "ph": [
     [
-     "जनवरी, उन्नीस सौ उनसठ। रूस के उराल पहाड़।",
-     "January 1959. Russia ke Ural pahaad.",
-     0.5
+     "पिछले भाग में तंबू ख़ाली मिला था। अब आगे की खोज।",
+     "Pichhle bhaag me tambu khaali mila tha. Ab aage ki khoj.",
+     0.4
     ],
     [
-     "दस छात्र और पूर्व छात्र, सर्दियों की एक कठिन पैदल यात्रा पर निकले।",
-     "Das chhaatra aur poorv chhaatra, sardiyon ki ek kathin paidal yatra par nikle.",
-     0.2
+     "सबसे पहले दो लोग एक सिबेरियन देवदार के पेड़ के पास मिले, जहाँ एक छोटी सी आग जली थी।",
+     "Sabse pehle do log ek Siberian devdaar ke ped ke paas mile, jahan ek chhoti si aag jali thi.",
+     0.3
     ]
    ]
   },
@@ -40,43 +40,32 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "mount",
-    "label": "Igor Dyatlov",
-    "lead": true
+    "kind": "prints",
+    "label": "Dhalaan"
    },
    "ph": [
     [
-     "उनके नेता थे इगोर दयातलोव। आठ पुरुष और दो महिलाएँ।",
-     "Unke neta the Igor Dyatlov. Aath purush aur do mahilayein.",
+     "तीन और लोग, पेड़ और तंबू के बीच ढलान पर मिले।",
+     "Teen aur log, ped aur tambu ke beech dhalaan par mile.",
      0.3
-    ],
-    [
-     "अट्ठाईस जनवरी को यूरी यूदिन की तबीयत बिगड़ी, और वो वापस लौट गया। बाक़ी नौ आगे बढ़े।",
-     "28 January ko Yuri Yudin ki tabiyat bigdi, aur wo wapas laut gaya. Baaki nau aage badhe.",
-     0.2
     ]
    ]
   },
   {
    "id": "l03",
-   "mood": "tense",
+   "mood": "fear",
    "speed": 1,
    "gain": -3,
-   "echo": 0,
-   "end": 0.35,
+   "echo": 1,
+   "end": 0.4,
    "scene": {
-    "kind": "tent",
-    "label": "Kholat Syakhl"
+    "kind": "ravine",
+    "label": "4 May"
    },
    "ph": [
     [
-     "फ़रवरी की शुरुआत की रात उन्होंने खोलत स्याख़ल पहाड़ की खुली ढलान पर तंबू लगाया।",
-     "February ki shuruaat ki raat unhone Kholat Syakhl pahaad ki khuli dhalaan par tambu lagaya.",
-     0.3
-    ],
-    [
-     "आसपास कोई आड़ नहीं थी।",
-     "Aaspaas koi aad nahi thi.",
+     "आख़िरी चार, चार मई को, एक खाई में, क़रीब चार मीटर बर्फ़ के नीचे मिले।",
+     "Aakhiri chaar, 4 May ko, ek khaai me, qareeb chaar meter barf ke neeche mile.",
      0.3,
      "thud"
     ]
@@ -84,21 +73,22 @@
   },
   {
    "id": "l04",
-   "mood": "fear",
+   "mood": "shock",
    "speed": 1,
-   "gain": -3,
-   "echo": 1,
-   "end": 0.4,
+   "gain": -2,
+   "echo": 0,
+   "end": 0.35,
    "scene": {
-    "kind": "tent",
-    "label": "Raat",
-    "dark": true
+    "kind": "files",
+    "label": "Jaanch",
+    "big": "6 KI MAUT: THAND"
    },
    "ph": [
     [
-     "फिर वो नौ लोग कभी लौटकर नहीं आए।",
-     "Phir wo nau log kabhi lautkar nahi aaye.",
-     0.4
+     "छह की मौत ठंड से हुई थी। तीन को गंभीर चोटें थीं, एक की खोपड़ी में, और दो की छाती में।",
+     "Chhe ki maut thand se hui thi. Teen ko gambhir chotein thi, ek ki khopdi me, aur do ki chhaati me.",
+     0.3,
+     "flash"
     ]
    ]
   },
@@ -110,58 +100,55 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "search",
-    "label": "26 February"
+    "kind": "files",
+    "label": "1959",
+    "big": "APARIHARYA SHAKTI"
    },
    "ph": [
     [
-     "छब्बीस फ़रवरी को खोजी दल को उनका तंबू मिला।",
-     "26 February ko khoji dal ko unka tambu mila.",
+     "उन्नीस सौ उनसठ की जाँच ने कहा, एक अपरिहार्य प्राकृतिक शक्ति। और मामला बिना किसी को दोषी ठहराए बंद हो गया।",
+     "1959 ki jaanch ne kaha, ek apariharya prakritik shakti. Aur maamla bina kisi ko doshi thehraye band ho gaya.",
      0.3
-    ],
-    [
-     "आधा गिरा हुआ, और ख़ाली।",
-     "Aadha gira hua, aur khaali.",
-     0.2
     ]
    ]
   },
   {
    "id": "l06",
-   "mood": "shock",
-   "speed": 1,
-   "gain": -2,
-   "echo": 0,
-   "end": 0.35,
-   "scene": {
-    "kind": "tentcut",
-    "label": "Tambu"
-   },
-   "ph": [
-    [
-     "जाँचकर्ताओं ने पाया कि तंबू अंदर से काटा गया था।",
-     "Jaanchkartaaon ne paaya ki tambu andar se kaata gaya tha.",
-     0.3,
-     "flash"
-    ]
-   ]
-  },
-  {
-   "id": "l07",
-   "mood": "fear",
+   "mood": "reflect",
    "speed": 1,
    "gain": -3,
    "echo": 1,
    "end": 0.4,
    "scene": {
-    "kind": "prints",
-    "label": "Jungle ki taraf"
+    "kind": "files",
+    "label": "Theories",
+    "big": "KAI ANUMAAN"
    },
    "ph": [
     [
-     "नौ जोड़ी पैरों के निशान जंगल की तरफ़ जाते थे। कुछ सिर्फ़ मोज़ों में, या नंगे पाँव।",
-     "Nau jodi pairon ke nishaan jungle ki taraf jaate the. Kuch sirf mozon me, ya nange paanv.",
+     "तब से कई अनुमान लगे। तेज़ हवा, इन्फ़्रासाउंड, और भी बहुत कुछ। ज़्यादातर साबित नहीं हुए।",
+     "Tab se kai anumaan lage. Tez hawa, infrasound, aur bhi bahut kuch. Zyaadatar saabit nahi hue.",
      0.3
+    ]
+   ]
+  },
+  {
+   "id": "l07",
+   "mood": "tense",
+   "speed": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.35,
+   "scene": {
+    "kind": "avalanche",
+    "label": "2019-2020"
+   },
+   "ph": [
+    [
+     "दो हज़ार उन्नीस में रूस ने जाँच दोबारा खोली। जुलाई दो हज़ार बीस में अभियोजक ने कहा, कारण हिमस्खलन था।",
+     "2019 me Russia ne jaanch dobara kholi. July 2020 me abhiyojak ne kaha, kaaran himaskhalan tha.",
+     0.3,
+     "flash"
     ]
    ]
   },
@@ -174,13 +161,13 @@
    "end": 0.45,
    "scene": {
     "kind": "files",
-    "label": "Tambu me",
-    "big": "JOOTE PEECHHE CHHOOTE"
+    "label": "Yaad",
+    "big": "EK HEROIC SANGHARSH"
    },
    "ph": [
     [
-     "जूते और बाक़ी सामान तंबू के पास ही छूटे थे।",
-     "Joote aur baaki saamaan tambu ke paas hi chhoote the.",
+     "उसने इसे, एक वीरतापूर्ण संघर्ष कहा। और येकातेरिनबर्ग का दयातलोव फ़ाउंडेशन आज भी इन नौ लोगों की याद ज़िंदा रखे हुए है।",
+     "Usne ise, ek veerta-poorn sangharsh kaha. Aur Yekaterinburg ka Dyatlov Foundation aaj bhi in nau logon ki yaad zinda rakhe hue hai.",
      0.3
     ]
    ]
@@ -194,14 +181,14 @@
    "end": 0.5,
    "scene": {
     "kind": "narr",
-    "q": "AASMAAN SE KYA AAYA?",
+    "q": "HIMASKHALAN SACH?",
     "stamp": "?",
-    "sub": "Part 2 kal"
+    "sub": "Aapka jawab?"
    },
    "ph": [
     [
-     "आख़िर उस रात ऐसा क्या हुआ कि नौ लोग बर्फ़ीली रात में तंबू से भागे? इसका जवाब अगले भाग में।",
-     "Aakhir us raat aisa kya hua ki nau log barfeeli raat me tambu se bhaage? Iska jawab agle bhaag me.",
+     "क्या आप हिमस्खलन वाली बात मानते हैं? बताइए।",
+     "Kya aap himaskhalan wali baat maante hain? Bataiye.",
      0.2,
      "ask"
     ]

@@ -1,35 +1,33 @@
 {
- "title": "Winchester Mystery House",
- "tag": "WINCHESTER HOUSE",
- "year": "1884-1922",
+ "title": "Dyatlov Pass Part 1",
+ "tag": "DYATLOV PASS - PART 1",
+ "year": "1959",
  "sources": [
-  "Wikipedia: Winchester Mystery House",
-  "Wikipedia: Sarah Winchester",
-  "Winchester Mystery House (official)"
+  "Wikipedia: Dyatlov Pass incident",
+  "Dyatlov Foundation (Yekaterinburg)",
+  "Russian Prosecutor General's Office, 2020 statement"
  ],
  "lines": [
   {
    "id": "l01",
-   "mood": "fear",
+   "mood": "calm",
    "speed": 1,
    "gain": -3,
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "louvre_out",
-    "label": "San Jose, California",
-    "night": true,
-    "sign": "WINCHESTER"
+    "kind": "mount",
+    "label": "Ural, Russia 1959"
    },
    "ph": [
     [
-     "कैलिफ़ोर्निया का सैन होज़े। एक विशाल हवेली, जिसके दरवाज़े दीवारों में खुलते हैं।",
-     "California ka San Jose. Ek vishaal haveli, jiske darwaze deewaron me khulte hain.",
-     0.4
+     "जनवरी, उन्नीस सौ उनसठ। रूस के उराल पहाड़।",
+     "January 1959. Russia ke Ural pahaad.",
+     0.5
     ],
     [
-     "और सीढ़ियाँ अचानक छत पर जाकर ख़त्म हो जाती हैं।",
-     "Aur seedhiyan achanak chhat par jaakar khatam ho jaati hain.",
+     "दस छात्र और पूर्व छात्र, सर्दियों की एक कठिन पैदल यात्रा पर निकले।",
+     "Das chhaatra aur poorv chhaatra, sardiyon ki ek kathin paidal yatra par nikle.",
      0.2
     ]
    ]
@@ -42,19 +40,19 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "sarah",
-    "label": "Sarah Winchester",
-    "year": "1880-81"
+    "kind": "mount",
+    "label": "Igor Dyatlov",
+    "lead": true
    },
    "ph": [
     [
-     "ये हवेली सारा विंचेस्टर की थी। उसकी बेटी सिर्फ़ एक महीना जी पाई थी।",
-     "Ye haveli Sarah Winchester ki thi. Uski beti sirf ek mahina ji paayi thi.",
-     0.4
+     "उनके नेता थे इगोर दयातलोव। आठ पुरुष और दो महिलाएँ।",
+     "Unke neta the Igor Dyatlov. Aath purush aur do mahilayein.",
+     0.3
     ],
     [
-     "फिर अठारह सौ अस्सी और इक्यासी के बीच, उसके पति, और सास-ससुर, तीनों गुज़र गए।",
-     "Phir 1880 aur 81 ke beech, uske pati, aur saas-sasur, teeno guzar gaye.",
+     "अट्ठाईस जनवरी को यूरी यूदिन की तबीयत बिगड़ी, और वो वापस लौट गया। बाक़ी नौ आगे बढ़े।",
+     "28 January ko Yuri Yudin ki tabiyat bigdi, aur wo wapas laut gaya. Baaki nau aage badhe.",
      0.2
     ]
    ]
@@ -67,13 +65,18 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "stats",
-    "label": "Haveli"
+    "kind": "tent",
+    "label": "Kholat Syakhl"
    },
    "ph": [
     [
-     "उसने मकान ख़रीदा, और उसे बढ़ाती गई। आख़िर में उसमें एक सौ साठ कमरे थे, दो हज़ार दरवाज़े, और दस हज़ार खिड़कियाँ।",
-     "Usne makaan kharida, aur use badhati gayi. Aakhir me usme 160 kamre the, 2000 darwaze, aur 10000 khidkiyan.",
+     "फ़रवरी की शुरुआत की रात उन्होंने खोलत स्याख़ल पहाड़ की खुली ढलान पर तंबू लगाया।",
+     "February ki shuruaat ki raat unhone Kholat Syakhl pahaad ki khuli dhalaan par tambu lagaya.",
+     0.3
+    ],
+    [
+     "आसपास कोई आड़ नहीं थी।",
+     "Aaspaas koi aad nahi thi.",
      0.3,
      "thud"
     ]
@@ -83,62 +86,61 @@
    "id": "l04",
    "mood": "fear",
    "speed": 1,
-   "gain": -2,
+   "gain": -3,
    "echo": 1,
-   "end": 0.35,
+   "end": 0.4,
    "scene": {
-    "kind": "ghosts",
-    "label": "Kahani"
+    "kind": "tent",
+    "label": "Raat",
+    "dark": true
    },
    "ph": [
     [
-     "लोग कहते हैं, बोस्टन के एक माध्यम ने उसे बताया कि उसे भूतों के लिए घर बनाना होगा।",
-     "Log kehte hain, Boston ke ek madhyam ne use bataya ki use bhooton ke liye ghar banana hoga.",
+     "फिर वो नौ लोग कभी लौटकर नहीं आए।",
+     "Phir wo nau log kabhi lautkar nahi aaye.",
      0.4
-    ],
-    [
-     "और जब तक घर बनता रहेगा, वो ज़िंदा रहेगी।",
-     "Aur jab tak ghar banta rahega, wo zinda rahegi.",
-     0.2
     ]
    ]
   },
   {
    "id": "l05",
-   "mood": "shock",
-   "speed": 1,
-   "gain": -2,
-   "echo": 0,
-   "end": 0.35,
-   "scene": {
-    "kind": "files",
-    "label": "Sachchai",
-    "big": "KOI SABOOT NAHI"
-   },
-   "ph": [
-    [
-     "पर इसका कोई सबूत नहीं मिलता। वो माध्यम किसी रिकॉर्ड में है ही नहीं।",
-     "Par iska koi saboot nahi milta. Wo madhyam kisi record me hai hi nahi.",
-     0.3,
-     "stamp:NO PROOF"
-    ]
-   ]
-  },
-  {
-   "id": "l06",
    "mood": "tense",
    "speed": 1,
    "gain": -3,
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "quake",
-    "label": "18 April 1906"
+    "kind": "search",
+    "label": "26 February"
    },
    "ph": [
     [
-     "उन्नीस सौ छह के भूकंप ने हवेली को बुरी तरह तोड़ दिया। मीनार और ज़्यादातर चिमनियाँ गिर गईं।",
-     "1906 ke bhookamp ne haveli ko buri tarah tod diya. Meenar aur zyaadatar chimniyan gir gayi.",
+     "छब्बीस फ़रवरी को खोजी दल को उनका तंबू मिला।",
+     "26 February ko khoji dal ko unka tambu mila.",
+     0.3
+    ],
+    [
+     "आधा गिरा हुआ, और ख़ाली।",
+     "Aadha gira hua, aur khaali.",
+     0.2
+    ]
+   ]
+  },
+  {
+   "id": "l06",
+   "mood": "shock",
+   "speed": 1,
+   "gain": -2,
+   "echo": 0,
+   "end": 0.35,
+   "scene": {
+    "kind": "tentcut",
+    "label": "Tambu"
+   },
+   "ph": [
+    [
+     "जाँचकर्ताओं ने पाया कि तंबू अंदर से काटा गया था।",
+     "Jaanchkartaaon ne paaya ki tambu andar se kaata gaya tha.",
      0.3,
      "flash"
     ]
@@ -146,25 +148,20 @@
   },
   {
    "id": "l07",
-   "mood": "reflect",
+   "mood": "fear",
    "speed": 1,
    "gain": -3,
-   "echo": 0,
+   "echo": 1,
    "end": 0.4,
    "scene": {
-    "kind": "stairsno",
-    "label": "Asli wajah"
+    "kind": "prints",
+    "label": "Jungle ki taraf"
    },
    "ph": [
     [
-     "दीवारों में खुलते दरवाज़े और अचानक ख़त्म होती सीढ़ियाँ, ज़्यादातर इसी नुक़सान का नतीजा बताई जाती हैं।",
-     "Deewaron me khulte darwaze aur achanak khatam hoti seedhiyan, zyaadatar isi nuksaan ka nateeja batayi jaati hain.",
-     0.4
-    ],
-    [
-     "और चौवालीस सीढ़ियाँ सिर्फ़ दस फ़ुट ऊपर जाती हैं, क्योंकि उसकी सेहत कमज़ोर थी।",
-     "Aur chauwaalis seedhiyan sirf das foot upar jaati hain, kyunki uski sehat kamzor thi.",
-     0.2
+     "नौ जोड़ी पैरों के निशान जंगल की तरफ़ जाते थे। कुछ सिर्फ़ मोज़ों में, या नंगे पाँव।",
+     "Nau jodi pairon ke nishaan jungle ki taraf jaate the. Kuch sirf mozon me, ya nange paanv.",
+     0.3
     ]
    ]
   },
@@ -177,19 +174,14 @@
    "end": 0.45,
    "scene": {
     "kind": "files",
-    "label": "1922",
-    "big": "9 MAHINE BAAD"
+    "label": "Tambu me",
+    "big": "JOOTE PEECHHE CHHOOTE"
    },
    "ph": [
     [
-     "उन्नीस सौ बाईस में तिरासी साल की उम्र में सारा गुज़र गईं।",
-     "1922 me tiraasi saal ki umr me Sarah guzar gayi.",
+     "जूते और बाक़ी सामान तंबू के पास ही छूटे थे।",
+     "Joote aur baaki saamaan tambu ke paas hi chhoote the.",
      0.3
-    ],
-    [
-     "उसके नौ महीने बाद ये हवेली पर्यटन स्थल बन गई।",
-     "Uske nau mahine baad ye haveli paryatan sthal ban gayi.",
-     0.2
     ]
    ]
   },
@@ -202,14 +194,14 @@
    "end": 0.5,
    "scene": {
     "kind": "narr",
-    "q": "BHOOT YA DUKH?",
+    "q": "AASMAAN SE KYA AAYA?",
     "stamp": "?",
-    "sub": "Aapka jawab?"
+    "sub": "Part 2 kal"
    },
    "ph": [
     [
-     "तो ये भूतों का घर था, या एक दुखी औरत का अपना बनाया घर? बताइए।",
-     "Toh ye bhooton ka ghar tha, ya ek dukhi aurat ka apna banaya ghar? Bataiye.",
+     "आख़िर उस रात ऐसा क्या हुआ कि नौ लोग बर्फ़ीली रात में तंबू से भागे? इसका जवाब अगले भाग में।",
+     "Aakhir us raat aisa kya hua ki nau log barfeeli raat me tambu se bhaage? Iska jawab agle bhaag me.",
      0.2,
      "ask"
     ]

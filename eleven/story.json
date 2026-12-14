@@ -1,11 +1,11 @@
 {
- "title": "Great Brinks Robbery 1950",
- "tag": "BRINK'S ROBBERY",
- "year": "1950",
+ "title": "Winchester Mystery House",
+ "tag": "WINCHESTER HOUSE",
+ "year": "1884-1922",
  "sources": [
-  "Wikipedia: Great Brink's Robbery",
-  "FBI.gov: Brink's Robbery",
-  "Boston Public Library archives"
+  "Wikipedia: Winchester Mystery House",
+  "Wikipedia: Sarah Winchester",
+  "Winchester Mystery House (official)"
  ],
  "lines": [
   {
@@ -17,20 +17,20 @@
    "end": 0.35,
    "scene": {
     "kind": "louvre_out",
-    "label": "Boston, 17 Jan 1950",
+    "label": "San Jose, California",
     "night": true,
-    "sign": "BRINK'S"
+    "sign": "WINCHESTER"
    },
    "ph": [
     [
-     "सत्रह जनवरी, उन्नीस सौ पचास। बोस्टन। शाम के क़रीब सात बजे।",
-     "17 January 1950. Boston. Shaam ke qareeb saat baje.",
-     0.5
+     "कैलिफ़ोर्निया का सैन होज़े। एक विशाल हवेली, जिसके दरवाज़े दीवारों में खुलते हैं।",
+     "California ka San Jose. Ek vishaal haveli, jiske darwaze deewaron me khulte hain.",
+     0.4
     ],
     [
-     "ब्रिंक्स की इमारत में पैसों से भरी तिजोरी थी।",
-     "Brink's ki imaarat me paison se bhari tijori thi.",
-     0.25
+     "और सीढ़ियाँ अचानक छत पर जाकर ख़त्म हो जाती हैं।",
+     "Aur seedhiyan achanak chhat par jaakar khatam ho jaati hain.",
+     0.2
     ]
    ]
   },
@@ -42,17 +42,20 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "keys",
-    "label": "Kai mahine",
-    "k1": "lock nikaala",
-    "k2": "chaabi banwayi",
-    "k3": "lock wapas laga diya"
+    "kind": "sarah",
+    "label": "Sarah Winchester",
+    "year": "1880-81"
    },
    "ph": [
     [
-     "कई महीनों तक उन्होंने हर ताला निकालकर उसकी चाबी बनवाई, और ताला वापस लगा दिया।",
-     "Kai mahino tak unhone har taala nikaal kar uski chaabi banwayi, aur taala wapas laga diya.",
-     0.3
+     "ये हवेली सारा विंचेस्टर की थी। उसकी बेटी सिर्फ़ एक महीना जी पाई थी।",
+     "Ye haveli Sarah Winchester ki thi. Uski beti sirf ek mahina ji paayi thi.",
+     0.4
+    ],
+    [
+     "फिर अठारह सौ अस्सी और इक्यासी के बीच, उसके पति, और सास-ससुर, तीनों गुज़र गए।",
+     "Phir 1880 aur 81 ke beech, uske pati, aur saas-sasur, teeno guzar gaye.",
+     0.2
     ]
    ]
   },
@@ -64,80 +67,78 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "crew",
-    "label": "7 andar, 2 car me"
+    "kind": "stats",
+    "label": "Haveli"
    },
    "ph": [
     [
-     "सात आदमी अंदर गए, और दो बाहर गाड़ी में इंतज़ार करते रहे।",
-     "Saat aadmi andar gaye, aur do bahar gaadi me intezaar karte rahe.",
-     0.3
-    ],
-    [
-     "चौफ़र की टोपी, रबर के हैलोवीन मास्क, और रबर के तले वाले जूते।",
-     "Chauffeur ki topi, rubber ke Halloween mask, aur rubber ke tale wale joote.",
-     0.2,
+     "उसने मकान ख़रीदा, और उसे बढ़ाती गई। आख़िर में उसमें एक सौ साठ कमरे थे, दो हज़ार दरवाज़े, और दस हज़ार खिड़कियाँ।",
+     "Usne makaan kharida, aur use badhati gayi. Aakhir me usme 160 kamre the, 2000 darwaze, aur 10000 khidkiyan.",
+     0.3,
      "thud"
     ]
    ]
   },
   {
    "id": "l04",
+   "mood": "fear",
+   "speed": 1,
+   "gain": -2,
+   "echo": 1,
+   "end": 0.35,
+   "scene": {
+    "kind": "ghosts",
+    "label": "Kahani"
+   },
+   "ph": [
+    [
+     "लोग कहते हैं, बोस्टन के एक माध्यम ने उसे बताया कि उसे भूतों के लिए घर बनाना होगा।",
+     "Log kehte hain, Boston ke ek madhyam ne use bataya ki use bhooton ke liye ghar banana hoga.",
+     0.4
+    ],
+    [
+     "और जब तक घर बनता रहेगा, वो ज़िंदा रहेगी।",
+     "Aur jab tak ghar banta rahega, wo zinda rahegi.",
+     0.2
+    ]
+   ]
+  },
+  {
+   "id": "l05",
    "mood": "shock",
    "speed": 1,
    "gain": -2,
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "basement",
-    "label": "Vault",
-    "big": "5 karmchari baandhe"
+    "kind": "files",
+    "label": "Sachchai",
+    "big": "KOI SABOOT NAHI"
    },
    "ph": [
     [
-     "वॉल्ट के पाँच कर्मचारियों को बाँध दिया गया, और उनके मुँह पर टेप चिपका दिया गया।",
-     "Vault ke paanch karmchariyon ko baandh diya gaya, aur unke munh par tape chipka diya gaya.",
+     "पर इसका कोई सबूत नहीं मिलता। वो माध्यम किसी रिकॉर्ड में है ही नहीं।",
+     "Par iska koi saboot nahi milta. Wo madhyam kisi record me hai hi nahi.",
      0.3,
-     "flash"
+     "stamp:NO PROOF"
     ]
    ]
   },
   {
-   "id": "l05",
+   "id": "l06",
    "mood": "tense",
    "speed": 1,
    "gain": -3,
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "clock",
-    "label": "Sirf 20 minute",
-    "max": 20
+    "kind": "quake",
+    "label": "18 April 1906"
    },
    "ph": [
     [
-     "और बस क़रीब बीस मिनट में काम ख़त्म।",
-     "Aur bas qareeb bees minute me kaam khatam.",
-     0.3
-    ]
-   ]
-  },
-  {
-   "id": "l06",
-   "mood": "shock",
-   "speed": 1,
-   "gain": -2,
-   "echo": 0,
-   "end": 0.35,
-   "scene": {
-    "kind": "news",
-    "label": "Boston",
-    "sub": "$2.7 million"
-   },
-   "ph": [
-    [
-     "वो क़रीब सत्ताईस लाख डॉलर ले गए, नक़द और चेक मिलाकर।",
-     "Wo qareeb sattaais lakh dollar le gaye, naqad aur check milakar.",
+     "उन्नीस सौ छह के भूकंप ने हवेली को बुरी तरह तोड़ दिया। मीनार और ज़्यादातर चिमनियाँ गिर गईं।",
+     "1906 ke bhookamp ne haveli ko buri tarah tod diya. Meenar aur zyaadatar chimniyan gir gayi.",
      0.3,
      "flash"
     ]
@@ -148,91 +149,27 @@
    "mood": "reflect",
    "speed": 1,
    "gain": -3,
-   "echo": 1,
+   "echo": 0,
    "end": 0.4,
    "scene": {
-    "kind": "files",
-    "label": "Sadi ka crime",
-    "big": "PERFECT CRIME?"
+    "kind": "stairsno",
+    "label": "Asli wajah"
    },
    "ph": [
     [
-     "इसे सदी का सबसे सही अपराध कहा गया।",
-     "Ise sadi ka sabse sahi apraadh kaha gaya.",
-     0.3
-    ]
-   ]
-  },
-  {
-   "id": "l08",
-   "mood": "tense",
-   "speed": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.35,
-   "scene": {
-    "kind": "cells",
-    "label": "1956",
-    "c1": "Jan 1956",
-    "c2": "O'Keefe bola"
-   },
-   "ph": [
-    [
-     "फिर उन्नीस सौ छप्पन में, गिरोह के एक सदस्य ओ'कीफ़ पर गोली चली।",
-     "Phir 1956 me, giroh ke ek sadasya O'Keefe par goli chali.",
-     0.3
+     "दीवारों में खुलते दरवाज़े और अचानक ख़त्म होती सीढ़ियाँ, ज़्यादातर इसी नुक़सान का नतीजा बताई जाती हैं।",
+     "Deewaron me khulte darwaze aur achanak khatam hoti seedhiyan, zyaadatar isi nuksaan ka nateeja batayi jaati hain.",
+     0.4
     ],
     [
-     "अस्पताल में उसने एफ़बीआई से बात करने का फ़ैसला किया।",
-     "Aspataal me usne FBI se baat karne ka faisla kiya.",
+     "और चौवालीस सीढ़ियाँ सिर्फ़ दस फ़ुट ऊपर जाती हैं, क्योंकि उसकी सेहत कमज़ोर थी।",
+     "Aur chauwaalis seedhiyan sirf das foot upar jaati hain, kyunki uski sehat kamzor thi.",
      0.2
     ]
    ]
   },
   {
-   "id": "l09",
-   "mood": "tense",
-   "speed": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.35,
-   "scene": {
-    "kind": "files",
-    "label": "FBI",
-    "big": "5 DIN BAAKI"
-   },
-   "ph": [
-    [
-     "एफ़बीआई ने छह आदमी गिरफ़्तार किए, मियाद ख़त्म होने से सिर्फ़ पाँच दिन पहले।",
-     "FBI ne chhe aadmi giraftaar kiye, miyaad khatam hone se sirf paanch din pehle.",
-     0.3,
-     "flash"
-    ]
-   ]
-  },
-  {
-   "id": "l10",
-   "mood": "calm",
-   "speed": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.35,
-   "scene": {
-    "kind": "court",
-    "label": "Trial, 1956",
-    "jurors": 12
-   },
-   "ph": [
-    [
-     "मुक़दमे के बाद आठ आदमियों को उम्रक़ैद की सज़ा मिली। ओ'कीफ़ को चार साल।",
-     "Mukadme ke baad aath aadmiyon ko umrqaid ki saza mili. O'Keefe ko chaar saal.",
-     0.3,
-     "stamp:LIFE"
-    ]
-   ]
-  },
-  {
-   "id": "l11",
+   "id": "l08",
    "mood": "reflect",
    "speed": 1,
    "gain": -3,
@@ -240,19 +177,24 @@
    "end": 0.45,
    "scene": {
     "kind": "files",
-    "label": "Baad me",
-    "big": "SIRF $58,000"
+    "label": "1922",
+    "big": "9 MAHINE BAAD"
    },
    "ph": [
     [
-     "लूट के सत्ताईस लाख में से सिर्फ़ अट्ठावन हज़ार डॉलर वापस मिले।",
-     "Loot ke sattaais lakh me se sirf athaawan hazaar dollar wapas mile.",
+     "उन्नीस सौ बाईस में तिरासी साल की उम्र में सारा गुज़र गईं।",
+     "1922 me tiraasi saal ki umr me Sarah guzar gayi.",
      0.3
+    ],
+    [
+     "उसके नौ महीने बाद ये हवेली पर्यटन स्थल बन गई।",
+     "Uske nau mahine baad ye haveli paryatan sthal ban gayi.",
+     0.2
     ]
    ]
   },
   {
-   "id": "l12",
+   "id": "l09",
    "mood": "calm",
    "speed": 1,
    "gain": -3,
@@ -260,14 +202,14 @@
    "end": 0.5,
    "scene": {
     "kind": "narr",
-    "q": "PERFECT CHORI?",
+    "q": "BHOOT YA DUKH?",
     "stamp": "?",
     "sub": "Aapka jawab?"
    },
    "ph": [
     [
-     "तो क्या ये सचमुच सदी की सबसे परफ़ेक्ट चोरी थी? बताइए।",
-     "Toh kya ye sachmuch sadi ki sabse perfect chori thi? Bataiye.",
+     "तो ये भूतों का घर था, या एक दुखी औरत का अपना बनाया घर? बताइए।",
+     "Toh ye bhooton ka ghar tha, ya ek dukhi aurat ka apna banaya ghar? Bataiye.",
      0.2,
      "ask"
     ]

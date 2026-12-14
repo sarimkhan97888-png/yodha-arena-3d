@@ -1,9 +1,9 @@
 {
- "title": "Flannan Isles Lighthouse",
- "tag": "FLANNAN ISLES 1900",
- "year": "1900",
+ "title": "Tunguska Event",
+ "tag": "TUNGUSKA 1908",
+ "year": "1908",
  "sources": [
-  "Wikipedia: Flannan Isles Lighthouse"
+  "Wikipedia: Tunguska event"
  ],
  "lines": [
   {
@@ -14,90 +14,44 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "lighthouse",
-    "label": "1899",
-    "sub": "Eilean Mor, Scotland"
+    "kind": "blast",
+    "label": "30 June 1908",
+    "sub": "Siberia",
+    "stage": 0
    },
    "ph": [
     [
-     "स्कॉटलैंड के पश्चिम में, लुइस द्वीप से क़रीब बत्तीस किलोमीटर दूर, एक सुनसान द्वीप पर लाइटहाउस बना।",
-     "Scotland ke pashchim me, Lewis dweep se qareeb 32 kilometre door, ek sunsaan dweep par lighthouse bana.",
-     0.3
-    ],
-    [
-     "सात दिसंबर अठारह सौ निन्यानवे को पहली बार उसकी बत्ती जली। तीन रखवाले, डकैट, मार्शल, और मैकआर्थर।",
-     "7 December 1899 ko pehli baar uski batti jali. Teen rakhwaale, Ducat, Marshall, aur McArthur.",
-     0.3
-    ]
-   ]
-  },
-  {
-   "id": "l02",
-   "mood": "tense",
-   "speed": 1,
-   "gain": -3,
-   "echo": 1,
-   "end": 0.35,
-   "scene": {
-    "kind": "lighthouse",
-    "label": "15 Dec 1900",
-    "sub": "Batti band",
-    "off": 1
-   },
-   "ph": [
-    [
-     "पंद्रह दिसंबर उन्नीस सौ को, एक गुज़रते जहाज़ ने दर्ज किया, कि लाइटहाउस की बत्ती नहीं जल रही।",
-     "15 December 1900 ko, ek guzarte jahaaz ne darj kiya, ki lighthouse ki batti nahi jal rahi.",
-     0.3
-    ]
-   ]
-  },
-  {
-   "id": "l03",
-   "mood": "fear",
-   "speed": 1,
-   "gain": -2,
-   "echo": 1,
-   "end": 0.4,
-   "scene": {
-    "kind": "lighthouse",
-    "label": "26 Dec",
-    "sub": "Hesperus",
-    "off": 1,
-    "boat": 1
-   },
-   "ph": [
-    [
-     "ख़राब मौसम की वजह से राहत जहाज़ हेस्परस छब्बीस दिसंबर को दोपहर पहुँचा। झंडे का खंभा ख़ाली था, और कोई स्वागत करने नहीं आया।",
-     "Kharab mausam ki wajah se raahat jahaaz Hesperus 26 December ko dopahar pahuncha. Jhande ka khambha khaali tha, aur koi swagat karne nahi aaya.",
+     "तीस जून उन्नीस सौ आठ, सुबह क़रीब सवा सात बजे। साइबेरिया की पोडकामेन्नाया तुंगुस्का नदी के जंगल के ऊपर।",
+     "30 June 1908, subah qareeb sawa saat baje. Siberia ki Podkamennaya Tunguska nadi ke jungle ke upar.",
      0.3,
      "flash"
     ]
    ]
   },
   {
-   "id": "l04",
+   "id": "l02",
    "mood": "shock",
    "speed": 1,
    "gain": -2,
-   "echo": 0,
+   "echo": 1,
    "end": 0.4,
    "scene": {
-    "kind": "files",
-    "label": "Andar",
-    "big": "ANDAR KHAALI"
+    "kind": "blast",
+    "label": "Dhamaka",
+    "sub": "2,150 km2",
+    "stage": 1
    },
    "ph": [
     [
-     "जोसेफ़ मूर अकेले अंदर गया। दरवाज़े बंद थे, बिस्तर बिखरे थे, घड़ी रुकी थी, पर लैंप साफ़ और भरे हुए थे। तीनों नहीं मिले।",
-     "Joseph Moore akela andar gaya. Darwaze band the, bistar bikhre the, ghadi ruki thi, par lamp saaf aur bhare hue the. Teenon nahi mile.",
+     "आसमान में एक ज़बरदस्त धमाका हुआ। क़रीब इक्कीस सौ पचास वर्ग किलोमीटर जंगल गिर गया, यानी कई लाख पेड़।",
+     "Aasmaan me ek zabardast dhamaka hua. Qareeb 2,150 varg kilometre jungle gir gaya, yaani kai laakh ped.",
      0.3,
      "thud"
     ]
    ]
   },
   {
-   "id": "l05",
+   "id": "l03",
    "mood": "tense",
    "speed": 1,
    "gain": -3,
@@ -105,14 +59,55 @@
    "end": 0.35,
    "scene": {
     "kind": "files",
-    "label": "Jaanch",
-    "big": "BADI LEHAR"
+    "label": "Door tak",
+    "big": "DUNIYA BHAR ME ASAR"
    },
    "ph": [
     [
-     "जाँच अधिकारी रॉबर्ट मुइरहेड ने निष्कर्ष निकाला, कि तीनों पंद्रह दिसंबर को पश्चिमी घाट पर एक डिब्बा सँभालने गए, और एक बड़ी लहर उन्हें बहा ले गई।",
-     "Jaanch adhikari Robert Muirhead ne nishkarsh nikala, ki teenon 15 December ko pashchimi ghaat par ek dibba sambhaalne gaye, aur ek badi lehar unhe baha le gayi.",
+     "धमाके की लहरें लंदन तक दर्ज हुईं। कई दिनों तक आसमान इतना चमका, कि रातें उजली रहीं, स्टॉकहोम और एबरडीन तक।",
+     "Dhamaake ki lehrein London tak darj huin. Kai dinon tak aasmaan itna chamka, ki raatein ujli raheen, Stockholm aur Aberdeen tak.",
      0.3
+    ]
+   ]
+  },
+  {
+   "id": "l04",
+   "mood": "tense",
+   "speed": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.35,
+   "scene": {
+    "kind": "files",
+    "label": "Nuksaan",
+    "big": "KAM SE KAM 3 MAUT"
+   },
+   "ph": [
+    [
+     "कम से कम तीन लोगों की मौत हुई। दो सौ किलोमीटर तक खिड़कियों के शीशे टूटे। कुछ ही इमारतों को नुक़सान हुआ।",
+     "Kam se kam teen logon ki maut hui. Do sau kilometre tak khidkiyon ke sheeshe toote. Kuch hi imaaraton ko nuksaan hua.",
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "mood": "fear",
+   "speed": 1,
+   "gain": -3,
+   "echo": 1,
+   "end": 0.4,
+   "scene": {
+    "kind": "files",
+    "label": "1927",
+    "big": "KOI GADDHA NAHI"
+   },
+   "ph": [
+    [
+     "वैज्ञानिक लियोनिद कुलिक उन्नीस सौ सत्ताईस में केंद्र तक पहुँचा। वहाँ कोई गड्ढा नहीं था, बस जले हुए पेड़ सीधे खड़े थे।",
+     "Vaigyanik Leonid Kulik 1927 me kendra tak pahuncha. Wahan koi gaddha nahi tha, bas jale hue ped seedhe khade the.",
+     0.3,
+     "flash"
     ]
    ]
   },
@@ -125,13 +120,13 @@
    "end": 0.4,
    "scene": {
     "kind": "files",
-    "label": "Logbook",
-    "big": "KAHANIYAN"
+    "label": "Vigyan",
+    "big": "HAWA ME PHATA"
    },
    "ph": [
     [
-     "तूफ़ान और भगवान के नाम वाली जो लॉगबुक की पंक्तियाँ मशहूर हुईं, शोध के मुताबिक़ वे बाद में गढ़ी गई कहानियाँ थीं।",
-     "Toofaan aur bhagwaan ke naam wali logbook ki panktiyan mashhoor huin, shodh ke mutabik ve baad me gadhi gayi kahaniyan thi.",
+     "आज वैज्ञानिक मानते हैं, कि कोई पत्थर जैसी चीज़, क़रीब पचास साठ मीटर की, हवा में ही फट गई। ऊँचाई पाँच से दस किलोमीटर, और ताक़त तीन से तीस मेगाटन।",
+     "Aaj vaigyanik maante hain, ki koi patthar jaisi cheez, qareeb 50-60 meter ki, hawa me hi phat gayi. Unchai 5 se 10 kilometre, aur taaqat 3 se 30 megaton.",
      0.3
     ]
    ]
@@ -145,40 +140,19 @@
    "end": 0.4,
    "scene": {
     "kind": "files",
-    "label": "Anumaan",
-    "big": "LEHAR YA JHAGDA"
+    "label": "Cheko",
+    "big": "AASMAANI TUKDA?"
    },
    "ph": [
     [
-     "कुछ ने गुफा से उठी लहर कही, कुछ ने चट्टान के पास झगड़ा। समुद्री साँप और जासूसी वाली कहानियाँ भी बनीं।",
-     "Kuch ne gufa se uthi lehar kahi, kuch ne chattan ke paas jhagda. Samudri saanp aur jaasoosi wali kahaniyan bhi baneen.",
+     "कोई टुकड़ा आज तक पक्का नहीं मिला। चेको झील को गड्ढा कहा गया, पर यह बात विवादित है।",
+     "Koi tukda aaj tak pakka nahi mila. Cheko jheel ko gaddha kaha gaya, par yeh baat vivaadit hai.",
      0.3
     ]
    ]
   },
   {
    "id": "l08",
-   "mood": "reflect",
-   "speed": 1,
-   "gain": -3,
-   "echo": 1,
-   "end": 0.45,
-   "scene": {
-    "kind": "lighthouse",
-    "label": "1971",
-    "sub": "Automatic",
-    "off": 0
-   },
-   "ph": [
-    [
-     "अट्ठाईस सितंबर उन्नीस सौ इकहत्तर को यह लाइटहाउस स्वचालित हो गया। अब वहाँ कोई रखवाला नहीं रहता।",
-     "28 September 1971 ko yeh lighthouse swachalit ho gaya. Ab wahan koi rakhwaala nahi rehta.",
-     0.3
-    ]
-   ]
-  },
-  {
-   "id": "l09",
    "mood": "calm",
    "speed": 1,
    "gain": -3,
@@ -186,14 +160,14 @@
    "end": 0.5,
    "scene": {
     "kind": "narr",
-    "q": "TEEN RAKHWAALE?",
+    "q": "ASTEROID YA COMET?",
     "stamp": "?",
     "sub": "Aapka jawab?"
    },
    "ph": [
     [
-     "आपको क्या लगता है, उन तीनों के साथ क्या हुआ था? बताइए।",
-     "Aapko kya lagta hai, un teenon ke saath kya hua tha? Bataiye.",
+     "एस्टेरॉयड था या धूमकेतु, इस पर बहस आज भी जारी है। आप क्या सोचते हैं?",
+     "Asteroid tha ya dhoomketu, is par behas aaj bhi jaari hai. Aap kya sochte hain?",
      0.2,
      "ask"
     ]

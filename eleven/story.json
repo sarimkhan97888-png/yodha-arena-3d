@@ -1,9 +1,9 @@
 {
- "title": "Tunguska Event",
- "tag": "TUNGUSKA 1908",
- "year": "1908",
+ "title": "Roanoke Lost Colony",
+ "tag": "ROANOKE LOST COLONY",
+ "year": "1587",
  "sources": [
-  "Wikipedia: Tunguska event"
+  "Wikipedia: Roanoke Colony"
  ],
  "lines": [
   {
@@ -14,100 +14,111 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "blast",
-    "label": "30 June 1908",
-    "sub": "Siberia",
-    "stage": 0
+    "kind": "roanoke",
+    "label": "1587",
+    "sub": "Roanoke Island",
+    "stage": "land"
    },
    "ph": [
     [
-     "तीस जून उन्नीस सौ आठ, सुबह क़रीब सवा सात बजे। साइबेरिया की पोडकामेन्नाया तुंगुस्का नदी के जंगल के ऊपर।",
-     "30 June 1908, subah qareeb sawa saat baje. Siberia ki Podkamennaya Tunguska nadi ke jungle ke upar.",
+     "अठारह सौ सत्तासी में, क़रीब एक सौ पंद्रह अंग्रेज़ बसने वाले, जॉन व्हाइट की अगुवाई में, रोआनोक द्वीप पहुँचे। उनमें औरतें और बच्चे भी थे।",
+     "1587 me, qareeb 115 Angrez basne wale, John White ki aguwai me, Roanoke dweep pahunche. Unme auratein aur bachche bhi the.",
+     0.3
+    ],
+    [
+     "अठारह अगस्त को व्हाइट की पोती वर्जीनिया डेयर का जन्म हुआ।",
+     "18 August ko White ki poti Virginia Dare ka janm hua.",
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "l02",
+   "mood": "tense",
+   "speed": 1,
+   "gain": -3,
+   "echo": 1,
+   "end": 0.35,
+   "scene": {
+    "kind": "roanoke",
+    "label": "Wapsi",
+    "sub": "England",
+    "stage": "sail"
+   },
+   "ph": [
+    [
+     "व्हाइट सामान लाने इंग्लैंड लौटा। पर स्पेन के हमले के डर से रानी ने जहाज़ों को रोक दिया, और वह तीन साल तक वापस नहीं आ सका।",
+     "White saamaan laane England lauta. Par Spain ke hamle ke dar se rani ne jahaazon ko rok diya, aur wo teen saal tak wapas nahi aa saka.",
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "mood": "fear",
+   "speed": 1,
+   "gain": -2,
+   "echo": 1,
+   "end": 0.4,
+   "scene": {
+    "kind": "roanoke",
+    "label": "18 Aug 1590",
+    "sub": "CRO",
+    "stage": "post"
+   },
+   "ph": [
+    [
+     "अठारह अगस्त पंद्रह सौ नब्बे को वह लौटा। उस दिन उसकी पोती का तीसरा जन्मदिन था।",
+     "18 August 1590 ko wo lauta. Us din uski poti ka teesra janmdin tha.",
+     0.3
+    ],
+    [
+     "एक पेड़ पर सिर्फ़ तीन अक्षर खुदे थे, सी आर ओ। और बाड़े के खंभे पर, क्रोएटोअन।",
+     "Ek ped par sirf teen akshar khude the, C R O. Aur baade ke khambhe par, CROATOAN.",
      0.3,
      "flash"
     ]
    ]
   },
   {
-   "id": "l02",
+   "id": "l04",
    "mood": "shock",
    "speed": 1,
    "gain": -2,
-   "echo": 1,
+   "echo": 0,
    "end": 0.4,
    "scene": {
-    "kind": "blast",
-    "label": "Dhamaka",
-    "sub": "2,150 km2",
-    "stage": 1
+    "kind": "roanoke",
+    "label": "Andar",
+    "sub": "Koi nahi",
+    "stage": "empty"
    },
    "ph": [
     [
-     "आसमान में एक ज़बरदस्त धमाका हुआ। क़रीब इक्कीस सौ पचास वर्ग किलोमीटर जंगल गिर गया, यानी कई लाख पेड़।",
-     "Aasmaan me ek zabardast dhamaka hua. Qareeb 2,150 varg kilometre jungle gir gaya, yaani kai laakh ped.",
+     "अंदर घर खोले जा चुके थे, और ले जाने लायक़ हर चीज़ हटाई गई थी। व्हाइट के तीन संदूक़ खोदकर लूटे गए थे। कोई नाव नहीं मिली।",
+     "Andar ghar khole ja chuke the, aur le jaane laayak har cheez hataayi gayi thi. White ke teen sandooq khodkar loote gaye the. Koi naav nahi mili.",
      0.3,
      "thud"
     ]
    ]
   },
   {
-   "id": "l03",
-   "mood": "tense",
-   "speed": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.35,
-   "scene": {
-    "kind": "files",
-    "label": "Door tak",
-    "big": "DUNIYA BHAR ME ASAR"
-   },
-   "ph": [
-    [
-     "धमाके की लहरें लंदन तक दर्ज हुईं। कई दिनों तक आसमान इतना चमका, कि रातें उजली रहीं, स्टॉकहोम और एबरडीन तक।",
-     "Dhamaake ki lehrein London tak darj huin. Kai dinon tak aasmaan itna chamka, ki raatein ujli raheen, Stockholm aur Aberdeen tak.",
-     0.3
-    ]
-   ]
-  },
-  {
-   "id": "l04",
-   "mood": "tense",
-   "speed": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.35,
-   "scene": {
-    "kind": "files",
-    "label": "Nuksaan",
-    "big": "KAM SE KAM 3 MAUT"
-   },
-   "ph": [
-    [
-     "कम से कम तीन लोगों की मौत हुई। दो सौ किलोमीटर तक खिड़कियों के शीशे टूटे। कुछ ही इमारतों को नुक़सान हुआ।",
-     "Kam se kam teen logon ki maut hui. Do sau kilometre tak khidkiyon ke sheeshe toote. Kuch hi imaaraton ko nuksaan hua.",
-     0.3
-    ]
-   ]
-  },
-  {
    "id": "l05",
-   "mood": "fear",
+   "mood": "tense",
    "speed": 1,
    "gain": -3,
-   "echo": 1,
-   "end": 0.4,
+   "echo": 0,
+   "end": 0.35,
    "scene": {
     "kind": "files",
-    "label": "1927",
-    "big": "KOI GADDHA NAHI"
+    "label": "Samjhauta",
+    "big": "EK GUPT SANKET"
    },
    "ph": [
     [
-     "वैज्ञानिक लियोनिद कुलिक उन्नीस सौ सत्ताईस में केंद्र तक पहुँचा। वहाँ कोई गड्ढा नहीं था, बस जले हुए पेड़ सीधे खड़े थे।",
-     "Vaigyanik Leonid Kulik 1927 me kendra tak pahuncha. Wahan koi gaddha nahi tha, bas jale hue ped seedhe khade the.",
-     0.3,
-     "flash"
+     "जाने से पहले तय हुआ था, कि बसने वाले अपनी नई जगह का गुप्त संकेत छोड़ेंगे। व्हाइट ने क्रोएटोअन को, पास के द्वीप का नाम समझा।",
+     "Jaane se pehle tay hua tha, ki basne wale apni nayi jagah ka gupt sanket chhodenge. White ne CROATOAN ko, paas ke dweep ka naam samjha.",
+     0.3
     ]
    ]
   },
@@ -120,33 +131,33 @@
    "end": 0.4,
    "scene": {
     "kind": "files",
-    "label": "Vigyan",
-    "big": "HAWA ME PHATA"
+    "label": "Anumaan",
+    "big": "KAI ANUMAAN"
    },
    "ph": [
     [
-     "आज वैज्ञानिक मानते हैं, कि कोई पत्थर जैसी चीज़, क़रीब पचास साठ मीटर की, हवा में ही फट गई। ऊँचाई पाँच से दस किलोमीटर, और ताक़त तीन से तीस मेगाटन।",
-     "Aaj vaigyanik maante hain, ki koi patthar jaisi cheez, qareeb 50-60 meter ki, hawa me hi phat gayi. Unchai 5 se 10 kilometre, aur taaqat 3 se 30 megaton.",
+     "कुछ का मानना है, कि वे स्थानीय क्रोएटन लोगों में घुल-मिल गए। कुछ कहते हैं, चेसापीक की तरफ़ चले गए। कुछ ने हमले की बात की।",
+     "Kuch ka maanna hai, ki ve sthaniya Croatan logon me ghul-mil gaye. Kuch kehte hain, Chesapeake ki taraf chale gaye. Kuch ne hamle ki baat ki.",
      0.3
     ]
    ]
   },
   {
    "id": "l07",
-   "mood": "tense",
+   "mood": "reflect",
    "speed": 1,
    "gain": -3,
    "echo": 1,
-   "end": 0.4,
+   "end": 0.45,
    "scene": {
     "kind": "files",
-    "label": "Cheko",
-    "big": "AASMAANI TUKDA?"
+    "label": "Aaj",
+    "big": "KISMAT ANJAAN"
    },
    "ph": [
     [
-     "कोई टुकड़ा आज तक पक्का नहीं मिला। चेको झील को गड्ढा कहा गया, पर यह बात विवादित है।",
-     "Koi tukda aaj tak pakka nahi mila. Cheko jheel ko gaddha kaha gaya, par yeh baat vivaadit hai.",
+     "खुदाई में कुछ निशान मिले हैं, पर उनका आख़िरी अंजाम आज भी अनजान है।",
+     "Khudai me kuch nishaan mile hain, par unka aakhiri anjaam aaj bhi anjaan hai.",
      0.3
     ]
    ]
@@ -160,14 +171,14 @@
    "end": 0.5,
    "scene": {
     "kind": "narr",
-    "q": "ASTEROID YA COMET?",
+    "q": "GAAYAB COLONY?",
     "stamp": "?",
     "sub": "Aapka jawab?"
    },
    "ph": [
     [
-     "एस्टेरॉयड था या धूमकेतु, इस पर बहस आज भी जारी है। आप क्या सोचते हैं?",
-     "Asteroid tha ya dhoomketu, is par behas aaj bhi jaari hai. Aap kya sochte hain?",
+     "आपको क्या लगता है, उन एक सौ पंद्रह लोगों का क्या हुआ? बताइए।",
+     "Aapko kya lagta hai, un 115 logon ka kya hua? Bataiye.",
      0.2,
      "ask"
     ]

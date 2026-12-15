@@ -1,9 +1,9 @@
 {
- "title": "Tamam Shud Case",
- "tag": "SOMERTON MAN",
- "year": "1948",
+ "title": "Bhangarh Fort",
+ "tag": "BHANGARH FORT",
+ "year": "",
  "sources": [
-  "Wikipedia: Taman Shud Case"
+  "Wikipedia: Bhangarh"
  ],
  "lines": [
   {
@@ -14,15 +14,15 @@
    "echo": 0,
    "end": 0.3,
    "scene": {
-    "kind": "beach",
-    "label": "1 Dec 1948",
-    "sub": "Adelaide",
-    "stage": "man"
+    "kind": "bhan",
+    "stage": "gate",
+    "label": "BHANGARH FORT",
+    "sub": ""
    },
    "ph": [
     [
-     "एक आदमी समुद्र किनारे मरा मिला, और उसके कपड़ों के सारे लेबल कटे हुए थे।",
-     "Ek aadmi samundar kinare mara mila, aur uske kapdon ke saare label kate hue the.",
+     "रात होते ही इस किले में जाना मना है। लेकिन क्यों?",
+     "Raat hote hi is kile me jaana mana hai. Lekin kyun?",
      0.25,
      "flash"
     ]
@@ -36,82 +36,127 @@
    "echo": 1,
    "end": 0.3,
    "scene": {
-    "kind": "beach",
-    "label": "Jeb me",
-    "sub": "Koi pehchaan nahi",
-    "stage": "man"
+    "kind": "bhan",
+    "stage": "wide",
+    "label": "Rajasthan",
+    "sub": ""
    },
    "ph": [
     [
-     "न पहचान-पत्र, न बटुआ, न टोपी। जेब में बस एक रेल टिकट, एक बस टिकट, और एक कंघी।",
-     "Na pehchaan-patra, na batua, na topi. Jeb me bas ek rail ticket, ek bus ticket, aur ek kanghi.",
+     "यह है भानगढ़, राजस्थान के अलवर में, सरिस्का के पास।",
+     "Yah hai Bhangarh, Rajasthan ke Alwar me, Sariska ke paas.",
      0.25
     ]
    ]
   },
   {
    "id": "l03",
+   "mood": "tense",
+   "speed": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.3,
+   "scene": {
+    "kind": "bhan",
+    "stage": "board",
+    "label": "ASI ka board",
+    "sub": ""
+   },
+   "ph": [
+    [
+     "किले के पास पुरातत्व विभाग का एक बोर्ड लगा है।",
+     "Kile ke paas puratatva vibhag ka ek board laga hai.",
+     0.2
+    ]
+   ]
+  },
+  {
+   "id": "l04",
    "mood": "shock",
    "speed": 1,
    "gain": -2,
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "files",
-    "label": "Chhupi jeb",
-    "big": "TAMAM SHUD"
+    "kind": "bhan",
+    "stage": "board",
+    "label": "Board par kya likha",
+    "sub": ""
    },
    "ph": [
     [
-     "क़रीब छह महीने बाद, पतलून की छिपी जेब में, काग़ज़ का एक टुकड़ा मिला। वह रुबाइयात किताब के आख़िरी पन्ने से फटा था। उस पर लिखा था, तमाम शुद।",
-     "Qareeb chhe mahine baad, patloon ki chhupi jeb me, kaghaz ka ek tukda mila. Wo Rubaiyat kitaab ke aakhiri panne se phata tha. Us par likha tha, Tamam Shud.",
+     "उस पर लिखा है: सूरज निकलने से पहले और डूबने के बाद, अंदर जाना सख़्त मना है।",
+     "Us par likha hai: Sooraj nikalne se pehle aur doobne ke baad, andar jaana sakht mana hai.",
      0.25,
      "thud"
     ]
    ]
   },
   {
-   "id": "l04",
+   "id": "l05",
    "mood": "tense",
    "speed": 1,
    "gain": -3,
    "echo": 1,
    "end": 0.35,
    "scene": {
-    "kind": "files",
-    "label": "Code",
-    "big": "ANSULJHA CODE"
+    "kind": "bhan",
+    "stage": "sunset",
+    "label": "Sooraj dooba",
+    "sub": ""
    },
    "ph": [
     [
-     "उसी किताब के पीछे, पाँच पंक्तियों में अक्षर, और एक फ़ोन नंबर मिला। वे अक्षर आज तक कोई नहीं पढ़ सका।",
-     "Usi kitaab ke peeche, paanch panktiyon me akshar, aur ek phone number mila. Ve akshar aaj tak koi nahi padh saka.",
-     0.25
-    ]
-   ]
-  },
-  {
-   "id": "l05",
-   "mood": "reflect",
-   "speed": 1,
-   "gain": -3,
-   "echo": 1,
-   "end": 0.4,
-   "scene": {
-    "kind": "files",
-    "label": "Maut",
-    "big": "ZEHAR? PAKKA NAHI"
-   },
-   "ph": [
-    [
-     "मौत की वजह आज भी तय नहीं। ज़हर का शक था, पर पुष्टि नहीं हुई। दो हज़ार बाईस में एक नाम का दावा हुआ, पर पुलिस ने उसे पक्का नहीं माना।",
-     "Maut ki wajah aaj bhi tay nahi. Zehar ka shak tha, par pushti nahi hui. 2022 me ek naam ka daava hua, par police ne use pakka nahi maana.",
+     "सूरज डूबता है, और गेट के आगे का रास्ता बंद हो जाता है।",
+     "Sooraj doobta hai, aur gate ke aage ka raasta band ho jaata hai.",
      0.25
     ]
    ]
   },
   {
    "id": "l06",
+   "mood": "fear",
+   "speed": 1,
+   "gain": -3,
+   "echo": 1,
+   "end": 0.35,
+   "scene": {
+    "kind": "bhan",
+    "stage": "ghost",
+    "label": "Raat",
+    "sub": ""
+   },
+   "ph": [
+    [
+     "लोग कहते हैं, सूरज ढलते ही यहाँ आत्माएँ आ जाती हैं। पर यह सिर्फ़ लोगों का कहना है, पक्का सबूत नहीं।",
+     "Log kehte hain, sooraj dhalte hi yahan aatmayein aa jaati hain. Par yah sirf logon ka kehna hai, pakka sabut nahi.",
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "l07",
+   "mood": "reflect",
+   "speed": 1,
+   "gain": -3,
+   "echo": 1,
+   "end": 0.4,
+   "scene": {
+    "kind": "bhan",
+    "stage": "ruin",
+    "label": "Sachchai",
+    "sub": ""
+   },
+   "ph": [
+    [
+     "पक्का सच यह है कि सत्रह सौ तिरासी के अकाल के बाद से यहाँ कोई नहीं रहता।",
+     "Pakka sach yah hai ki 1783 ke akaal ke baad se yahan koi nahi rehta.",
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "l08",
    "mood": "calm",
    "speed": 1,
    "gain": -3,
@@ -119,14 +164,14 @@
    "end": 0.5,
    "scene": {
     "kind": "narr",
-    "q": "WO KAUN THA?",
+    "q": "RAAT KO JAAOGE?",
     "stamp": "?",
     "sub": "Aapka jawab?"
    },
    "ph": [
     [
-     "आपको क्या लगता है, वह आदमी कौन था? बताइए।",
-     "Aapko kya lagta hai, wo aadmi kaun tha? Bataiye.",
+     "तो क्या आप रात को वहाँ जाएँगे? बताइए।",
+     "To kya aap raat ko wahan jaayenge? Bataiye.",
      0.2,
      "ask"
     ]

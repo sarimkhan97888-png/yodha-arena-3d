@@ -1,9 +1,9 @@
 {
- "title": "Voynich Manuscript",
- "tag": "VOYNICH MANUSCRIPT",
+ "title": "Kuldhara",
+ "tag": "KULDHARA",
  "year": "",
  "sources": [
-  "Wikipedia: Voynich manuscript"
+  "Wikipedia: Kuldhara"
  ],
  "lines": [
   {
@@ -14,15 +14,15 @@
    "echo": 0,
    "end": 0.3,
    "scene": {
-    "kind": "book",
-    "label": "Voynich",
-    "sub": "Ek kitaab",
-    "stage": "closed"
+    "kind": "village",
+    "label": "Kuldhara",
+    "sub": "Jaisalmer",
+    "stage": "day"
    },
    "ph": [
     [
-     "एक किताब, जिसे आज तक कोई पढ़ नहीं सका।",
-     "Ek kitaab, jise aaj tak koi padh nahi saka.",
+     "जैसलमेर के पास, एक पूरा गाँव ख़ाली पड़ा है। क्यों?",
+     "Jaisalmer ke paas, ek poora gaon khaali pada hai. Kyun?",
      0.25,
      "flash"
     ]
@@ -36,15 +36,15 @@
    "echo": 1,
    "end": 0.3,
    "scene": {
-    "kind": "book",
-    "label": "Andar",
-    "sub": "Ajeeb nishaan",
-    "stage": "open"
+    "kind": "village",
+    "label": "Itihaas",
+    "sub": "13vi sadi",
+    "stage": "day"
    },
    "ph": [
     [
-     "पन्नों पर ऐसे पौधे बने हैं, जिन्हें कोई पहचान नहीं पाया। साथ में तारों के नक़्शे, और नहाती औरतें।",
-     "Pannon par aise paudhe bane hain, jinhe koi pehchaan nahi paya. Saath me taaron ke naqshe, aur nahaati aurtein.",
+     "तेरहवीं सदी तक यहाँ पालीवाल ब्राह्मण बस चुके थे। आबादी कभी डेढ़ हज़ार से ज़्यादा थी, और अठारह सौ नब्बे में सिर्फ़ सैंतीस।",
+     "Terahvi sadi tak yahan Paliwal Brahmin bus chuke the. Aabaadi kabhi dedh hazaar se zyaada thi, aur 1890 me sirf saintees.",
      0.25
     ]
    ]
@@ -57,15 +57,15 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "book",
-    "label": "Umra",
-    "sub": "1404-1438",
-    "stage": "open"
+    "kind": "village",
+    "label": "Kahani",
+    "sub": "Shraap",
+    "stage": "night"
    },
    "ph": [
     [
-     "कार्बन जाँच के मुताबिक़, यह चमड़ा चौदह सौ चार से चौदह सौ अड़तीस के बीच का है। क़रीब दो सौ चालीस पन्ने बचे हैं।",
-     "Carbon jaanch ke mutabik, yeh chamda 1404 se 1438 ke beech ka hai. Qareeb 240 panne bache hain.",
+     "कहानी कहती है, मंत्री सालिम सिंह की बुरी नज़र पड़ी, और सब रातों-रात गाँव छोड़ गए, श्राप देकर।",
+     "Kahani kehti hai, mantri Salim Singh ki buri nazar padi, aur sab raaton-raat gaon chhod gaye, shraap dekar.",
      0.25,
      "thud"
     ]
@@ -80,13 +80,13 @@
    "end": 0.35,
    "scene": {
     "kind": "files",
-    "label": "Koshish",
-    "big": "KOI HAL NAHI"
+    "label": "Sach?",
+    "big": "EK LOKKATHA"
    },
    "ph": [
     [
-     "नामी कोड-ब्रेकर भी हार गए। आज तक कोई हल, पक्का साबित नहीं हुआ।",
-     "Naami code-breaker bhi haar gaye. Aaj tak koi hal, pakka saabit nahi hua.",
+     "पर यह लोककथा है, इसका पक्का सबूत नहीं।",
+     "Par yeh lokkatha hai, iska pakka saboot nahi.",
      0.25
     ]
    ]
@@ -100,13 +100,13 @@
    "end": 0.4,
    "scene": {
     "kind": "files",
-    "label": "Theory",
-    "big": "CODE YA DHOKHA?"
+    "label": "Jaankaar",
+    "big": "PAANI KI KAMI"
    },
    "ph": [
     [
-     "कोई कहता है कोड है, कोई बनाई हुई भाषा, और कोई कहता है, पूरा धोखा।",
-     "Koi kehta hai code hai, koi banaayi hui bhasha, aur koi kehta hai, poora dhokha.",
+     "जानकार कुओं के सूखने की बात करते हैं। अठारह सौ पंद्रह तक ज़्यादातर कुएँ सूख चुके थे। भूकंप का भी अनुमान है।",
+     "Jaankaar kuon ke sookhne ki baat karte hain. 1815 tak zyaadatar kuen sookh chuke the. Bhookamp ka bhi anumaan hai.",
      0.25
     ]
    ]
@@ -120,14 +120,14 @@
    "end": 0.5,
    "scene": {
     "kind": "narr",
-    "q": "KYA LIKHA HAI?",
+    "q": "SHRAAP YA PAANI?",
     "stamp": "?",
     "sub": "Aapka jawab?"
    },
    "ph": [
     [
-     "आपको क्या लगता है, इसमें क्या लिखा है? बताइए।",
-     "Aapko kya lagta hai, isme kya likha hai? Bataiye.",
+     "आपको क्या लगता है, गाँव क्यों ख़ाली हुआ? बताइए।",
+     "Aapko kya lagta hai, gaon kyun khaali hua? Bataiye.",
      0.2,
      "ask"
     ]

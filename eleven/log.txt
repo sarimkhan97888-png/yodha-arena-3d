@@ -1,0 +1,9 @@
+l01 0 ok
+l02 0 ok
+l03 0 ok
+l04 0 ok
+l05 0 ok
+l06 0 ok
+key 1 used 3200 of 10000
+key 2 used 2637 of 10000
+key 3 used 3839 of 10000

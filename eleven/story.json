@@ -1,9 +1,9 @@
 {
- "title": "Dancing Plague 1518",
- "tag": "DANCING PLAGUE",
- "year": "1518",
+ "title": "Roopkund Skeleton Lake",
+ "tag": "ROOPKUND",
+ "year": "",
  "sources": [
-  "Wikipedia: Dancing plague of 1518"
+  "Wikipedia: Roopkund"
  ],
  "lines": [
   {
@@ -14,15 +14,15 @@
    "echo": 0,
    "end": 0.3,
    "scene": {
-    "kind": "dance",
-    "label": "14 July 1518",
-    "sub": "Strasbourg",
-    "n": 1
+    "kind": "lake",
+    "label": "Roopkund",
+    "sub": "Uttarakhand",
+    "stage": "skel"
    },
    "ph": [
     [
-     "पंद्रह सौ अठारह। एक औरत सड़क पर नाचने लगी। बिना किसी संगीत के, और वह रुकी ही नहीं।",
-     "1518. Ek aurat sadak par naachne lagi. Bina kisi sangeet ke, aur wo ruki hi nahi.",
+     "हिमालय की एक बर्फ़ीली झील में, तीन सौ से ज़्यादा इंसानी कंकाल मिले।",
+     "Himalaya ki ek barfeeli jheel me, teen sau se zyaada insaani kankaal mile.",
      0.25,
      "flash"
     ]
@@ -36,15 +36,15 @@
    "echo": 1,
    "end": 0.3,
    "scene": {
-    "kind": "dance",
-    "label": "Agle din",
-    "sub": "30+ log",
-    "n": 7
+    "kind": "lake",
+    "label": "1942",
+    "sub": "Van-rakshak",
+    "stage": "skel"
    },
    "ph": [
     [
-     "कुछ ही दिनों में तीस से ज़्यादा लोग नाच रहे थे। अगस्त तक, पचास से चार सौ के बीच।",
-     "Kuch hi dinon me tees se zyaada log naach rahe the. August tak, pachaas se chaar sau ke beech.",
+     "उन्नीस सौ बयालीस में एक वन-रक्षक ने इन्हें खोजा। अंग्रेज़ों को डर लगा, कि ये किसी जापानी फ़ौज के हैं।",
+     "1942 me ek van-rakshak ne inhe khoja. Angrezon ko dar laga, ki ye kisi Japani fauj ke hain.",
      0.25
     ]
    ]
@@ -57,14 +57,15 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "files",
-    "label": "Ilaaj",
-    "big": "ULTA ASAR"
+    "kind": "lake",
+    "label": "Kahani",
+    "sub": "Ole?",
+    "stage": "hail"
    },
    "ph": [
     [
-     "डॉक्टरों ने कहा, नाचकर ही ठीक होंगे। परिषद ने संगीतकार बुलाए, पर इससे बात बिगड़ी, तो संगीत पर रोक लगा दी।",
-     "Doctoron ne kaha, naachkar hi theek honge. Parishad ne sangeetkaar bulaaye, par isse baat bigdi, to sangeet par rok laga di.",
+     "सिर पर ऊपर से लगी चोटें मिलीं। कहानी बनी, कि तीर्थ पर निकला एक राजा और उसका क़ाफ़िला, ओलों में फँस गया।",
+     "Sir par upar se lagi choten milin. Kahani bani, ki teerth par nikla ek raja aur uska qaafila, olon me phans gaya.",
      0.25,
      "thud"
     ]
@@ -79,13 +80,13 @@
    "end": 0.35,
    "scene": {
     "kind": "files",
-    "label": "Maut?",
-    "big": "MAUT KE SABOOT?"
+    "label": "2019",
+    "big": "DNA ALAG ALAG"
    },
    "ph": [
     [
-     "कई लोग थकान से गिर पड़े। पर शहर के उस समय के रिकॉर्ड में, मौतों का कोई ज़िक्र नहीं मिलता।",
-     "Kai log thakaan se gir pade. Par shehar ke us samay ke record me, mauton ka koi zikr nahi milta.",
+     "पर दो हज़ार उन्नीस की जाँच ने चौंकाया। क़रीब आठ सौ ईसवी वाले दक्षिण एशियाई थे, और कुछ अठारह सौ के आसपास, यूनान के इलाक़े से मिलते-जुलते।",
+     "Par 2019 ki jaanch ne chaunkaya. Qareeb 800 eeswi wale dakshin Asiai the, aur kuch 1800 ke aaspaas, Yunan ke ilaaqe se milte-julte.",
      0.25
     ]
    ]
@@ -99,13 +100,13 @@
    "end": 0.4,
    "scene": {
     "kind": "files",
-    "label": "Theory",
-    "big": "MAANSIK TANAAV?"
+    "label": "Sach?",
+    "big": "EK HADSA NAHI"
    },
    "ph": [
     [
-     "आज सबसे ज़्यादा माना जाता है, कि यह मानसिक तनाव से फैली बीमारी थी। सितंबर में नाच थम गया।",
-     "Aaj sabse zyaada maana jaata hai, ki yeh maansik tanaav se faili bimaari thi. September me naach tham gaya.",
+     "यानी अलग-अलग समय के लोग। मौत की असली वजह, आज भी पूरी तरह तय नहीं।",
+     "Yaani alag-alag samay ke log. Maut ki asli wajah, aaj bhi poori tarah tay nahi.",
      0.25
     ]
    ]
@@ -119,14 +120,14 @@
    "end": 0.5,
    "scene": {
     "kind": "narr",
-    "q": "KYUN NAACHE?",
+    "q": "ROOPKUND KA RAAZ?",
     "stamp": "?",
     "sub": "Aapka jawab?"
    },
    "ph": [
     [
-     "आपको क्या लगता है, वे सब क्यों नाचे? बताइए।",
-     "Aapko kya lagta hai, ve sab kyun naache? Bataiye.",
+     "आपको क्या लगता है, वे सब वहाँ क्यों पहुँचे थे? बताइए।",
+     "Aapko kya lagta hai, ve sab wahan kyun pahunche the? Bataiye.",
      0.2,
      "ask"
     ]

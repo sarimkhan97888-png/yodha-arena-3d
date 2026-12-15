@@ -1,9 +1,9 @@
 {
- "title": "Kuldhara",
- "tag": "KULDHARA",
- "year": "",
+ "title": "Tamam Shud Case",
+ "tag": "SOMERTON MAN",
+ "year": "1948",
  "sources": [
-  "Wikipedia: Kuldhara"
+  "Wikipedia: Taman Shud Case"
  ],
  "lines": [
   {
@@ -14,15 +14,15 @@
    "echo": 0,
    "end": 0.3,
    "scene": {
-    "kind": "village",
-    "label": "Kuldhara",
-    "sub": "Jaisalmer",
-    "stage": "day"
+    "kind": "beach",
+    "label": "1 Dec 1948",
+    "sub": "Adelaide",
+    "stage": "man"
    },
    "ph": [
     [
-     "जैसलमेर के पास, एक पूरा गाँव ख़ाली पड़ा है। क्यों?",
-     "Jaisalmer ke paas, ek poora gaon khaali pada hai. Kyun?",
+     "एक आदमी समुद्र किनारे मरा मिला, और उसके कपड़ों के सारे लेबल कटे हुए थे।",
+     "Ek aadmi samundar kinare mara mila, aur uske kapdon ke saare label kate hue the.",
      0.25,
      "flash"
     ]
@@ -36,15 +36,15 @@
    "echo": 1,
    "end": 0.3,
    "scene": {
-    "kind": "village",
-    "label": "Itihaas",
-    "sub": "13vi sadi",
-    "stage": "day"
+    "kind": "beach",
+    "label": "Jeb me",
+    "sub": "Koi pehchaan nahi",
+    "stage": "man"
    },
    "ph": [
     [
-     "तेरहवीं सदी तक यहाँ पालीवाल ब्राह्मण बस चुके थे। आबादी कभी डेढ़ हज़ार से ज़्यादा थी, और अठारह सौ नब्बे में सिर्फ़ सैंतीस।",
-     "Terahvi sadi tak yahan Paliwal Brahmin bus chuke the. Aabaadi kabhi dedh hazaar se zyaada thi, aur 1890 me sirf saintees.",
+     "न पहचान-पत्र, न बटुआ, न टोपी। जेब में बस एक रेल टिकट, एक बस टिकट, और एक कंघी।",
+     "Na pehchaan-patra, na batua, na topi. Jeb me bas ek rail ticket, ek bus ticket, aur ek kanghi.",
      0.25
     ]
    ]
@@ -57,15 +57,14 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "village",
-    "label": "Kahani",
-    "sub": "Shraap",
-    "stage": "night"
+    "kind": "files",
+    "label": "Chhupi jeb",
+    "big": "TAMAM SHUD"
    },
    "ph": [
     [
-     "कहानी कहती है, मंत्री सालिम सिंह की बुरी नज़र पड़ी, और सब रातों-रात गाँव छोड़ गए, श्राप देकर।",
-     "Kahani kehti hai, mantri Salim Singh ki buri nazar padi, aur sab raaton-raat gaon chhod gaye, shraap dekar.",
+     "क़रीब छह महीने बाद, पतलून की छिपी जेब में, काग़ज़ का एक टुकड़ा मिला। वह रुबाइयात किताब के आख़िरी पन्ने से फटा था। उस पर लिखा था, तमाम शुद।",
+     "Qareeb chhe mahine baad, patloon ki chhupi jeb me, kaghaz ka ek tukda mila. Wo Rubaiyat kitaab ke aakhiri panne se phata tha. Us par likha tha, Tamam Shud.",
      0.25,
      "thud"
     ]
@@ -80,13 +79,13 @@
    "end": 0.35,
    "scene": {
     "kind": "files",
-    "label": "Sach?",
-    "big": "EK LOKKATHA"
+    "label": "Code",
+    "big": "ANSULJHA CODE"
    },
    "ph": [
     [
-     "पर यह लोककथा है, इसका पक्का सबूत नहीं।",
-     "Par yeh lokkatha hai, iska pakka saboot nahi.",
+     "उसी किताब के पीछे, पाँच पंक्तियों में अक्षर, और एक फ़ोन नंबर मिला। वे अक्षर आज तक कोई नहीं पढ़ सका।",
+     "Usi kitaab ke peeche, paanch panktiyon me akshar, aur ek phone number mila. Ve akshar aaj tak koi nahi padh saka.",
      0.25
     ]
    ]
@@ -100,13 +99,13 @@
    "end": 0.4,
    "scene": {
     "kind": "files",
-    "label": "Jaankaar",
-    "big": "PAANI KI KAMI"
+    "label": "Maut",
+    "big": "ZEHAR? PAKKA NAHI"
    },
    "ph": [
     [
-     "जानकार कुओं के सूखने की बात करते हैं। अठारह सौ पंद्रह तक ज़्यादातर कुएँ सूख चुके थे। भूकंप का भी अनुमान है।",
-     "Jaankaar kuon ke sookhne ki baat karte hain. 1815 tak zyaadatar kuen sookh chuke the. Bhookamp ka bhi anumaan hai.",
+     "मौत की वजह आज भी तय नहीं। ज़हर का शक था, पर पुष्टि नहीं हुई। दो हज़ार बाईस में एक नाम का दावा हुआ, पर पुलिस ने उसे पक्का नहीं माना।",
+     "Maut ki wajah aaj bhi tay nahi. Zehar ka shak tha, par pushti nahi hui. 2022 me ek naam ka daava hua, par police ne use pakka nahi maana.",
      0.25
     ]
    ]
@@ -120,14 +119,14 @@
    "end": 0.5,
    "scene": {
     "kind": "narr",
-    "q": "SHRAAP YA PAANI?",
+    "q": "WO KAUN THA?",
     "stamp": "?",
     "sub": "Aapka jawab?"
    },
    "ph": [
     [
-     "आपको क्या लगता है, गाँव क्यों ख़ाली हुआ? बताइए।",
-     "Aapko kya lagta hai, gaon kyun khaali hua? Bataiye.",
+     "आपको क्या लगता है, वह आदमी कौन था? बताइए।",
+     "Aapko kya lagta hai, wo aadmi kaun tha? Bataiye.",
      0.2,
      "ask"
     ]

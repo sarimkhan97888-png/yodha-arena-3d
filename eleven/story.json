@@ -1,9 +1,9 @@
 {
- "title": "Roopkund Skeleton Lake",
- "tag": "ROOPKUND",
+ "title": "Voynich Manuscript",
+ "tag": "VOYNICH MANUSCRIPT",
  "year": "",
  "sources": [
-  "Wikipedia: Roopkund"
+  "Wikipedia: Voynich manuscript"
  ],
  "lines": [
   {
@@ -14,15 +14,15 @@
    "echo": 0,
    "end": 0.3,
    "scene": {
-    "kind": "lake",
-    "label": "Roopkund",
-    "sub": "Uttarakhand",
-    "stage": "skel"
+    "kind": "book",
+    "label": "Voynich",
+    "sub": "Ek kitaab",
+    "stage": "closed"
    },
    "ph": [
     [
-     "हिमालय की एक बर्फ़ीली झील में, तीन सौ से ज़्यादा इंसानी कंकाल मिले।",
-     "Himalaya ki ek barfeeli jheel me, teen sau se zyaada insaani kankaal mile.",
+     "एक किताब, जिसे आज तक कोई पढ़ नहीं सका।",
+     "Ek kitaab, jise aaj tak koi padh nahi saka.",
      0.25,
      "flash"
     ]
@@ -36,15 +36,15 @@
    "echo": 1,
    "end": 0.3,
    "scene": {
-    "kind": "lake",
-    "label": "1942",
-    "sub": "Van-rakshak",
-    "stage": "skel"
+    "kind": "book",
+    "label": "Andar",
+    "sub": "Ajeeb nishaan",
+    "stage": "open"
    },
    "ph": [
     [
-     "उन्नीस सौ बयालीस में एक वन-रक्षक ने इन्हें खोजा। अंग्रेज़ों को डर लगा, कि ये किसी जापानी फ़ौज के हैं।",
-     "1942 me ek van-rakshak ne inhe khoja. Angrezon ko dar laga, ki ye kisi Japani fauj ke hain.",
+     "पन्नों पर ऐसे पौधे बने हैं, जिन्हें कोई पहचान नहीं पाया। साथ में तारों के नक़्शे, और नहाती औरतें।",
+     "Pannon par aise paudhe bane hain, jinhe koi pehchaan nahi paya. Saath me taaron ke naqshe, aur nahaati aurtein.",
      0.25
     ]
    ]
@@ -57,15 +57,15 @@
    "echo": 0,
    "end": 0.35,
    "scene": {
-    "kind": "lake",
-    "label": "Kahani",
-    "sub": "Ole?",
-    "stage": "hail"
+    "kind": "book",
+    "label": "Umra",
+    "sub": "1404-1438",
+    "stage": "open"
    },
    "ph": [
     [
-     "सिर पर ऊपर से लगी चोटें मिलीं। कहानी बनी, कि तीर्थ पर निकला एक राजा और उसका क़ाफ़िला, ओलों में फँस गया।",
-     "Sir par upar se lagi choten milin. Kahani bani, ki teerth par nikla ek raja aur uska qaafila, olon me phans gaya.",
+     "कार्बन जाँच के मुताबिक़, यह चमड़ा चौदह सौ चार से चौदह सौ अड़तीस के बीच का है। क़रीब दो सौ चालीस पन्ने बचे हैं।",
+     "Carbon jaanch ke mutabik, yeh chamda 1404 se 1438 ke beech ka hai. Qareeb 240 panne bache hain.",
      0.25,
      "thud"
     ]
@@ -80,13 +80,13 @@
    "end": 0.35,
    "scene": {
     "kind": "files",
-    "label": "2019",
-    "big": "DNA ALAG ALAG"
+    "label": "Koshish",
+    "big": "KOI HAL NAHI"
    },
    "ph": [
     [
-     "पर दो हज़ार उन्नीस की जाँच ने चौंकाया। क़रीब आठ सौ ईसवी वाले दक्षिण एशियाई थे, और कुछ अठारह सौ के आसपास, यूनान के इलाक़े से मिलते-जुलते।",
-     "Par 2019 ki jaanch ne chaunkaya. Qareeb 800 eeswi wale dakshin Asiai the, aur kuch 1800 ke aaspaas, Yunan ke ilaaqe se milte-julte.",
+     "नामी कोड-ब्रेकर भी हार गए। आज तक कोई हल, पक्का साबित नहीं हुआ।",
+     "Naami code-breaker bhi haar gaye. Aaj tak koi hal, pakka saabit nahi hua.",
      0.25
     ]
    ]
@@ -100,13 +100,13 @@
    "end": 0.4,
    "scene": {
     "kind": "files",
-    "label": "Sach?",
-    "big": "EK HADSA NAHI"
+    "label": "Theory",
+    "big": "CODE YA DHOKHA?"
    },
    "ph": [
     [
-     "यानी अलग-अलग समय के लोग। मौत की असली वजह, आज भी पूरी तरह तय नहीं।",
-     "Yaani alag-alag samay ke log. Maut ki asli wajah, aaj bhi poori tarah tay nahi.",
+     "कोई कहता है कोड है, कोई बनाई हुई भाषा, और कोई कहता है, पूरा धोखा।",
+     "Koi kehta hai code hai, koi banaayi hui bhasha, aur koi kehta hai, poora dhokha.",
      0.25
     ]
    ]
@@ -120,14 +120,14 @@
    "end": 0.5,
    "scene": {
     "kind": "narr",
-    "q": "ROOPKUND KA RAAZ?",
+    "q": "KYA LIKHA HAI?",
     "stamp": "?",
     "sub": "Aapka jawab?"
    },
    "ph": [
     [
-     "आपको क्या लगता है, वे सब वहाँ क्यों पहुँचे थे? बताइए।",
-     "Aapko kya lagta hai, ve sab wahan kyun pahunche the? Bataiye.",
+     "आपको क्या लगता है, इसमें क्या लिखा है? बताइए।",
+     "Aapko kya lagta hai, isme kya likha hai? Bataiye.",
      0.2,
      "ask"
     ]

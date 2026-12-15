@@ -1,117 +1,97 @@
 {
- "title": "Lead Masks Case",
- "tag": "LEAD MASKS CASE",
- "year": "1966",
+ "title": "Dancing Plague 1518",
+ "tag": "DANCING PLAGUE",
+ "year": "1518",
  "sources": [
-  "Wikipedia: Lead Masks Case"
+  "Wikipedia: Dancing plague of 1518"
  ],
  "lines": [
   {
    "id": "l01",
-   "mood": "calm",
-   "speed": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.35,
-   "scene": {
-    "kind": "hill",
-    "label": "17 Aug 1966",
-    "sub": "Brazil",
-    "stage": "walk"
-   },
-   "ph": [
-    [
-     "ब्राज़ील, अगस्त उन्नीस सौ छियासठ। मैनुएल पेरेरा दा क्रूज़ और मिगेल जोसे वियाना, दो इलेक्ट्रॉनिक्स तकनीशियन, सत्रह अगस्त को आख़िरी बार ज़िंदा देखे गए।",
-     "Brazil, August 1966. Manoel Pereira da Cruz aur Miguel Jose Viana, do electronics technician, 17 August ko aakhiri baar zinda dekhe gaye.",
-     0.3
-    ]
-   ]
-  },
-  {
-   "id": "l02",
    "mood": "fear",
    "speed": 1,
    "gain": -2,
-   "echo": 1,
-   "end": 0.4,
+   "echo": 0,
+   "end": 0.3,
    "scene": {
-    "kind": "hill",
-    "label": "20 Aug 1966",
-    "sub": "Vintem Hill",
-    "stage": "found"
+    "kind": "dance",
+    "label": "14 July 1518",
+    "sub": "Strasbourg",
+    "n": 1
    },
    "ph": [
     [
-     "बीस अगस्त को, निटेरोई की विंतेम पहाड़ी पर, दोनों की लाशें मिलीं। दोनों औपचारिक सूट, बरसाती कोट, और आँखों पर सीसे के मास्क पहने थे।",
-     "20 August ko, Niteroi ki Vintem pahadi par, dono ki laashein milin. Dono aupcharik suit, barsaati coat, aur aankhon par seese ke mask pehne the.",
-     0.3,
+     "पंद्रह सौ अठारह। एक औरत सड़क पर नाचने लगी। बिना किसी संगीत के, और वह रुकी ही नहीं।",
+     "1518. Ek aurat sadak par naachne lagi. Bina kisi sangeet ke, aur wo ruki hi nahi.",
+     0.25,
      "flash"
     ]
    ]
   },
   {
-   "id": "l03",
+   "id": "l02",
    "mood": "tense",
    "speed": 1,
    "gain": -3,
-   "echo": 0,
-   "end": 0.35,
+   "echo": 1,
+   "end": 0.3,
    "scene": {
-    "kind": "files",
-    "label": "Saamaan",
-    "big": "EK NOTEBOOK"
+    "kind": "dance",
+    "label": "Agle din",
+    "sub": "30+ log",
+    "n": 7
    },
    "ph": [
     [
-     "पास में एक ख़ाली पानी की बोतल, और दो गीले तौलिए थे। और एक नोटबुक मिली।",
-     "Paas me ek khaali paani ki bottle, aur do geele tauliye the. Aur ek notebook mili.",
-     0.3
+     "कुछ ही दिनों में तीस से ज़्यादा लोग नाच रहे थे। अगस्त तक, पचास से चार सौ के बीच।",
+     "Kuch hi dinon me tees se zyaada log naach rahe the. August tak, pachaas se chaar sau ke beech.",
+     0.25
     ]
    ]
   },
   {
-   "id": "l04",
+   "id": "l03",
    "mood": "shock",
    "speed": 1,
-   "gain": -3,
-   "echo": 1,
-   "end": 0.4,
+   "gain": -2,
+   "echo": 0,
+   "end": 0.35,
    "scene": {
     "kind": "files",
-    "label": "Note",
-    "big": "KAPSOOL AUR SANKET"
+    "label": "Ilaaj",
+    "big": "ULTA ASAR"
    },
    "ph": [
     [
-     "उसमें लिखा था, साढ़े चार बजे तय जगह पहुँचना। साढ़े छह बजे कैप्सूल निगलना। असर के बाद धातुओं को बचाना, संकेत का इंतज़ार, और मास्क।",
-     "Usme likha tha, saade chaar baje tay jagah pahunchna. Saade chhe baje capsule nigalna. Asar ke baad dhaatuon ko bachana, sanket ka intezaar, aur mask.",
-     0.3,
+     "डॉक्टरों ने कहा, नाचकर ही ठीक होंगे। परिषद ने संगीतकार बुलाए, पर इससे बात बिगड़ी, तो संगीत पर रोक लगा दी।",
+     "Doctoron ne kaha, naachkar hi theek honge. Parishad ne sangeetkaar bulaaye, par isse baat bigdi, to sangeet par rok laga di.",
+     0.25,
      "thud"
     ]
    ]
   },
   {
-   "id": "l05",
+   "id": "l04",
    "mood": "tense",
    "speed": 1,
    "gain": -3,
-   "echo": 0,
+   "echo": 1,
    "end": 0.35,
    "scene": {
     "kind": "files",
-    "label": "Postmortem",
-    "big": "MAUT KA KAARAN?"
+    "label": "Maut?",
+    "big": "MAUT KE SABOOT?"
    },
    "ph": [
     [
-     "शरीर पर कोई चोट नहीं थी, और संघर्ष का कोई निशान नहीं। अंग इतने ख़राब हो चुके थे, कि ज़हर की जाँच भरोसेमंद नहीं हो सकी। मौत का कारण कभी तय नहीं हुआ।",
-     "Sharir par koi chot nahi thi, aur sangharsh ka koi nishaan nahi. Ang itne kharab ho chuke the, ki zahar ki jaanch bharosemand nahi ho saki. Maut ka kaaran kabhi tay nahi hua.",
-     0.3
+     "कई लोग थकान से गिर पड़े। पर शहर के उस समय के रिकॉर्ड में, मौतों का कोई ज़िक्र नहीं मिलता।",
+     "Kai log thakaan se gir pade. Par shehar ke us samay ke record me, mauton ka koi zikr nahi milta.",
+     0.25
     ]
    ]
   },
   {
-   "id": "l06",
+   "id": "l05",
    "mood": "reflect",
    "speed": 1,
    "gain": -3,
@@ -119,19 +99,19 @@
    "end": 0.4,
    "scene": {
     "kind": "files",
-    "label": "Anumaan",
-    "big": "KAI THEORY"
+    "label": "Theory",
+    "big": "MAANSIK TANAAV?"
    },
    "ph": [
     [
-     "सबसे ज़्यादा मानी गई बात यह है, कि वे किसी वैज्ञानिक-आध्यात्मिक समूह से जुड़े थे, और दोनों ने एक साथ ज़्यादा मात्रा में दवा ली। पर यह अब भी बस एक अनुमान है। उड़नतश्तरी वाली कहानियाँ भी चलीं।",
-     "Sabse zyaada maani gayi baat yeh hai, ki ve kisi vaigyanik-aadhyatmik samuh se jude the, aur dono ne ek saath zyaada maatra me dawa li. Par yeh ab bhi bas ek anumaan hai. Udantashtari wali kahaniyan bhi chalin.",
-     0.3
+     "आज सबसे ज़्यादा माना जाता है, कि यह मानसिक तनाव से फैली बीमारी थी। सितंबर में नाच थम गया।",
+     "Aaj sabse zyaada maana jaata hai, ki yeh maansik tanaav se faili bimaari thi. September me naach tham gaya.",
+     0.25
     ]
    ]
   },
   {
-   "id": "l07",
+   "id": "l06",
    "mood": "calm",
    "speed": 1,
    "gain": -3,
@@ -139,14 +119,14 @@
    "end": 0.5,
    "scene": {
     "kind": "narr",
-    "q": "SEESE KE MASK?",
+    "q": "KYUN NAACHE?",
     "stamp": "?",
     "sub": "Aapka jawab?"
    },
    "ph": [
     [
-     "आपको क्या लगता है, उन दोनों के साथ क्या हुआ था? बताइए।",
-     "Aapko kya lagta hai, un dono ke saath kya hua tha? Bataiye.",
+     "आपको क्या लगता है, वे सब क्यों नाचे? बताइए।",
+     "Aapko kya lagta hai, ve sab kyun naache? Bataiye.",
      0.2,
      "ask"
     ]

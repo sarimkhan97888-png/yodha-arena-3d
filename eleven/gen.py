@@ -2,7 +2,7 @@ import json, os, sys, urllib.request, urllib.error, pathlib
 VOICE = os.environ.get("EL_VOICE", "pNInz6obpgDQGcFmaJgB")  # premade "Adam"
 keys = [os.environ.get(f"ELEVENLABS_API_KEY_{i}") for i in (1, 2, 3)]
 keys = [k for k in keys if k]
-S = json.load(open("eleven/story.json"))
+S = json.load(open("eleven/story.json")); V3 = S.get("model") == "eleven_v3"
 ST = {"fear": (.35, .45), "tense": (.40, .40), "shock": (.30, .55), "climax": (.25, .65),
       "calm": (.55, .25), "reflect": (.50, .35), "love": (.50, .35)}
 out = pathlib.Path("eleven/out"); out.mkdir(exist_ok=True)
@@ -10,10 +10,14 @@ flat = [(l["id"], i, p[0], l["mood"]) for l in S["lines"] for i, p in enumerate(
 start = sum(ord(c) for c in S["title"]) % len(keys)
 def call(key, text, mood, prev, nxt):
     stab, sty = ST.get(mood, (.45, .35))
-    body = {"text": text, "model_id": "eleven_multilingual_v2",
+    if V3:
+        body = {"text": text, "model_id": "eleven_v3", "voice_settings": {"stability": 0.0 if mood in ("fear","tense","shock","climax") else 0.5, "similarity_boost": .8, "style": sty, "use_speaker_boost": True}}
+        if False: pass
+    else:
+      body = {"text": text, "model_id": "eleven_multilingual_v2",
             "voice_settings": {"stability": stab, "similarity_boost": .8, "style": sty, "use_speaker_boost": True, "speed": float(os.environ.get("EL_SPEED", "1.12"))}}
-    if prev: body["previous_text"] = prev
-    if nxt: body["next_text"] = nxt
+    if prev and not V3: body["previous_text"] = prev
+    if nxt and not V3: body["next_text"] = nxt
     r = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}?output_format=mp3_44100_128",
         data=json.dumps(body).encode(), headers={"xi-api-key": key, "Content-Type": "application/json"})
     return urllib.request.urlopen(r, timeout=90).read()

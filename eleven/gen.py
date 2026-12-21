@@ -1,5 +1,5 @@
 import json, os, sys, urllib.request, urllib.error, pathlib
-VOICE = os.environ.get("EL_VOICE", "pNInz6obpgDQGcFmaJgB")  # premade "Adam"
+VOICE = os.environ.get("EL_VOICE", "Wmxl7mqHNeV7a6AwjW4M")  # premade "Adam"
 keys = [os.environ.get(f"ELEVENLABS_API_KEY_{i}") for i in (1, 2, 3)]
 keys = [k for k in keys if k]
 S = json.load(open("eleven/story.json")); V3 = S.get("model") == "eleven_v3"
@@ -11,7 +11,7 @@ start = sum(ord(c) for c in S["title"]) % len(keys)
 def call(key, text, mood, prev, nxt):
     stab, sty = ST.get(mood, (.45, .35))
     if V3:
-        body = {"text": text, "model_id": "eleven_v3", "voice_settings": {"stability": 0.0 if mood in ("fear","tense","shock","climax") else 0.5, "similarity_boost": .8, "style": sty, "use_speaker_boost": True}}
+        body = {"text": text, "model_id": "eleven_v3", "voice_settings": {"stability": 0.5, "similarity_boost": .85, "style": 0.15, "use_speaker_boost": True}}
         if False: pass
     else:
       body = {"text": text, "model_id": "eleven_multilingual_v2",

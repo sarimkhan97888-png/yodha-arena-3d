@@ -1,6 +1,6 @@
 import json, os, sys, urllib.request, urllib.error, pathlib
-VOICE = os.environ.get("EL_VOICE", "Wmxl7mqHNeV7a6AwjW4M")  # premade "Adam"
-keys = [os.environ.get(f"ELEVENLABS_API_KEY_{i}") for i in (1, 2, 3)]
+VOICE = os.environ.get("EL_VOICE", "Wmxl7mqHNeV7a6AwjW4M")  # designed voice "Sarim"
+keys = [os.environ.get(f"ELEVENLABS_API_KEY_{i}") for i in range(1, 9)]
 keys = [k for k in keys if k]
 S = json.load(open("eleven/story.json")); V3 = S.get("model") == "eleven_v3"
 ST = {"fear": (.35, .45), "tense": (.40, .40), "shock": (.30, .55), "climax": (.25, .65),

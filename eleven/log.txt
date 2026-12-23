@@ -1,6 +1,0 @@
-key 4 design HTTP 403 b'{"detail":{"type":"authorization_error","code":"feature_not_available","message":"Creating a voice through the API is only available on a paid plan.","status":"feature_unavailable","request_id":"18483'
-key 5 design HTTP 403 b'{"detail":{"type":"authorization_error","code":"feature_not_available","message":"Creating a voice through the API is only available on a paid plan.","status":"feature_unavailable","request_id":"b19a9'
-key 6 design HTTP 403 b'{"detail":{"type":"authorization_error","code":"feature_not_available","message":"Creating a voice through the API is only available on a paid plan.","status":"feature_unavailable","request_id":"6b7cd'
-key 7 design HTTP 403 b'{"detail":{"type":"authorization_error","code":"feature_not_available","message":"Creating a voice through the API is only available on a paid plan.","status":"feature_unavailable","request_id":"9110d'
-key 8 design HTTP 403 b'{"detail":{"type":"authorization_error","code":"feature_not_available","message":"Creating a voice through the API is only available on a paid plan.","status":"feature_unavailable","request_id":"491d9'
-no voice could be created

@@ -1,0 +1,7 @@
+l01 0 ok
+l02 0 ok
+unused key # 1 used 0 of 10000
+unused key # 2 used 0 of 10000
+unused key # 3 used 0 of 10000
+unused key # 4 used 0 of 10000
+unused key # 5 used 0 of 10000

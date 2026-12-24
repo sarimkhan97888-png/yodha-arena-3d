@@ -1,1 +1,184 @@
-{"title": "Amelia Earhart 2", "tag": "AMELIA 1937", "year": "", "model": "eleven_v3", "sources": ["Wikipedia: Amelia Earhart", "Purdue expedition news, Oct 2026"], "banner": "PART 2", "noOpen": true, "noEnd": true, "deva": true, "lines": [{"id": "l01", "mood": "shock", "speed": 1.06, "pitch": 1, "gain": -3, "echo": 0, "end": 0.55, "scene": {"kind": "bh", "st": "ae", "mode": "p2hook"}, "ph": [["शायद वो प्लेन नहीं था!", "शायद वो प्लेन नहीं था!", 0.15]]}, {"id": "l02", "mood": "tense", "speed": 1.06, "pitch": 1, "gain": -3, "echo": 0, "end": 0.55, "scene": {"kind": "bh", "st": "ae", "mode": "p2trees"}, "ph": [["अक्टूबर दो हज़ार छब्बीस में टीम उस टापू पर पहुँची। और पानी में जो दिखा था, वो शायद गिरे हुए पेड़ हैं!", "शायद वो पेड़ हैं!", 0.15]]}]}
+{
+ "title": "Molasses Flood",
+ "tag": "BOSTON 1919",
+ "year": "",
+ "model": "eleven_v3",
+ "sources": [
+  "Wikipedia: Great Molasses Flood",
+  "boston.gov"
+ ],
+ "banner": "BOSTON 1919",
+ "noOpen": true,
+ "noEnd": true,
+ "deva": true,
+ "lines": [
+  {
+   "id": "l01",
+   "mood": "shock",
+   "speed": 1.08,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.3,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mfhook"
+   },
+   "ph": [
+    [
+     "मीठे शीरे से इक्कीस मौतें?",
+     "शीरे से 21 मौतें?",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "l02",
+   "mood": "tense",
+   "speed": 1.08,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.3,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mftown"
+   },
+   "ph": [
+    [
+     "उन्नीस सौ उन्नीस, अमेरिका का बोस्टन शहर। गली के बीच खड़ी थी एक बहुत बड़ी टंकी।",
+     "1919: बीच बस्ती में टंकी",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "mood": "tense",
+   "speed": 1.08,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.3,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mfleak"
+   },
+   "ph": [
+    [
+     "वो शुरू से ही टपक रही थी। पर कंपनी ने ध्यान नहीं दिया।",
+     "टंकी टपकती थी!",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "l04",
+   "mood": "shock",
+   "speed": 1.08,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.3,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mfburst"
+   },
+   "ph": [
+    [
+     "पंद्रह जनवरी की दोपहर। अचानक धमाका, और टंकी फट गई!",
+     "अचानक टंकी फट गई!",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "mood": "fear",
+   "speed": 1.08,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.3,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mfwave"
+   },
+   "ph": [
+    [
+     "शीरे की ऊँची लहर गली में दौड़ पड़ी। घर टूटे, और लोग उसमें चिपक कर फँस गए।",
+     "शीरे की लहर!",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "l06",
+   "mood": "fear",
+   "speed": 1.08,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.3,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mftoll"
+   },
+   "ph": [
+    [
+     "इक्कीस लोगों की जान गई, और क़रीब डेढ़ सौ घायल हुए।",
+     "21 मौत, क़रीब 150 घायल",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "l07",
+   "mood": "tense",
+   "speed": 1.08,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.3,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mfcourt"
+   },
+   "ph": [
+    [
+     "कंपनी ने कहा, किसी ने बम लगाया। पर जाँच में ग़लती कंपनी की ही निकली।",
+     "ग़लती कंपनी की निकली",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "l08",
+   "mood": "shock",
+   "speed": 1.08,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.3,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mfask"
+   },
+   "ph": [
+    [
+     "आप वहाँ होते, तो भाग पाते? कमेंट करो!",
+     "आप भाग पाते? कमेंट करो!",
+     0.1
+    ]
+   ]
+  }
+ ]
+}

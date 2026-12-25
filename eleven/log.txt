@@ -1,0 +1,19 @@
+l01 0 ok
+l02 0 ok
+l03 0 ok
+l04 0 ok
+l05 0 ok
+l06 0 ok
+l07 0 ok
+l08 0 ok
+l09 0 ok
+l10 0 ok
+l11 0 ok
+l12 0 ok
+l13 0 ok
+l14 0 ok
+unused key # 1 used 2224 of 10000
+unused key # 2 used 0 of 10000
+unused key # 3 used 0 of 10000
+unused key # 4 used 0 of 10000
+unused key # 5 used 0 of 10000

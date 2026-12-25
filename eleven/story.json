@@ -1,1 +1,310 @@
-{"title": "Molasses Flood", "tag": "BOSTON 1919", "year": "", "model": "eleven_v3", "sources": ["Wikipedia: Great Molasses Flood", "boston.gov"], "banner": "BOSTON 1919", "noOpen": true, "noEnd": true, "deva": true, "lines": [{"id": "l02", "mood": "tense", "speed": 1.08, "pitch": 1, "gain": -3, "echo": 0, "end": 0.3, "scene": {"kind": "bh", "st": "ae", "mode": "mftown"}, "ph": [["उन्नीस सौ उन्नीस, बोस्टन शहर। बस्ती के पास एक बहुत बड़ी टंकी थी।", "1919: बस्ती के पास टंकी", 0.1]]}, {"id": "l03", "mood": "tense", "speed": 1.08, "pitch": 1, "gain": -3, "echo": 0, "end": 0.3, "scene": {"kind": "bh", "st": "ae", "mode": "mfleak"}, "ph": [["वो टपकती थी, पर कंपनी ने ध्यान नहीं दिया।", "टंकी टपकती थी!", 0.1]]}, {"id": "l04", "mood": "shock", "speed": 1.08, "pitch": 1, "gain": -3, "echo": 0, "end": 0.3, "scene": {"kind": "bh", "st": "ae", "mode": "mfburst"}, "ph": [["पंद्रह जनवरी की दोपहर। अचानक ज़ोरदार आवाज़, और टंकी फट गई!", "अचानक टंकी फट गई!", 0.1]]}]}
+{
+ "title": "Molasses Flood",
+ "tag": "BOSTON 1919",
+ "year": "",
+ "model": "eleven_v3",
+ "sources": [
+  "Wikipedia: Great Molasses Flood",
+  "boston.gov"
+ ],
+ "banner": "BOSTON 1919",
+ "noOpen": true,
+ "noEnd": true,
+ "deva": true,
+ "lines": [
+  {
+   "id": "l01",
+   "mood": "shock",
+   "speed": 1.15,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.22,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mfhook"
+   },
+   "ph": [
+    [
+     "मीठे शीरे ने इक्कीस जानें कैसे लीं?",
+     "",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "l02",
+   "mood": "tense",
+   "speed": 1.15,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.22,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mftown"
+   },
+   "ph": [
+    [
+     "उन्नीस सौ उन्नीस, बोस्टन। घरों के बीच लोहे की बहुत बड़ी टंकी थी।",
+     "घरों के बीच बड़ी टंकी",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "mood": "tense",
+   "speed": 1.15,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.22,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mfwhat"
+   },
+   "ph": [
+    [
+     "उसमें था शीरा, यानी गन्ने का गाढ़ा, चिपचिपा घोल।",
+     "शीरा = गन्ने का गाढ़ा घोल",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "l04",
+   "mood": "tense",
+   "speed": 1.15,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.22,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mfwhy"
+   },
+   "ph": [
+    [
+     "कंपनी उससे अल्कोहल बनाती, जो जंग के बारूद में लगता।",
+     "अल्कोहल → जंग का बारूद",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "mood": "tense",
+   "speed": 1.15,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.22,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mfbuild"
+   },
+   "ph": [
+    [
+     "टंकी जल्दी में बनी। दीवार पतली थी, और ठीक से जाँच नहीं हुई।",
+     "पतली दीवार, अधूरी जाँच",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "l06",
+   "mood": "tense",
+   "speed": 1.15,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.22,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mfleak"
+   },
+   "ph": [
+    [
+     "जोड़ों से शीरा टपकने लगा। लोगों ने शिकायत की।",
+     "जोड़ों से शीरा टपका",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "l07",
+   "mood": "tense",
+   "speed": 1.15,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.22,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mfpaint"
+   },
+   "ph": [
+    [
+     "कंपनी ने मरम्मत के बजाय टंकी पर भूरा रंग पोत दिया।",
+     "मरम्मत नहीं, भूरा रंग!",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "l08",
+   "mood": "tense",
+   "speed": 1.15,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.22,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mffull"
+   },
+   "ph": [
+    [
+     "पंद्रह जनवरी को अंदर क़रीब तेईस लाख गैलन शीरा था।",
+     "15 जनवरी: टंकी भरी हुई",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "l09",
+   "mood": "shock",
+   "speed": 1.15,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.22,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mfburst"
+   },
+   "ph": [
+    [
+     "दीवार वज़न नहीं झेल पाई, और टंकी फट गई!",
+     "टंकी फट गई!",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "l10",
+   "mood": "fear",
+   "speed": 1.15,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.22,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mfwave"
+   },
+   "ph": [
+    [
+     "ऊँची लहर गली में दौड़ी। घर टूट गए।",
+     "लहर! घर टूटे",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "l11",
+   "mood": "fear",
+   "speed": 1.15,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.22,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mfstuck"
+   },
+   "ph": [
+    [
+     "शीरा इतना गाढ़ा था कि फँसे लोग निकल नहीं पाए।",
+     "गाढ़े शीरे में फँस गए",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "l12",
+   "mood": "fear",
+   "speed": 1.15,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.22,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mftoll"
+   },
+   "ph": [
+    [
+     "इक्कीस की जान गई, क़रीब डेढ़ सौ घायल हुए।",
+     "21 लोगों की जान गई",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "l13",
+   "mood": "tense",
+   "speed": 1.15,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.22,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mfcourt"
+   },
+   "ph": [
+    [
+     "कंपनी बोली, किसी ने बम लगाया। पर अदालती जाँच में ग़लती उसी की निकली।",
+     "ग़लती कंपनी की निकली",
+     0.1
+    ]
+   ]
+  },
+  {
+   "id": "l14",
+   "mood": "shock",
+   "speed": 1.15,
+   "pitch": 1,
+   "gain": -3,
+   "echo": 0,
+   "end": 0.22,
+   "scene": {
+    "kind": "bh",
+    "st": "ae",
+    "mode": "mfask"
+   },
+   "ph": [
+    [
+     "आप होते, तो भाग पाते? कमेंट करो!",
+     "आप भाग पाते? कमेंट करो!",
+     0.1
+    ]
+   ]
+  }
+ ]
+}

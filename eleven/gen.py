@@ -8,7 +8,8 @@ out = pathlib.Path("eleven/out"); out.mkdir(exist_ok=True)
 flat = [(l["id"], i, p[0], l["mood"]) for l in S["lines"] for i, p in enumerate(l["ph"])]
 VOICE = os.environ.get("EL_VOICE", "nPczCjzI2devNBz1zQrb")  # premade "Brian", works on free plan API
 start = 0
-def call(key, text, mood, prev, nxt):
+VOICES = {l["id"]: l.get("voice") or VOICE for l in S["lines"]}
+def call(key, text, mood, prev, nxt, voice=VOICE):
     stab, sty = ST.get(mood, (.45, .35))
     if V3:
         body = {"text": text, "model_id": "eleven_v3", "voice_settings": {"stability": 0.5, "similarity_boost": .85, "style": 0.15, "use_speaker_boost": True}}
@@ -18,7 +19,7 @@ def call(key, text, mood, prev, nxt):
             "voice_settings": {"stability": stab, "similarity_boost": .8, "style": sty, "use_speaker_boost": True, "speed": float(os.environ.get("EL_SPEED", "1.12"))}}
     if prev and not V3: body["previous_text"] = prev
     if nxt and not V3: body["next_text"] = nxt
-    r = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}?output_format=mp3_44100_128",
+    r = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=mp3_44100_128",
         data=json.dumps(body).encode(), headers={"xi-api-key": key, "Content-Type": "application/json"})
     return urllib.request.urlopen(r, timeout=90).read()
 ok = True
@@ -28,7 +29,7 @@ for n, (lid, i, text, mood) in enumerate(flat):
     for off in range(len(keys)):
         k = keys[(start + off) % len(keys)]
         try:
-            (out / f"{lid}_{i}.mp3").write_bytes(call(k, text, mood, prev, nxt)); done = True; break
+            (out / f"{lid}_{i}.mp3").write_bytes(call(k, text, mood, prev, nxt, VOICES[lid])); done = True; break
         except urllib.error.HTTPError as e:
             print(lid, i, "unused key #", off, "HTTP", e.code, e.read()[:120]); continue
         except Exception as e:

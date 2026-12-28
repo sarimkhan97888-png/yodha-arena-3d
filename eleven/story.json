@@ -1,314 +1,289 @@
 {
- "title": "Lake Nyos",
- "tag": "LAKE NYOS 1986",
- "year": "",
  "model": "eleven_v3",
- "sources": [
-  "USGS Open-File Report 87-97",
-  "Wikipedia: Lake Nyos disaster"
- ],
- "banner": "LAKE NYOS 1986",
- "noOpen": true,
- "noEnd": true,
- "deva": true,
  "lines": [
   {
-   "id": "l01",
-   "mood": "shock",
-   "speed": 1.18,
-   "pitch": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.2,
-   "scene": {
-    "kind": "ny",
-    "mode": "hook"
-   },
+   "id": "s1a",
+   "who": "bunty",
+   "voice": "TX3LPaxmHKxFdv7VOQHJ",
+   "mood": "calm",
    "ph": [
     [
-     "रात को पूरा गाँव सोया, सुबह उठे सिर्फ़ कुछ लोग!",
-     "पूरा गाँव सोया, उठे सिर्फ़ कुछ!",
-     0.08
+     "[confused] चाचा! ये चीनी है या नमक?",
+     "",
+     0
     ]
    ]
   },
   {
-   "id": "l02",
-   "mood": "tense",
-   "speed": 1.18,
-   "pitch": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.2,
-   "scene": {
-    "kind": "ny",
-    "mode": "place"
-   },
+   "id": "s1b",
+   "who": "chacha",
+   "voice": "JBFqnCBsd6RMkjVDRZzb",
+   "mood": "calm",
    "ph": [
     [
-     "जगह: अफ़्रीका, कैमरून। साल उन्नीस सौ छियासी।",
-     "कैमरून, अफ़्रीका · 1986",
-     0.08
+     "[cheerfully] अरे बेटा, चीनी ही तो है!",
+     "",
+     0
     ]
    ]
   },
   {
-   "id": "l03",
-   "mood": "tense",
-   "speed": 1.18,
-   "pitch": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.2,
-   "scene": {
-    "kind": "ny",
-    "mode": "lake"
-   },
+   "id": "s1c",
+   "who": "bunty",
+   "voice": "TX3LPaxmHKxFdv7VOQHJ",
+   "mood": "calm",
    "ph": [
     [
-     "पहाड़ों में, पुराने ज्वालामुखी के गड्ढे में थी न्योस झील, दो सौ मीटर से गहरी।",
-     "न्योस झील · 200 मीटर+ गहरी",
-     0.08
+     "[exasperated] तो फिर मेरी चाय में समुंदर कैसे आ गया?!",
+     "",
+     0
     ]
    ]
   },
   {
-   "id": "l04",
-   "mood": "tense",
-   "speed": 1.18,
-   "pitch": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.2,
-   "scene": {
-    "kind": "ny",
-    "mode": "market"
-   },
+   "id": "s1d",
+   "who": "chacha",
+   "voice": "JBFqnCBsd6RMkjVDRZzb",
+   "mood": "calm",
    "ph": [
     [
-     "नीचे घाटी में गाँव था, लोअर न्योस। उस दिन बाज़ार था, लोग थककर सो गए।",
-     "गाँव: लोअर न्योस",
-     0.08
+     "[shocked] अरे बाप रे!",
+     "",
+     0
     ]
    ]
   },
   {
-   "id": "l05",
-   "mood": "fear",
-   "speed": 1.18,
-   "pitch": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.2,
-   "scene": {
-    "kind": "ny",
-    "mode": "boom"
-   },
+   "id": "s2a",
+   "who": "chacha",
+   "voice": "JBFqnCBsd6RMkjVDRZzb",
+   "mood": "calm",
    "ph": [
     [
-     "इक्कीस अगस्त, रात साढ़े नौ बजे, झील से धमाके जैसी आवाज़ आई।",
-     "21 अगस्त · रात 9:30",
-     0.08
+     "[flustered] हाँ बेटा, चीनी भी दे दी... नमक भी दे दिया!",
+     "",
+     0
     ]
    ]
   },
   {
-   "id": "l06",
-   "mood": "fear",
-   "speed": 1.18,
-   "pitch": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.2,
-   "scene": {
-    "kind": "ny",
-    "mode": "cloud"
-   },
+   "id": "s2b",
+   "who": "cust",
+   "voice": "N2lVS1w4EtoT3dr4eOWO",
+   "mood": "calm",
    "ph": [
     [
-     "पानी से गैस का विशाल बादल फूट पड़ा।",
-     "गैस का बादल",
-     0.08
+     "[annoyed] चाचा, मैंने तो चायपत्ती मांगी थी!",
+     "",
+     0
     ]
    ]
   },
   {
-   "id": "l07",
-   "mood": "fear",
-   "speed": 1.18,
-   "pitch": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.2,
-   "scene": {
-    "kind": "ny",
-    "mode": "flow"
-   },
+   "id": "s2c",
+   "who": "chacha",
+   "voice": "JBFqnCBsd6RMkjVDRZzb",
+   "mood": "calm",
    "ph": [
     [
-     "गैस हवा से भारी थी, इसलिए घाटी में नीचे बहने लगी।",
-     "हवा से भारी गैस",
-     0.08
+     "[sighs] आज तो मेरी दुकान नहीं... मेरी याददाश्त की परीक्षा चल रही है!",
+     "",
+     0
     ]
    ]
   },
   {
-   "id": "l08",
-   "mood": "fear",
-   "speed": 1.18,
-   "pitch": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.2,
-   "scene": {
-    "kind": "ny",
-    "mode": "home"
-   },
+   "id": "s3a",
+   "who": "bunty",
+   "voice": "TX3LPaxmHKxFdv7VOQHJ",
+   "mood": "calm",
    "ph": [
     [
-     "घरों में भरी, ऑक्सीजन हटा दी, और सोते लोग साँस नहीं ले पाए।",
-     "साँस रुक गई",
-     0.08
+     "[playfully] चाचा, एक काम करो... मुझे सामान मत दो, पहले बता दो मैं क्या लेने आया था!",
+     "",
+     0
     ]
    ]
   },
   {
-   "id": "l09",
-   "mood": "tense",
-   "speed": 1.18,
-   "pitch": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.2,
-   "scene": {
-    "kind": "ny",
-    "mode": "wake"
-   },
+   "id": "s3b",
+   "who": "chacha",
+   "voice": "JBFqnCBsd6RMkjVDRZzb",
+   "mood": "calm",
    "ph": [
     [
-     "सुबह कुछ लोगों को होश आया। चारों तरफ़ सन्नाटा था।",
-     "सुबह: सन्नाटा",
-     0.08
+     "[confidently] तू नमक लेने आया था!",
+     "",
+     0
     ]
    ]
   },
   {
-   "id": "l10",
-   "mood": "shock",
-   "speed": 1.18,
-   "pitch": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.2,
-   "scene": {
-    "kind": "ny",
-    "mode": "toll"
-   },
+   "id": "s3c",
+   "who": "bunty",
+   "voice": "TX3LPaxmHKxFdv7VOQHJ",
+   "mood": "calm",
    "ph": [
     [
-     "सत्रह सौ से ज़्यादा लोग मर चुके थे, पर घर और पेड़ बिल्कुल सही!",
-     "1700+ मौतें",
-     0.08
+     "नहीं चाचा... मैं तो अपनी मम्मी के लिए चीनी लेने आया था!",
+     "",
+     0
     ]
    ]
   },
   {
-   "id": "l11",
-   "mood": "tense",
-   "speed": 1.18,
-   "pitch": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.2,
-   "scene": {
-    "kind": "ny",
-    "mode": "science"
-   },
+   "id": "s3d",
+   "who": "chacha",
+   "voice": "JBFqnCBsd6RMkjVDRZzb",
+   "mood": "calm",
    "ph": [
     [
-     "वैज्ञानिक पहुँचे। क़ातिल निकली कार्बन डाइऑक्साइड गैस।",
-     "क़ातिल: CO2",
-     0.08
+     "[tired] लगता है आज दुकान बंद करके घर चला जाऊँ!",
+     "",
+     0
     ]
    ]
   },
   {
-   "id": "l12",
-   "mood": "tense",
-   "speed": 1.18,
-   "pitch": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.2,
-   "scene": {
-    "kind": "ny",
-    "mode": "magma"
-   },
+   "id": "s4a",
+   "who": "hero",
+   "voice": "iP95p4xoKVk53GoZ742B",
+   "mood": "calm",
    "ph": [
     [
-     "धरती के अंदर के लावे से ये सालों से झील की तली में भर रही थी।",
-     "तली में जमा गैस",
-     0.08
+     "[cheerfully] क्या हुआ चाचा? आज दुकान में चीनी कम और कन्फ्यूज़न ज़्यादा बिक रहा है क्या?",
+     "",
+     0
     ]
    ]
   },
   {
-   "id": "l13",
-   "mood": "shock",
-   "speed": 1.18,
-   "pitch": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.2,
-   "scene": {
-    "kind": "ny",
-    "mode": "soda"
-   },
+   "id": "s4b",
+   "who": "chacha",
+   "voice": "JBFqnCBsd6RMkjVDRZzb",
+   "mood": "calm",
    "ph": [
     [
-     "जैसे बंद सोडे की बोतल। शायद चट्टान गिरी, और बोतल खुल गई!",
-     "अनुमान: चट्टान गिरी",
-     0.08
+     "[irritated] बेटा, मज़ाक मत कर... आज तो सबका सामान आपस में बदल गया!",
+     "",
+     0
     ]
    ]
   },
   {
-   "id": "l14",
-   "mood": "tense",
-   "speed": 1.18,
-   "pitch": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.2,
-   "scene": {
-    "kind": "ny",
-    "mode": "pipe"
-   },
+   "id": "s4c",
+   "who": "hero",
+   "voice": "iP95p4xoKVk53GoZ742B",
+   "mood": "calm",
    "ph": [
     [
-     "अब झील में पाइप लगे हैं, जो गैस धीरे-धीरे निकालते हैं।",
-     "अब लगे हैं पाइप",
-     0.08
+     "[warmly] चाचा, इतनी सारी चीज़ें अकेले याद रखोगे तो यही होगा!",
+     "",
+     0
     ]
    ]
   },
   {
-   "id": "l15",
-   "mood": "shock",
-   "speed": 1.18,
-   "pitch": 1,
-   "gain": -3,
-   "echo": 0,
-   "end": 0.2,
-   "scene": {
-    "kind": "ny",
-    "mode": "kivu"
-   },
+   "id": "s5a",
+   "who": "hero",
+   "voice": "iP95p4xoKVk53GoZ742B",
+   "mood": "calm",
    "ph": [
     [
-     "पर ऐसी एक बड़ी झील आज भी है: कीवू!",
-     "कीवू झील: अगला ख़तरा?",
-     0.08
+     "चाचा, मोहल्लामार्ट पर अपनी दुकान के ज़रूरी काम डिजिटल तरीके से मैनेज कर सकते हो। नए ऑर्डर, खाता-बुक, दुकान की टाइमिंग और सेल्स समरी जैसी चीज़ें एक जगह!",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "s5b",
+   "who": "chacha",
+   "voice": "JBFqnCBsd6RMkjVDRZzb",
+   "mood": "calm",
+   "ph": [
+    [
+     "[surprised] अच्छा! मतलब अब मुझे हर चीज़ इस कागज़ पर नहीं लिखनी पड़ेगी?",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "s5c",
+   "who": "hero",
+   "voice": "iP95p4xoKVk53GoZ742B",
+   "mood": "calm",
+   "ph": [
+    [
+     "कुछ काम आसान हो सकते हैं चाचा, बस सही तरीके से इस्तेमाल करना सीख लीजिए!",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "s6a",
+   "who": "chacha",
+   "voice": "JBFqnCBsd6RMkjVDRZzb",
+   "mood": "calm",
+   "ph": [
+    [
+     "[excited] अरे वाह! अब मेरी दुकान भी स्मार्ट बनेगी!",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "s6b",
+   "who": "bunty",
+   "voice": "TX3LPaxmHKxFdv7VOQHJ",
+   "mood": "calm",
+   "ph": [
+    [
+     "[playfully] चाचा, अब तो सही चीनी दे दो!",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "s6c",
+   "who": "bunty",
+   "voice": "TX3LPaxmHKxFdv7VOQHJ",
+   "mood": "calm",
+   "ph": [
+    [
+     "[suspicious] चाचा... इस बार तो सही है ना?",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "s6d",
+   "who": "chacha",
+   "voice": "JBFqnCBsd6RMkjVDRZzb",
+   "mood": "calm",
+   "ph": [
+    [
+     "[mischievously] अबे पहले चखकर देख ले!",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "s7a",
+   "who": "hero",
+   "voice": "iP95p4xoKVk53GoZ742B",
+   "mood": "calm",
+   "ph": [
+    [
+     "आप भी दुकानदार हैं? मोहल्लामार्ट के साथ अपनी दुकान को डिजिटल पहचान देने की शुरुआत कीजिए!",
+     "",
+     0
     ]
    ]
   }

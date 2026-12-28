@@ -2,286 +2,299 @@
  "model": "eleven_v3",
  "lines": [
   {
-   "id": "s1a",
-   "who": "bunty",
-   "voice": "TX3LPaxmHKxFdv7VOQHJ",
+   "id": "g1a",
+   "who": "friend",
+   "voice": "IKne3meq5aSn9XLyUdCD",
    "mood": "calm",
    "ph": [
     [
-     "[confused] चाचा! ये चीनी है या नमक?",
+     "[cheerfully] भाई! सोचा आज तेरे घर पर ही कुछ अच्छा खा लेते हैं!",
      "",
      0
     ]
    ]
   },
   {
-   "id": "s1b",
-   "who": "chacha",
-   "voice": "JBFqnCBsd6RMkjVDRZzb",
-   "mood": "calm",
-   "ph": [
-    [
-     "[cheerfully] अरे बेटा, चीनी ही तो है!",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "s1c",
-   "who": "bunty",
-   "voice": "TX3LPaxmHKxFdv7VOQHJ",
-   "mood": "calm",
-   "ph": [
-    [
-     "[exasperated] तो फिर मेरी चाय में समुंदर कैसे आ गया?!",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "s1d",
-   "who": "chacha",
-   "voice": "JBFqnCBsd6RMkjVDRZzb",
-   "mood": "calm",
-   "ph": [
-    [
-     "[shocked] अरे बाप रे!",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "s2a",
-   "who": "chacha",
-   "voice": "JBFqnCBsd6RMkjVDRZzb",
-   "mood": "calm",
-   "ph": [
-    [
-     "[flustered] हाँ बेटा, चीनी भी दे दी... नमक भी दे दिया!",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "s2b",
-   "who": "cust",
-   "voice": "N2lVS1w4EtoT3dr4eOWO",
-   "mood": "calm",
-   "ph": [
-    [
-     "[annoyed] चाचा, मैंने तो चायपत्ती मांगी थी!",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "s2c",
-   "who": "chacha",
-   "voice": "JBFqnCBsd6RMkjVDRZzb",
-   "mood": "calm",
-   "ph": [
-    [
-     "[sighs] आज तो मेरी दुकान नहीं... मेरी याददाश्त की परीक्षा चल रही है!",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "s3a",
-   "who": "bunty",
-   "voice": "TX3LPaxmHKxFdv7VOQHJ",
-   "mood": "calm",
-   "ph": [
-    [
-     "[playfully] चाचा, एक काम करो... मुझे सामान मत दो, पहले बता दो मैं क्या लेने आया था!",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "s3b",
-   "who": "chacha",
-   "voice": "JBFqnCBsd6RMkjVDRZzb",
-   "mood": "calm",
-   "ph": [
-    [
-     "[confidently] तू नमक लेने आया था!",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "s3c",
-   "who": "bunty",
-   "voice": "TX3LPaxmHKxFdv7VOQHJ",
-   "mood": "calm",
-   "ph": [
-    [
-     "नहीं चाचा... मैं तो अपनी मम्मी के लिए चीनी लेने आया था!",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "s3d",
-   "who": "chacha",
-   "voice": "JBFqnCBsd6RMkjVDRZzb",
-   "mood": "calm",
-   "ph": [
-    [
-     "[tired] लगता है आज दुकान बंद करके घर चला जाऊँ!",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "s4a",
+   "id": "g1b",
    "who": "hero",
    "voice": "iP95p4xoKVk53GoZ742B",
    "mood": "calm",
    "ph": [
     [
-     "[cheerfully] क्या हुआ चाचा? आज दुकान में चीनी कम और कन्फ्यूज़न ज़्यादा बिक रहा है क्या?",
+     "[excited] अरे वाह! आ जाओ भाई!",
      "",
      0
     ]
    ]
   },
   {
-   "id": "s4b",
-   "who": "chacha",
-   "voice": "JBFqnCBsd6RMkjVDRZzb",
+   "id": "g1c",
+   "who": "friend",
+   "voice": "IKne3meq5aSn9XLyUdCD",
    "mood": "calm",
    "ph": [
     [
-     "[irritated] बेटा, मज़ाक मत कर... आज तो सबका सामान आपस में बदल गया!",
+     "[casually] कुछ खाने को है?",
      "",
      0
     ]
    ]
   },
   {
-   "id": "s4c",
+   "id": "g1d",
    "who": "hero",
    "voice": "iP95p4xoKVk53GoZ742B",
    "mood": "calm",
    "ph": [
     [
-     "[warmly] चाचा, इतनी सारी चीज़ें अकेले याद रखोगे तो यही होगा!",
+     "[confidently] सब है भाई!",
      "",
      0
     ]
    ]
   },
   {
-   "id": "s5a",
+   "id": "g1e",
    "who": "hero",
    "voice": "iP95p4xoKVk53GoZ742B",
    "mood": "calm",
    "ph": [
     [
-     "चाचा, मोहल्लामार्ट पर अपनी दुकान के ज़रूरी काम डिजिटल तरीके से मैनेज कर सकते हो। नए ऑर्डर, खाता-बुक, दुकान की टाइमिंग और सेल्स समरी जैसी चीज़ें एक जगह!",
+     "[worried] अब इनको क्या खिलाऊँ?",
      "",
      0
     ]
    ]
   },
   {
-   "id": "s5b",
-   "who": "chacha",
-   "voice": "JBFqnCBsd6RMkjVDRZzb",
+   "id": "g2a",
+   "who": "friend",
+   "voice": "IKne3meq5aSn9XLyUdCD",
    "mood": "calm",
    "ph": [
     [
-     "[surprised] अच्छा! मतलब अब मुझे हर चीज़ इस कागज़ पर नहीं लिखनी पड़ेगी?",
+     "[whining] भाई, कुछ जल्दी बना... भूख लग रही है!",
      "",
      0
     ]
    ]
   },
   {
-   "id": "s5c",
+   "id": "g2b",
    "who": "hero",
    "voice": "iP95p4xoKVk53GoZ742B",
    "mood": "calm",
    "ph": [
     [
-     "कुछ काम आसान हो सकते हैं चाचा, बस सही तरीके से इस्तेमाल करना सीख लीजिए!",
+     "[frustrated] घर में तो चम्मच के अलावा कुछ बचा ही नहीं!",
      "",
      0
     ]
    ]
   },
   {
-   "id": "s6a",
-   "who": "chacha",
-   "voice": "JBFqnCBsd6RMkjVDRZzb",
+   "id": "g2c",
+   "who": "friend",
+   "voice": "IKne3meq5aSn9XLyUdCD",
    "mood": "calm",
    "ph": [
     [
-     "[excited] अरे वाह! अब मेरी दुकान भी स्मार्ट बनेगी!",
+     "[shouting playfully] भाई, चम्मच ही खिला दे!",
      "",
      0
     ]
    ]
   },
   {
-   "id": "s6b",
-   "who": "bunty",
-   "voice": "TX3LPaxmHKxFdv7VOQHJ",
-   "mood": "calm",
-   "ph": [
-    [
-     "[playfully] चाचा, अब तो सही चीनी दे दो!",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "s6c",
-   "who": "bunty",
-   "voice": "TX3LPaxmHKxFdv7VOQHJ",
-   "mood": "calm",
-   "ph": [
-    [
-     "[suspicious] चाचा... इस बार तो सही है ना?",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "s6d",
-   "who": "chacha",
-   "voice": "JBFqnCBsd6RMkjVDRZzb",
-   "mood": "calm",
-   "ph": [
-    [
-     "[mischievously] अबे पहले चखकर देख ले!",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "s7a",
+   "id": "g3a",
    "who": "hero",
    "voice": "iP95p4xoKVk53GoZ742B",
    "mood": "calm",
    "ph": [
     [
-     "आप भी दुकानदार हैं? मोहल्लामार्ट के साथ अपनी दुकान को डिजिटल पहचान देने की शुरुआत कीजिए!",
+     "[excited] रुक... अब बाहर भागने की ज़रूरत नहीं!",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "g3b",
+   "who": "hero",
+   "voice": "iP95p4xoKVk53GoZ742B",
+   "mood": "calm",
+   "ph": [
+    [
+     "[warmly] अपने आस-पास की दुकान से ही ऑनलाइन सामान मंगवा सकते हैं!",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "g3c",
+   "who": "friend",
+   "voice": "IKne3meq5aSn9XLyUdCD",
+   "mood": "calm",
+   "ph": [
+    [
+     "[impressed] मतलब अब दुकान जाने की छुट्टी?",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "g3d",
+   "who": "hero",
+   "voice": "iP95p4xoKVk53GoZ742B",
+   "mood": "calm",
+   "ph": [
+    [
+     "[laughs] भाई, पहले ऑर्डर तो कर ले!",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "g4a",
+   "who": "shop",
+   "voice": "JBFqnCBsd6RMkjVDRZzb",
+   "mood": "calm",
+   "ph": [
+    [
+     "[happily] अरे वाह! ऑर्डर आ गया!",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "g4b",
+   "who": "shop",
+   "voice": "JBFqnCBsd6RMkjVDRZzb",
+   "mood": "calm",
+   "ph": [
+    [
+     "[cheerfully] चलो भाई, सामान तैयार करते हैं!",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "g5a",
+   "who": "hero",
+   "voice": "iP95p4xoKVk53GoZ742B",
+   "mood": "calm",
+   "ph": [
+    [
+     "[happily] अरे वाह! समय पर सामान भी आ गया!",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "g5b",
+   "who": "friend",
+   "voice": "IKne3meq5aSn9XLyUdCD",
+   "mood": "calm",
+   "ph": [
+    [
+     "[teasing] भाई, अब खाना मिलेगा या ऐप ही देखते रहेंगे?",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "g5c",
+   "who": "hero",
+   "voice": "iP95p4xoKVk53GoZ742B",
+   "mood": "calm",
+   "ph": [
+    [
+     "[laughs] अब बनाते हैं जनाब!",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "g6a",
+   "who": "friend",
+   "voice": "IKne3meq5aSn9XLyUdCD",
+   "mood": "calm",
+   "ph": [
+    [
+     "[delighted] भाई, खाना तो बढ़िया बना है!",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "g6b",
+   "who": "friend",
+   "voice": "IKne3meq5aSn9XLyUdCD",
+   "mood": "calm",
+   "ph": [
+    [
+     "[curious] वैसे सामान कहाँ से आया?",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "g6c",
+   "who": "hero",
+   "voice": "iP95p4xoKVk53GoZ742B",
+   "mood": "calm",
+   "ph": [
+    [
+     "[proudly] अपने मोहल्ले की दुकान से!",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "g6d",
+   "who": "friend",
+   "voice": "IKne3meq5aSn9XLyUdCD",
+   "mood": "calm",
+   "ph": [
+    [
+     "[amused] मतलब पेट भी भर गया और बाहर भी नहीं जाना पड़ा!",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "g6e",
+   "who": "hero",
+   "voice": "iP95p4xoKVk53GoZ742B",
+   "mood": "calm",
+   "ph": [
+    [
+     "[playfully] समझदार को इशारा काफी है!",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "g7a",
+   "who": "hero",
+   "voice": "iP95p4xoKVk53GoZ742B",
+   "mood": "calm",
+   "ph": [
+    [
+     "[warmly] आप भी अपने आसपास की दुकान से ऑनलाइन सामान मंगाइए। मोहल्लामार्ट — हर लोकल दुकान, अब ऑनलाइन!",
      "",
      0
     ]

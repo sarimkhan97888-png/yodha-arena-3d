@@ -2,351 +2,299 @@
  "model": "eleven_v3",
  "lines": [
   {
-   "id": "k1a",
-   "who": "f1",
-   "voice": "IKne3meq5aSn9XLyUdCD",
+   "id": "m1a",
+   "who": "mom",
+   "voice": "EXAVITQu4vr4xnSDxMaL",
    "mood": "calm",
    "ph": [
     [
-     "[excited] भाई! आखिरी ओवर है... बस छह रन चाहिए!",
+     "[firmly, cheerful] आज खाना तुम बनाओगे!",
      "",
      0
     ]
    ]
   },
   {
-   "id": "k1b",
-   "who": "f2",
-   "voice": "bIHbv24MWmeRgasZH58o",
-   "mood": "calm",
-   "ph": [
-    [
-     "[urgently] चिप्स दे जल्दी! मैच हाथ से निकल रहा है!",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "k1c",
+   "id": "m1b",
    "who": "hero",
    "voice": "iP95p4xoKVk53GoZ742B",
    "mood": "calm",
    "ph": [
     [
-     "[dramatically sad] भाई... चिप्स तो शहीद हो चुके हैं!",
+     "[shocked] मैं?!",
      "",
      0
     ]
    ]
   },
   {
-   "id": "k2a",
-   "who": "f1",
-   "voice": "IKne3meq5aSn9XLyUdCD",
+   "id": "m1c",
+   "who": "mom",
+   "voice": "EXAVITQu4vr4xnSDxMaL",
    "mood": "calm",
    "ph": [
     [
-     "[frustrated] अरे यार! इतने बड़े मैच में बिना चिप्स के कैसे देखेंगे?",
+     "[warm but firm] हाँ बेटा, रोज़ बाहर का खाना खाते हो। आज अपनी कुकिंग दिखाओ!",
      "",
      0
     ]
    ]
   },
   {
-   "id": "k2b",
-   "who": "f2",
-   "voice": "bIHbv24MWmeRgasZH58o",
-   "mood": "calm",
-   "ph": [
-    [
-     "[sarcastic] तू मैच देखने आया है या दुकान खोलने?",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "k2c",
+   "id": "m1d",
    "who": "hero",
    "voice": "iP95p4xoKVk53GoZ742B",
    "mood": "calm",
    "ph": [
     [
-     "[quickly] एक मिनट... घर में कुछ और देखते हैं!",
+     "[nervously confident] बस इतनी सी बात? आज तो होटल जैसा खाना बनेगा!",
      "",
      0
     ]
    ]
   },
   {
-   "id": "k2d",
-   "who": "f1",
-   "voice": "IKne3meq5aSn9XLyUdCD",
+   "id": "m1e",
+   "who": "dad",
+   "voice": "pqHfZKP75CvOlQylNhV4",
    "mood": "calm",
    "ph": [
     [
-     "[disgusted, amused] ये बिस्कुट हैं या इतिहास के अवशेष?",
+     "[dry, sarcastic, calm] पहले गैस जलाना सीख ले, फिर होटल खोलना!",
      "",
      0
     ]
    ]
   },
   {
-   "id": "k3a",
+   "id": "m2a",
    "who": "hero",
    "voice": "iP95p4xoKVk53GoZ742B",
    "mood": "calm",
    "ph": [
     [
-     "[confidently] अरे भाई, परेशान क्यों हो रहे हो? अपने मोहल्ले की दुकान से ऑनलाइन मंगा लेते हैं!",
+     "[exasperated] अरे! खाना बनाऊँ या दुकान खोलने निकल जाऊँ?",
      "",
      0
     ]
    ]
   },
   {
-   "id": "k3b",
-   "who": "f2",
-   "voice": "bIHbv24MWmeRgasZH58o",
+   "id": "m2b",
+   "who": "mom",
+   "voice": "EXAVITQu4vr4xnSDxMaL",
    "mood": "calm",
    "ph": [
     [
-     "[curious] मतलब मैच भी देखेंगे और दुकान भी नहीं जाना पड़ेगा?",
+     "[teasing] बेटा, टमाटर काट रहा है या उसके साथ खेल रहा है?",
      "",
      0
     ]
    ]
   },
   {
-   "id": "k3c",
+   "id": "m3a",
    "who": "hero",
    "voice": "iP95p4xoKVk53GoZ742B",
    "mood": "calm",
    "ph": [
     [
-     "[excited] बिल्कुल! मोहल्लामार्ट खोल!",
+     "[calling out] मम्मी, सब्ज़ियाँ कहाँ हैं?",
      "",
      0
     ]
    ]
   },
   {
-   "id": "k3d",
-   "who": "f1",
-   "voice": "IKne3meq5aSn9XLyUdCD",
+   "id": "m3b",
+   "who": "mom",
+   "voice": "EXAVITQu4vr4xnSDxMaL",
    "mood": "calm",
    "ph": [
     [
-     "[impatient] जल्दी कर भाई! आखिरी ओवर चल रहा है!",
+     "[matter of fact] खत्म हो गईं। कल लानी थीं।",
      "",
      0
     ]
    ]
   },
   {
-   "id": "k3e",
+   "id": "m3c",
    "who": "hero",
    "voice": "iP95p4xoKVk53GoZ742B",
    "mood": "calm",
    "ph": [
     [
-     "[playfully] अरे सब्र कर... छक्का अभी नहीं लगा है!",
+     "[tired] अब इतनी दूर दुकान कौन जाएगा?",
      "",
      0
     ]
    ]
   },
   {
-   "id": "k4a",
+   "id": "m3d",
+   "who": "dad",
+   "voice": "pqHfZKP75CvOlQylNhV4",
+   "mood": "calm",
+   "ph": [
+    [
+     "[calling from another room, sarcastic] खाना बनाना है या बहाने बनाने हैं?",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "m3e",
+   "who": "hero",
+   "voice": "iP95p4xoKVk53GoZ742B",
+   "mood": "calm",
+   "ph": [
+    [
+     "[sudden idea] एक मिनट... इसका तो आसान तरीका है!",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "m4a",
+   "who": "hero",
+   "voice": "iP95p4xoKVk53GoZ742B",
+   "mood": "calm",
+   "ph": [
+    [
+     "[confidently] अपने मोहल्ले की दुकान से ही ऑनलाइन सामान मंगा लेते हैं!",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "m4b",
+   "who": "mom",
+   "voice": "EXAVITQu4vr4xnSDxMaL",
+   "mood": "calm",
+   "ph": [
+    [
+     "[pleasantly surprised] अच्छा! अपने पास वाली दुकान से भी मंगा सकते हैं?",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "m4c",
+   "who": "hero",
+   "voice": "iP95p4xoKVk53GoZ742B",
+   "mood": "calm",
+   "ph": [
+    [
+     "[happily] हाँ मम्मी, मोहल्लामार्ट पर उपलब्ध लोकल दुकानों से!",
+     "",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "m5a",
    "who": "shop",
    "voice": "JBFqnCBsd6RMkjVDRZzb",
    "mood": "calm",
    "ph": [
     [
-     "[happily] अरे वाह! मैच के टाइम अच्छा ऑर्डर आया है!",
+     "[happily] अरे! सब्ज़ियों का ऑर्डर आया है!",
      "",
      0
     ]
    ]
   },
   {
-   "id": "k4b",
+   "id": "m5b",
    "who": "shop",
    "voice": "JBFqnCBsd6RMkjVDRZzb",
    "mood": "calm",
    "ph": [
     [
-     "[cheerfully] चलो भाई, ऑर्डर तैयार करते हैं!",
+     "[cheerfully] चलो भाई, सामान तैयार!",
      "",
      0
     ]
    ]
   },
   {
-   "id": "k5a",
-   "who": "f1",
-   "voice": "IKne3meq5aSn9XLyUdCD",
+   "id": "m6a",
+   "who": "dad",
+   "voice": "pqHfZKP75CvOlQylNhV4",
    "mood": "calm",
    "ph": [
     [
-     "[excited] आ गया?!",
+     "[slowly, deadpan] बेटा... खाना बनाया है या बदला लिया है?",
      "",
      0
     ]
    ]
   },
   {
-   "id": "k5b",
+   "id": "m6b",
    "who": "hero",
    "voice": "iP95p4xoKVk53GoZ742B",
    "mood": "calm",
    "ph": [
     [
-     "[happily] हाँ भाई, अब देख मैच!",
+     "[offended] पहली बार बनाया है पापा!",
      "",
      0
     ]
    ]
   },
   {
-   "id": "k5c",
-   "who": "f2",
-   "voice": "bIHbv24MWmeRgasZH58o",
+   "id": "m6c",
+   "who": "dad",
+   "voice": "pqHfZKP75CvOlQylNhV4",
    "mood": "calm",
    "ph": [
     [
-     "[suddenly] रुक! अब स्कोर क्या है?",
+     "[dry] हाँ, इसीलिए पहली बार खा भी रहे हैं!",
      "",
      0
     ]
    ]
   },
   {
-   "id": "k5d",
-   "who": "f1",
-   "voice": "IKne3meq5aSn9XLyUdCD",
+   "id": "m6d",
+   "who": "mom",
+   "voice": "EXAVITQu4vr4xnSDxMaL",
    "mood": "calm",
    "ph": [
     [
-     "[tense] तीन गेंद में चार रन!",
+     "[laughing hard] हाहाहा!",
      "",
      0
     ]
    ]
   },
   {
-   "id": "k6c",
-   "who": "comm",
-   "voice": "onwK4e9ZLuTAKqWW03F9",
+   "id": "m6e",
+   "who": "dad",
+   "voice": "pqHfZKP75CvOlQylNhV4",
    "mood": "calm",
    "ph": [
     [
-     "[excited sports commentator] तीन गेंद, चार रन... गेंदबाज़ दौड़ पड़ा है!",
+     "[chuckling] हे हे हे!",
      "",
      0
     ]
    ]
   },
   {
-   "id": "k6a",
-   "who": "f1",
-   "voice": "IKne3meq5aSn9XLyUdCD",
-   "mood": "calm",
-   "ph": [
-    [
-     "[excited] अब छक्का लगेगा!",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "k6d",
-   "who": "comm",
-   "voice": "onwK4e9ZLuTAKqWW03F9",
-   "mood": "calm",
-   "ph": [
-    [
-     "[shouting, sports commentator] बोल्ड! क्लीन बोल्ड! मैच खत्म!",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "k6b",
-   "who": "f2",
-   "voice": "bIHbv24MWmeRgasZH58o",
-   "mood": "calm",
-   "ph": [
-    [
-     "[deadpan, sad] भाई... चिप्स तो आ गए, लेकिन मैच गया!",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "k6e",
+   "id": "m7a",
    "who": "hero",
    "voice": "iP95p4xoKVk53GoZ742B",
    "mood": "calm",
    "ph": [
     [
-     "[casually, unbothered] कोई बात नहीं... कम से कम भूखे तो नहीं हारे!",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "k6f",
-   "who": "f1",
-   "voice": "IKne3meq5aSn9XLyUdCD",
-   "mood": "calm",
-   "ph": [
-    [
-     "[laughing hard] हाहाहाहा!",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "k6g",
-   "who": "f2",
-   "voice": "bIHbv24MWmeRgasZH58o",
-   "mood": "calm",
-   "ph": [
-    [
-     "[laughing hard] अरे हाहाहा!",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "k6h",
-   "who": "hero",
-   "voice": "iP95p4xoKVk53GoZ742B",
-   "mood": "calm",
-   "ph": [
-    [
-     "[laughing] हाहाहा!",
-     "",
-     0
-    ]
-   ]
-  },
-  {
-   "id": "k7a",
-   "who": "hero",
-   "voice": "iP95p4xoKVk53GoZ742B",
-   "mood": "calm",
-   "ph": [
-    [
-     "[warmly] आपको भी घर बैठे अपने मोहल्ले की दुकान से सामान मंगाना है? मोहल्लामार्ट इस्तेमाल कीजिए!",
+     "[warmly, clearly] घर का सामान हो या रोज़ की ज़रूरत... अपने मोहल्ले की दुकान से ऑनलाइन मंगाइए। मोहल्लामार्ट!",
      "",
      0
     ]
